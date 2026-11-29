@@ -1,87 +1,92 @@
 {
- "updated": "2026-11-28T21:16:37.227Z",
+ "updated": "2026-11-29T21:26:47.213Z",
  "weights": {
-  "asof": "2026-11-28",
+  "asof": "2026-11-29",
   "rows": [
    {
     "sym": "AAPL",
     "name": "Apple Inc.",
-    "w": 9.18
+    "w": 9.03
    },
    {
     "sym": "MSFT",
     "name": "Microsoft Corporation",
-    "w": 6.44
+    "w": 6.32
    },
    {
     "sym": "NVDA",
     "name": "NVIDIA Corporation",
-    "w": 6.37
+    "w": 6.26
    },
    {
     "sym": "AMZN",
     "name": "Amazon.com, Inc.",
-    "w": 4.67
+    "w": 4.73
    },
    {
     "sym": "TSLA",
     "name": "Tesla, Inc.",
-    "w": 3.53
+    "w": 3.63
    },
    {
     "sym": "MU",
     "name": "Micron Technology, Inc.",
-    "w": 3.32
+    "w": 3.48
    },
    {
     "sym": "AMD",
     "name": "Advanced Micro Devices, Inc.",
-    "w": 3.24
+    "w": 3.3
    },
    {
     "sym": "META",
     "name": "Meta Platforms, Inc.",
-    "w": 3.21
+    "w": 3.23
    },
    {
     "sym": "WMT",
     "name": "Walmart Inc.",
-    "w": 3.13
+    "w": 3.08
    },
    {
     "sym": "GOOGL",
     "name": "Alphabet Inc.",
-    "w": 2.84
+    "w": 2.78
    },
    {
     "sym": "SPCX",
     "name": "Space Exploration Technologies Corp.",
-    "w": 2.67
+    "w": 2.73
    },
    {
     "sym": "GOOG",
     "name": "Alphabet Inc.",
-    "w": 2.65
+    "w": 2.6
    },
    {
     "sym": "AVGO",
     "name": "Broadcom Inc.",
-    "w": 2.53
+    "w": 2.56
    },
    {
     "sym": "COST",
     "name": "Costco Wholesale Corporation",
-    "w": 2.35
+    "w": 2.32
    },
    {
     "sym": "PLTR",
     "name": "Palantir Technologies Inc.",
-    "w": 1.84
+    "w": 1.89
    },
    {
     "sym": "CSCO",
     "name": "Cisco Systems, Inc.",
-    "w": 1.81
+    "w": 1.82
+   },
+   {
+    "sym": "INTC",
+    "name": "Intel Corporation",
+    "w": 1.44
    },
    {
     "sym": "PANW",
@@ -89,14 +94,19 @@
     "w": 1.42
    },
    {
-    "sym": "INTC",
-    "name": "Intel Corporation",
-    "w": 1.4
+    "sym": "TXN",
+    "name": "Texas Instruments Incorporated",
+    "w": 1.23
    },
    {
     "sym": "AMGN",
     "name": "Amgen Inc.",
-    "w": 1.24
+    "w": 1.22
+   },
+   {
+    "sym": "AMAT",
+    "name": "Applied Materials, Inc.",
+    "w": 1.22
    },
    {
     "sym": "NFLX",
@@ -104,29 +114,19 @@
     "w": 1.21
    },
    {
-    "sym": "AMAT",
-    "name": "Applied Materials, Inc.",
-    "w": 1.21
-   },
-   {
-    "sym": "TXN",
-    "name": "Texas Instruments Incorporated",
-    "w": 1.21
-   },
-   {
     "sym": "LIN",
     "name": "Linde plc",
-    "w": 1.18
+    "w": 1.17
    },
    {
     "sym": "LRCX",
     "name": "Lam Research Corporation",
-    "w": 1.13
+    "w": 1.15
    },
    {
-    "sym": "GILD",
-    "name": "Gilead Sciences, Inc.",
-    "w": 1.07
+    "sym": "CRWD",
+    "name": "CrowdStrike Holdings, Inc.",
+    "w": 1.06
    }
   ]
  },
@@ -138,43 +138,43 @@
      "sym": "NVDA",
      "bucket": "semis",
      "ret_pct": -30.1,
-     "c": -2.46
+     "c": -2.42
     },
     {
      "sym": "MU",
      "bucket": "semis",
      "ret_pct": -34.2,
-     "c": -1.55
+     "c": -1.62
     },
     {
      "sym": "AMD",
      "bucket": "semis",
      "ret_pct": -26.6,
-     "c": -1.05
+     "c": -1.07
     },
     {
      "sym": "INTC",
      "bucket": "semis",
      "ret_pct": -39.9,
-     "c": -0.83
+     "c": -0.86
     },
     {
      "sym": "GOOGL",
      "bucket": "spenders",
      "ret_pct": -15.4,
-     "c": -0.46
+     "c": -0.45
     },
     {
      "sym": "MSFT",
      "bucket": "spenders",
      "ret_pct": -7,
-     "c": -0.44
+     "c": -0.43
     },
     {
      "sym": "GOOG",
      "bucket": "spenders",
      "ret_pct": -15.4,
-     "c": -0.43
+     "c": -0.42
     },
     {
      "sym": "AAPL",
@@ -186,13 +186,13 @@
      "sym": "LRCX",
      "bucket": "semis",
      "ret_pct": -24.1,
-     "c": -0.32
+     "c": -0.33
     },
     {
      "sym": "AMAT",
      "bucket": "semis",
      "ret_pct": -22.5,
-     "c": -0.31
+     "c": -0.32
     },
     {
      "sym": "WMT",
@@ -210,7 +210,7 @@
      "sym": "COST",
      "bucket": "rest",
      "ret_pct": 15,
-     "c": 0.28
+     "c": 0.27
     },
     {
      "sym": "PLTR",
@@ -222,6 +222,12 @@
      "sym": "CSCO",
      "bucket": "rest",
      "ret_pct": -12,
+     "c": -0.22
+    },
+    {
+     "sym": "CRWD",
+     "bucket": "rest",
+     "ret_pct": -18.5,
      "c": -0.22
     },
     {
@@ -241,12 +247,6 @@
      "bucket": "semis",
      "ret_pct": -8.6,
      "c": -0.1
-    },
-    {
-     "sym": "GILD",
-     "bucket": "rest",
-     "ret_pct": 11.2,
-     "c": 0.1
     },
     {
      "sym": "META",
@@ -285,13 +285,13 @@
      "c": -0.01
     }
    ],
-   "other": -2.42,
+   "other": -2.02,
    "buckets": {
-    "semis": -6.91,
-    "spenders": -1.26,
-    "rest": -2.11
+    "semis": -7.01,
+    "spenders": -1.23,
+    "rest": -2.04
    },
-   "share_pct": 79,
+   "share_pct": 80,
    "from": "2026-10-28"
   },
   "6M": {
@@ -301,67 +301,67 @@
      "sym": "NVDA",
      "bucket": "semis",
      "ret_pct": -28.6,
-     "c": -2.25
+     "c": -2.21
     },
     {
      "sym": "MU",
      "bucket": "semis",
      "ret_pct": -33.4,
-     "c": -1.47
+     "c": -1.54
     },
     {
      "sym": "INTC",
      "bucket": "semis",
      "ret_pct": -49.9,
-     "c": -1.23
+     "c": -1.27
     },
     {
      "sym": "AAPL",
      "bucket": "rest",
      "ret_pct": 15.1,
-     "c": 1.06
-    },
-    {
-     "sym": "GOOGL",
-     "bucket": "spenders",
-     "ret_pct": -27.6,
-     "c": -0.96
+     "c": 1.05
     },
     {
      "sym": "AVGO",
      "bucket": "semis",
      "ret_pct": -29.9,
-     "c": -0.95
+     "c": -0.96
+    },
+    {
+     "sym": "GOOGL",
+     "bucket": "spenders",
+     "ret_pct": -27.6,
+     "c": -0.94
     },
     {
      "sym": "GOOG",
      "bucket": "spenders",
      "ret_pct": -27.5,
-     "c": -0.89
+     "c": -0.87
     },
     {
      "sym": "LRCX",
      "bucket": "semis",
      "ret_pct": -39.3,
-     "c": -0.65
+     "c": -0.66
     },
     {
      "sym": "AMD",
      "bucket": "semis",
      "ret_pct": -17.7,
-     "c": -0.62
+     "c": -0.63
     },
     {
      "sym": "MSFT",
      "bucket": "spenders",
      "ret_pct": 9.9,
-     "c": 0.51
+     "c": 0.5
     },
     {
      "sym": "SPCX",
      "bucket": "rest",
      "ret_pct": -17,
-     "c": -0.48
+     "c": -0.49
     },
     {
      "sym": "NFLX",
@@ -376,22 +376,16 @@
      "c": -0.42
     },
     {
-     "sym": "WMT",
-     "bucket": "rest",
-     "ret_pct": 15.3,
-     "c": 0.37
-    },
-    {
      "sym": "CSCO",
      "bucket": "rest",
      "ret_pct": -18.8,
      "c": -0.37
     },
     {
-     "sym": "AMGN",
+     "sym": "WMT",
      "bucket": "rest",
-     "ret_pct": 42.4,
-     "c": 0.33
+     "ret_pct": 15.3,
+     "c": 0.36
     },
     {
      "sym": "COST",
@@ -400,16 +394,22 @@
      "c": 0.32
     },
     {
-     "sym": "PANW",
+     "sym": "AMGN",
      "bucket": "rest",
-     "ret_pct": 30.2,
-     "c": 0.29
+     "ret_pct": 42.4,
+     "c": 0.32
     },
     {
      "sym": "TSLA",
      "bucket": "rest",
      "ret_pct": -8.2,
-     "c": -0.28
+     "c": -0.29
+    },
+    {
+     "sym": "PANW",
+     "bucket": "rest",
+     "ret_pct": 30.2,
+     "c": 0.29
     },
     {
      "sym": "AMZN",
@@ -418,15 +418,15 @@
      "c": -0.27
     },
     {
-     "sym": "GILD",
-     "bucket": "rest",
-     "ret_pct": 33.3,
-     "c": 0.24
-    },
-    {
      "sym": "PLTR",
      "bucket": "rest",
      "ret_pct": 10,
+     "c": 0.15
+    },
+    {
+     "sym": "CRWD",
+     "bucket": "rest",
+     "ret_pct": 18.9,
      "c": 0.15
     },
     {
@@ -448,11 +448,11 @@
      "c": -0.01
     }
    ],
-   "other": -3.61,
+   "other": -3.4,
    "buckets": {
-    "semis": -7.67,
-    "spenders": -1.62,
-    "rest": -2.35
+    "semis": -7.77,
+    "spenders": -1.59,
+    "rest": -2.28
    },
    "share_pct": 80,
    "from": "2026-05-29"
@@ -464,25 +464,25 @@
      "sym": "MU",
      "bucket": "semis",
      "ret_pct": 173.9,
-     "c": 2.23
+     "c": 2.33
     },
     {
      "sym": "AAPL",
      "bucket": "rest",
      "ret_pct": 29,
-     "c": 2.18
+     "c": 2.15
     },
     {
      "sym": "AMD",
      "bucket": "semis",
      "ret_pct": 95.2,
-     "c": 1.67
+     "c": 1.7
     },
     {
      "sym": "NVDA",
      "bucket": "semis",
      "ret_pct": -14.8,
-     "c": -1.17
+     "c": -1.15
     },
     {
      "sym": "NFLX",
@@ -494,7 +494,7 @@
      "sym": "AVGO",
      "bucket": "semis",
      "ret_pct": -21.9,
-     "c": -0.75
+     "c": -0.76
     },
     {
      "sym": "PANW",
@@ -503,34 +503,22 @@
      "c": 0.72
     },
     {
+     "sym": "SPCX",
+     "bucket": "rest",
+     "ret_pct": -17,
+     "c": -0.59
+    },
+    {
      "sym": "WMT",
      "bucket": "rest",
      "ret_pct": 21.5,
      "c": 0.58
     },
     {
-     "sym": "SPCX",
-     "bucket": "rest",
-     "ret_pct": -17,
-     "c": -0.58
-    },
-    {
      "sym": "TXN",
      "bucket": "semis",
      "ret_pct": 71.1,
-     "c": 0.53
-    },
-    {
-     "sym": "GOOGL",
-     "bucket": "spenders",
-     "ret_pct": -13.9,
-     "c": -0.48
-    },
-    {
-     "sym": "GOOG",
-     "bucket": "spenders",
-     "ret_pct": -14.7,
-     "c": -0.48
+     "c": 0.54
     },
     {
      "sym": "COST",
@@ -539,16 +527,34 @@
      "c": 0.48
     },
     {
+     "sym": "GOOGL",
+     "bucket": "spenders",
+     "ret_pct": -13.9,
+     "c": -0.47
+    },
+    {
+     "sym": "GOOG",
+     "bucket": "spenders",
+     "ret_pct": -14.7,
+     "c": -0.47
+    },
+    {
+     "sym": "CRWD",
+     "bucket": "rest",
+     "ret_pct": 70.6,
+     "c": 0.46
+    },
+    {
      "sym": "INTC",
      "bucket": "semis",
      "ret_pct": 41.5,
-     "c": 0.43
+     "c": 0.45
     },
     {
      "sym": "CSCO",
      "bucket": "rest",
      "ret_pct": 28.5,
-     "c": 0.42
+     "c": 0.43
     },
     {
      "sym": "AMZN",
@@ -560,13 +566,7 @@
      "sym": "AMGN",
      "bucket": "rest",
      "ret_pct": 40.8,
-     "c": 0.38
-    },
-    {
-     "sym": "GILD",
-     "bucket": "rest",
-     "ret_pct": 44.1,
-     "c": 0.35
+     "c": 0.37
     },
     {
      "sym": "LIN",
@@ -578,7 +578,7 @@
      "sym": "TSLA",
      "bucket": "rest",
      "ret_pct": -7,
-     "c": -0.28
+     "c": -0.29
     },
     {
      "sym": "AMAT",
@@ -590,7 +590,7 @@
      "sym": "LRCX",
      "bucket": "semis",
      "ret_pct": 24.1,
-     "c": 0.23
+     "c": 0.24
     },
     {
      "sym": "META",
@@ -611,13 +611,13 @@
      "c": 0.04
     }
    ],
-   "other": -0.87,
+   "other": -1.13,
    "buckets": {
-    "semis": 3.45,
-    "spenders": -0.57,
-    "rest": 2.74
+    "semis": 3.63,
+    "spenders": -0.55,
+    "rest": 2.54
    },
-   "share_pct": 51,
+   "share_pct": 55,
    "from": "2025-11-28"
   }
  },
@@ -1123,9 +1123,9 @@
   }
  },
  "stats": {
-  "semis_weight_pct": 20.4,
-  "nvda_weight_pct": 6.37,
-  "top10_weight_pct": 45.9,
+  "semis_weight_pct": 20.6,
+  "nvda_weight_pct": 6.26,
+  "top10_weight_pct": 45.8,
   "top25_weight_pct": 70.9
  },
  "rates": {
@@ -1134,53 +1134,53 @@
  },
  "news": [
   {
-   "text": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
-   "outlet": "Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
-   "date": "2026-11-28T20:03:00.000Z"
+   "text": "What Jensen Huang's Return Means for Nvidia Investors",
+   "outlet": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemlPbTNzbzJyYTdwX1Q3bDZCYjhHSFJHOGRhQ0lJM01VYmFpZTZwaTJKcDJoSzVMRjZKRTlhcGxwNF9hWWhpbU8xaVFOYmZJbU1DaVUwZWxHazR1emVrZ01ZMDB0WFhTRThnSEh0NWxDYjhtR1VEWDg4QW1CQmpJSi11NWRTYk1mejdiRkhqRGF4ZEVpTEhhVDZPOEk?oc=5",
+   "date": "2026-11-29T20:05:02.000Z"
   },
   {
-   "text": "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors.",
-   "outlet": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEl4ekVCbS1CeURFSXhFTEl4N2MwelVLVTNNNklNRnAtSXNicmI0NU96UzJic0s4ZWZHQ2pnd3duLV9kOHl5eUkwUmo2aXI0MVBNcy05VVV6NmFSWW1DZm9DN0dpMnFRVVNIcG8zWWJGaEdaVnlVYTktSENvY1QybjVfSWxDRjl0ZHJfYXNaaUxVa2xwTFlPZUpGUVRBa2c?oc=5",
-   "date": "2026-11-28T18:41:51.000Z",
+   "text": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
+   "outlet": "NBC News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
+   "date": "2026-11-29T19:39:52.000Z"
+  },
+  {
+   "text": "US lawmakers seek answers from Nvidia chief over alleged China chip smuggling",
+   "outlet": "Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVzRNN00yNVRwZWdlR1MzTjlIZERueHdhSFd6bmtZak9VSThENWtJWTlpbnFuT2wwN2l3THdmZTZNU1BQWHZUdkJsdWpZTmpRV0QwZUNBc3lpQnZZek9HRWgtX1ZFUlBzVUZTeXF3dW12TzBLdHhYSmZsQlNNemFiT3JteHJBTFhXVTdGT28xVXBnMW1xVXpTSzBFb001a0h6X3JSd3NvVnVkdk10NXFReENiTE9BUQ?oc=5",
+   "date": "2026-11-29T19:31:11.000Z"
+  },
+  {
+   "text": "Nvidia Is Back Near $150. Here’s What $1,000 Could Be Worth in 5 Years, and the Price I’d Pay to Buy More.",
+   "outlet": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ3l2aFdaQjJjMk1QVjFqUE9haS1tWnM2Z2VHQjdScXdlRnlLZ3NvR1lZSG9NWjlaZnhxU2I5NzFTb0FBdE1FYTBFLUtmNTdjVHFwUUhZd0ZDeUczWDBkcndtamNWZVVwRjhRN3F2cXNlRFBYZ3U4aWNlNGRKOWR1OGlDaEZhT21sSzY5SUlyei11YnY3S29BRUlzaTdGaGRrb2lhZk5EU1NGeUxtOEIyZmV6R1pScDJzWnR6SmFwNk1mWS1UbW1CZkpXMkFIYnRXQ09DaGNHX205UTZjX2JwbnFWNGY?oc=5",
+   "date": "2026-11-29T19:15:02.000Z",
    "cluster_size": 2,
-   "cluster_id": "anthropic-headed-nasdaq-100-here-what",
+   "cluster_id": "prediction-here-what-000-invested-nvidia",
    "first": {
-    "outlet": "Yahoo Finance",
-    "date": "2026-11-28T18:41:51.000Z"
+    "outlet": "The Motley Fool",
+    "date": "2026-11-29T12:45:00.000Z"
    },
    "also": [
     {
-     "outlet": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEl4ekVCbS1CeURFSXhFTEl4N2MwelVLVTNNNklNRnAtSXNicmI0NU96UzJic0s4ZWZHQ2pnd3duLV9kOHl5eUkwUmo2aXI0MVBNcy05VVV6NmFSWW1DZm9DN0dpMnFRVVNIcG8zWWJGaEdaVnlVYTktSENvY1QybjVfSWxDRjl0ZHJfYXNaaUxVa2xwTFlPZUpGUVRBa2c?oc=5",
-     "date": "2026-11-28T18:41:51.000Z"
+     "outlet": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFYxaVZKZE9HdFJ0QmdCMnJiS2NTVHIxd0ZpMEEwRmw3NDdULWN2ZlNjbFc2Wm5FSVRDcnU1dC1yaEJpSktUSHI1MGZGYkdkMHA4eGJUeDB1eGZjdFdFVzk5X3ROVEtwRVlOWndHSWxVbEMteVJUallLcm5rZXhncGx3LVZxNTFmdC1DbmZZazlhaU5sWHlKQw?oc=5",
+     "date": "2026-11-29T12:45:00.000Z"
     }
    ]
   },
   {
-   "text": "Anthropic set for Nasdaq-100 inclusion, putting QQQ investors on the buy side",
-   "outlet": "Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aUU9fVjh4Z2Q4dEZkaXdqQW9McmZGeldtTmhqWUZ6cHFFMjJja01PSWdsYUVuYmZmR293V0JjYm1FYjQtNGFyN2FRajU3eE1scW1vOW1Gd0RuVldqMFJaSkpWZWpNNUFRZ0VmY2tQdw?oc=5",
-   "date": "2026-11-28T18:28:21.000Z"
+   "text": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
+   "outlet": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZXNBd195bWFZTmEzTDhaN3ZSazVEbVRKNW9UVUVzYVMyUW5zS2xuck10ejZhejlJM3ZJT3V0aF9iN1FLVlMtb0k3MFdsRGJUc0pUblJjUy1vQ1pzaFFsZGR2V2xCSTNEYkUwQjlwS1lmSWlfSzlhcHRPanROWnhUcWJ5anJXWU9HVkIyNWM4RFJyeWZhczJJVVctYnFCcnBCbGlvN0dqckFYbmRDRl9PcA?oc=5",
+   "date": "2026-11-29T18:00:00.000Z"
   },
   {
-   "text": "Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance",
-   "outlet": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQnlZMnZ5Qkw1ZHhPd244NVljbVdkQmV6Q1VJb044VVVWMlFzVGNkRndmZWl6SG9qVVl1aHBPVmZFaG04TVBvckprejk3cTY3SWRkRUFheS1ZeXg2dTRMeXBESWtKT3J5RGxTNGdWREFqQVZtVG0xRlRvaV8tb2k5b0duZ1hNS3o0a3dZRkhFS0EzSW9WelZ3bWtGYTAyZkU0bFZOdE1vSGZKcVZiVVB5U0RnM1J5Y1RxcnJSUUNnd3AwbG1URXU1ZlozQUpBZ08xN21KTDhhSXpYZw?oc=5",
-   "date": "2026-11-28T18:11:02.000Z"
-  },
-  {
-   "text": "Nasdaq 100 Forecast: Anthropic IPO fails to calm AI worries",
-   "outlet": "StoneX",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWU8ybzlxdUlpQzh6R1hNU0hOTDF6SllWeHhHWW1FZFI3Vkx4UXpMRjZfZjVrOFNVcUdZbEM2cmQxX1BaZVJmal9waTFFV2JZcHlYUXIteUhyQmdwVUJGRGJyQ3RZN2xxa210SUhUUGV2b2dOR1pCX0ZEcG1obXdGbFZzVkNWSV9pLWNCajF4V0FVUjZNek93dEczRWxpRUFNNFp1dmN0WlEydw?oc=5",
-   "date": "2026-11-28T18:09:55.000Z"
-  },
-  {
-   "text": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
+   "text": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
    "outlet": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbDZBZGpzZjRlUjBiejNzazFTdEFqUmRxV0QtMW11MEdYampNcUs3QVYzOGN1RlZrNF9VbURDRUZuM05jdW4xXzVIS1IyS29QMU1ZTHZVcHJjLW9IMjZmYzhXRW1YeGhvam5nRkJkVlFZdmIzNXBuZWxrbWthOXVpQk5QT1RSMkNKUTlvREQtcHJRUQ?oc=5",
-   "date": "2026-11-28T17:29:43.000Z"
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVjlPWm1xUzZ2R0E0X0VHNE9wX29WT2tQdGszeERpZ2NPUERoeEN4TEcxak1yZEpPQnllVFp1QlJ5SU5PVlNqTkFMRGlxVE9EYVFyYU5lRnJQVExFd09lZUtjUzdudkhrQTUwZGUwTEFWREFqeG1SNDVkYmxKZktKNVBVTHVzMkMtMi1RZXNvdzZRemVyU19uVTJ6czIyR0pnNXNjaG5meFpHZml5TzlBMFhSVjllWm8zY2ZwSHJrQ2RBeGJ5eUkyU19INGlMdUdyanlOT0REQjFheUZvUy14LV9Fbw?oc=5",
+   "date": "2026-11-29T17:58:46.000Z"
   }
  ]
 }
