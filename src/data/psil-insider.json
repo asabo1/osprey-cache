@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:49:02.765Z",
+ "updated": "2026-11-30T03:47:24.092Z",
  "window_days": 90,
  "source": "SEC Form 4 XML, transaction codes parsed; only open-market P counts as buying, only S as selling (awards/exercises/gifts/withholding ignored)",
  "totalClusterBuyers": 6,
@@ -132,10 +132,10 @@
   },
   "ALKS": {
    "buyFilings": 0,
-   "sellFilings": 5,
+   "sellFilings": 4,
    "clusterBuyers": 0,
    "buyShares": 0,
-   "sellShares": 31323,
+   "sellShares": 22323,
    "latest": [
     {
      "date": "2026-11-24",
@@ -164,13 +164,6 @@
      "code": "S",
      "shares": 2034,
      "price": 48.01
-    },
-    {
-     "date": "2026-09-01",
-     "owner": "Hopkinson Craig C.",
-     "code": "S",
-     "shares": 9000,
-     "price": 46.986
     }
    ]
   },
@@ -272,19 +265,6 @@
   }
  },
  "parsed": {
-  "0001520262-26-000118": {
-   "ticker": "ALKS",
-   "owner": "Hopkinson Craig C.",
-   "txns": [
-    {
-     "code": "S",
-     "shares": 9000,
-     "price": 46.986,
-     "date": "2026-09-01"
-    }
-   ],
-   "filingDate": "2026-09-01"
-  },
   "0001520262-26-000120": {
    "ticker": "ALKS",
    "owner": "Gaffin David Joseph",
