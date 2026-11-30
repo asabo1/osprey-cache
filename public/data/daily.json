@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-30T10:17:11.365Z",
+  "updated": "2026-11-30T16:42:29.803Z",
   "latest": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "wti": 83.92,
     "wti_prev": 83.08,
     "wti_delta": 0.84,
@@ -13,6 +13,10 @@
     "score_method": "v2-2026-06-11"
   },
   "scores": [
+    {
+      "date": "2026-11-30",
+      "score": 78
+    },
     {
       "date": "2026-11-29",
       "score": 78
@@ -128,10 +132,6 @@
     {
       "date": "2026-11-01",
       "score": 87
-    },
-    {
-      "date": "2026-10-31",
-      "score": 78
     }
   ],
   "futures": {
@@ -532,6 +532,18 @@
     }
   ],
   "snapshots": [
+    {
+      "date": "2026-11-30",
+      "wti": 83.92,
+      "wti_prev": 83.08,
+      "wti_delta": 0.84,
+      "brent": 91.84,
+      "brent_prev": 95.44,
+      "brent_delta": -3.6,
+      "spread": 7.92,
+      "crisis_score": 78,
+      "score_method": "v2-2026-06-11"
+    },
     {
       "date": "2026-11-29",
       "wti": 83.08,
@@ -1597,18 +1609,6 @@
       "brent_prev": 94.65,
       "brent_delta": 0.89,
       "spread": 4.8,
-      "crisis_score": 78,
-      "score_method": "v2-2026-06-11"
-    },
-    {
-      "date": "2026-09-01",
-      "wti": 86.93,
-      "wti_prev": 85.76,
-      "wti_delta": 1.17,
-      "brent": 89.16,
-      "brent_prev": 90.49,
-      "brent_delta": -1.33,
-      "spread": 2.23,
       "crisis_score": 78,
       "score_method": "v2-2026-06-11"
     }
