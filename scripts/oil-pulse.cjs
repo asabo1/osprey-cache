@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * the desk Oil Pulse: posts terse market alerts (First Squawk register).
- * Style contract: ALL CAPS, terse, no hashtags, no editorializing.
+ * the desk Oil Pulse: posts short market alerts in plain sentences.
+ * Style contract: one fact, then one line of context. Normal case, everyday words, no hashtags, no editorializing.
  *
  * Channels (each arms independently via its secrets; zero-cost first):
  *   Telegram (FREE)  TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID  (@BotFather bot, add as channel admin)
@@ -156,12 +156,16 @@ function saveState(st) {
   fs.writeFileSync(STATE_FILE, JSON.stringify(st));
 }
 
-function fmtSquawk(text) {
-  // First Squawk register: all caps, no trailing punctuation, no links.
-  var t = text.toUpperCase().replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim();
-  t = t.replace(/[.!]+$/, '');
-  return t.length > 275 ? t.slice(0, 272) + '...' : t;
+// Voice (owner, 2026-12-01): plain sentences a non-trader can read. One fact, then one line
+// of context. Normal case, everyday words, no hashtags, no links, no semicolon chains.
+function fmtPlain(text) {
+  var t = String(text).replace(/https?:\/\/\S+/g, '').replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+  return t.length > 275 ? t.slice(0, 272).replace(/\s+\S*$/, '') + '...' : t;
 }
+// "$88" for a round price, "$88.42" otherwise; "1.1" for a count of millions.
+function px(n) { return '$' + (+n).toFixed(2).replace(/\.00$/, ''); }
+function mil(n) { return Math.abs(+n).toFixed(1).replace(/\.0$/, ''); }
+function shortDate(iso) { return new Date(iso + (String(iso).length <= 10 ? 'T12:00:00Z' : '')).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }); }
 
 function hash(s) {
   return crypto.createHash('sha256').update(s.toLowerCase().replace(/[^a-z0-9]/g, '')).digest('hex').slice(0, 16);
@@ -185,7 +189,7 @@ async function main() {
     var md = fs.readFileSync(file, 'utf8');
     var title = (md.match(/^title:\s*"(.+)"/m) || [])[1] || path.basename(file, '.md');
     var slug = path.basename(file, '.md');
-    var text = fmtSquawk('CRUDE SIGNAL ' + title).slice(0, 200);
+    var text = fmtPlain('This week from Crude Signal: ' + title).slice(0, 200);
     var link = 'https://' + 'crude' + 'signal' + '.io' + '/posts/' + slug;
     var ids = await broadcast(text, link, 'issue');
     if (X_SHADOW.length) { var st0 = loadState(); st0.x_shadow = (st0.x_shadow || []).concat(X_SHADOW).slice(-200); saveState(st0); }
@@ -218,8 +222,8 @@ async function main() {
     else if (Math.abs(L.crisis_score - prevScore) >= 5) {
       var dir = L.crisis_score > prevScore ? '↑ UP' : '↓ DN';
       instrument.push({ key: 'score:' + L.crisis_score, text:
-        'HORMUZ CRISIS SCORE ' + L.crisis_score + '/100, ' + dir + ' ' + Math.abs(L.crisis_score - prevScore) +
-        ' FROM ' + prevScore + '; BRENT $' + (+L.brent).toFixed(2) + '; HORMUZ DAY ' + day,
+        'The Hormuz crisis score is now ' + L.crisis_score + ' out of 100, ' + dir + ' ' + Math.abs(L.crisis_score - prevScore) +
+        ' from ' + prevScore + '.\n\nBrent is ' + px(L.brent) + '. Day ' + day + ' of the crisis.',
         commit: function () { st.last.score = L.crisis_score; } });
     }
   }
@@ -229,11 +233,11 @@ async function main() {
     var prevLvl = st.last.brent_lvl;
     if (prevLvl == null) { st.last.brent_lvl = lvl; }
     else if (lvl !== prevLvl) {
-      var dirB = lvl > prevLvl ? '↑ UP THROUGH' : '↓ DN THROUGH';
+      var dirB = lvl > prevLvl ? 'rose above' : 'fell below';
       var crossed = lvl > prevLvl ? lvl : prevLvl;
       instrument.push({ key: 'brent:' + lvl + ':' + (lvl > prevLvl), text:
-        'BRENT TRADES ' + dirB + ' $' + crossed + '; NOW $' + (+L.brent).toFixed(2) +
-        '; WTI $' + (+L.wti).toFixed(2) + '; SPREAD $' + (+L.spread).toFixed(2) + '; HORMUZ DAY ' + day,
+        'Brent crude just ' + dirB + ' $' + crossed + '. It is ' + px(L.brent) + ' now.' +
+        '\n\nUS crude is ' + px(L.wti) + '. Day ' + day + ' of the Hormuz crisis.',
         commit: function () { st.last.brent_lvl = lvl; } });
     }
   }
@@ -244,8 +248,8 @@ async function main() {
     if (prevAtk == null) { st.last.attacked = atk; }
     else if (atk > prevAtk) {
       instrument.push({ key: 'atk:' + atk, text:
-        'HORMUZ: VESSELS ATTACKED SINCE FEB 28 RISES TO ' + atk + ' FROM ' + prevAtk +
-        '; HORMUZ DAY ' + day + '; BRENT $' + (+L.brent).toFixed(2),
+        atk + ' vessels have now been attacked near Hormuz since Feb 28, up from ' + prevAtk + '.' +
+        '\n\nBrent is ' + px(L.brent) + '. Day ' + day + ' of the crisis.',
         commit: function () { st.last.attacked = atk; } });
     }
   }
@@ -254,8 +258,8 @@ async function main() {
   var sdDay = Math.max(1, Math.floor((Date.now() - new Date('2026-06-28').getTime()) / 864e5) + 1);
   if (day > 0 && day % 10 === 0 && st.last.milestone !== day) {
     instrument.push({ key: 'day:' + day, text:
-      'HORMUZ CRISIS DAY ' + day + '; ' +
-      'BRENT $' + (+L.brent).toFixed(2) + '; CRISIS SCORE ' + (L.crisis_score != null ? L.crisis_score + '/100' : 'N/A'),
+      'Day ' + day + ' of the Hormuz crisis.' +
+      '\n\nBrent is ' + px(L.brent) + '.' + (L.crisis_score != null ? ' The crisis score is ' + L.crisis_score + ' out of 100.' : ''),
       commit: function () { st.last.milestone = day; } });
   }
 
@@ -269,7 +273,7 @@ async function main() {
       if (st.last.driver == null) { st.last.driver = dh; }
       else {
         instrument.push({ key: 'drv:' + dh, text:
-          drv.toUpperCase() + (L.brent != null ? ' BRENT $' + (+L.brent).toFixed(2) : ''),
+          drv.replace(/[.\s]+$/, '') + '.' + (L.brent != null ? '\n\nBrent is ' + px(L.brent) + '.' : ''),
           commit: function () { st.last.driver = dh; } });
       }
     }
@@ -282,11 +286,11 @@ async function main() {
     if (w && w.period && w.crude && st.last.wpsr !== w.period) {
       if (st.last.wpsr == null) { st.last.wpsr = w.period; }
       else {
-        var dverb = w.crude.delta < 0 ? 'DRAW ' : 'BUILD +';
+        var moved = function (d) { return (d < 0 ? 'fell ' : 'rose ') + mil(d) + ' million barrels'; };
+        var others = [w.gasoline ? 'Gasoline ' + moved(w.gasoline.delta) : null, w.distillate ? 'Diesel and heating oil ' + moved(w.distillate.delta) : null].filter(Boolean);
         instrument.push({ key: 'wpsr:' + w.period, text:
-          'EIA: US CRUDE STOCKS ' + dverb + Math.abs(w.crude.delta).toFixed(1) + 'M BBL TO ' + w.crude.level.toFixed(1) + 'M (WK ' + w.period + '); ' +
-          'GASOLINE ' + (w.gasoline ? (w.gasoline.delta > 0 ? '+' : '') + w.gasoline.delta.toFixed(1) + 'M' : 'N/A') + '; DISTILLATES ' +
-          (w.distillate ? (w.distillate.delta > 0 ? '+' : '') + w.distillate.delta.toFixed(1) + 'M' : 'N/A'),
+          'US oil stockpiles ' + moved(w.crude.delta) + ' in the week to ' + shortDate(w.period) + ', to ' + mil(w.crude.level) + ' million.' +
+          (others.length ? '\n\n' + others.join('. ') + '.' : ''),
           commit: function () { st.last.wpsr = w.period; } });
       }
     }
@@ -301,8 +305,9 @@ async function main() {
       if (prevOdds == null) { st.last.odds = m0.yes_pct; }
       else if (Math.abs(m0.yes_pct - prevOdds) >= 5) {
         instrument.push({ key: 'odds:' + m0.yes_pct, text:
-          'TRADERS’ ODDS: "' + m0.question.toUpperCase().replace(/\?$/, '') + '" NOW ' + m0.yes_pct + '%, ' +
-          (m0.yes_pct > prevOdds ? '↑ UP' : '↓ DN') + ' FROM ' + prevOdds + '%' + (st.last.odds_at ? ' ON ' + new Date(st.last.odds_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }).toUpperCase() : '') + '; BRENT $' + (L.brent != null ? (+L.brent).toFixed(2) : 'N/A'),
+          'Traders now put the odds at ' + m0.yes_pct + '% that ' + m0.question.replace(/\?\s*$/, '').replace(/^Will\s+/i, '') + ', ' +
+          (m0.yes_pct > prevOdds ? '↑ UP' : '↓ DN') + ' from ' + prevOdds + '%' + (st.last.odds_at ? ' on ' + shortDate(st.last.odds_at) : '') + '.' +
+          (L.brent != null ? '\n\nBrent is ' + px(L.brent) + '.' : ''),
           commit: function () { st.last.odds = m0.yes_pct; st.last.odds_at = new Date().toISOString(); } });
       }
     }
@@ -336,7 +341,7 @@ async function main() {
   var stateDirty = instrument.length === 0 && Object.keys(st.last).length > 0 ? false : true;
   for (var i = 0; i < candidates.length && sent < PER_RUN_CAP && usedToday + sent < DAILY_CAP; i++) {
     var c = candidates[i];
-    var text = fmtSquawk(c.raw || c.text);
+    var text = fmtPlain(c.raw || c.text);
     if (text.length < 20) continue;
     if (st.posted[hash(c.key)]) continue;
     var ids = await broadcast(text, null, c.kind);
