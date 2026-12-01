@@ -19,7 +19,7 @@
  * Guardrails (2026-11-25, before X goes live):
  *   PULSE_OFF=1      kill switch: nothing posts on any channel (repo variable, flip from a phone)
  *   PULSE_X_LIVE=1   X posts for real; until then X runs in SHADOW mode: what it would have
- *                    posted is logged and kept in pulse-state.json (x_shadow, last 50)
+ *                    posted is logged and kept in pulse-state.json (x_shadow, last 200); shadow needs no keys
  *   PULSE_X_WIRE=1   X may also repost CRIT wire headlines (default: X posts our own numbers only)
  *   PULSE_DRIVER=1   allow the model-written "driver" line (default off)
  *   Freshness: no instrument post when daily.json is older than 3 hours.
@@ -106,11 +106,21 @@ function channels() {
     ch.push({ name: 'telegram', send: (t, link) => postTelegram(link ? t + '\n\n' + utm(link, 'telegram') : t, !!link) });
   if (process.env.BSKY_HANDLE && process.env.BSKY_APP_PASSWORD)
     ch.push({ name: 'bluesky', send: (t, link) => postBluesky(link ? t + '\n\n' + utm(link, 'bluesky') : t) });
-  if (process.env.X_CONSUMER_KEY && process.env.X_CONSUMER_SECRET && process.env.X_ACCESS_TOKEN && process.env.X_ACCESS_TOKEN_SECRET)
+  var xKeys = process.env.X_CONSUMER_KEY && process.env.X_CONSUMER_SECRET && process.env.X_ACCESS_TOKEN && process.env.X_ACCESS_TOKEN_SECRET;
+  var xLive = process.env.PULSE_X_LIVE === '1';
+  // Shadow mode needs no keys: until PULSE_X_LIVE=1 every would-be X post is only logged, so the
+  // voice can be reviewed and tuned before any account or credit exists. Live mode needs the keys.
+  if (!xLive || xKeys)
     ch.push({ name: 'x', send: (t, link, kind) => {
-      if (kind === 'wire' && process.env.PULSE_X_WIRE !== '1') return null;      // X posts our own numbers only
+      var wireOff = kind === 'wire' && process.env.PULSE_X_WIRE !== '1';       // X posts our own numbers only
       var body = link ? t + '\n\n' + utm(link, 'x') : t;
-      if (process.env.PULSE_X_LIVE !== '1') { X_SHADOW.push({ at: new Date().toISOString(), text: body }); console.log('[x-shadow] ' + body); return 'x-shadow'; }
+      if (!xLive) {
+        // In shadow, wire headlines are logged too (marked off) so the owner can judge them.
+        X_SHADOW.push({ at: new Date().toISOString(), kind: kind || 'instrument', off: wireOff || undefined, cost: link ? 0.2 : 0.015, text: body });
+        console.log('[x-shadow' + (wireOff ? ' wire-off' : '') + '] ' + body);
+        return 'x-shadow';
+      }
+      if (wireOff) return null;
       return postTweet(body);
     } });
   return ch;
@@ -178,7 +188,7 @@ async function main() {
     var text = fmtSquawk('CRUDE SIGNAL ' + title).slice(0, 200);
     var link = 'https://' + 'crude' + 'signal' + '.io' + '/posts/' + slug;
     var ids = await broadcast(text, link, 'issue');
-    if (X_SHADOW.length) { var st0 = loadState(); st0.x_shadow = (st0.x_shadow || []).concat(X_SHADOW).slice(-50); saveState(st0); }
+    if (X_SHADOW.length) { var st0 = loadState(); st0.x_shadow = (st0.x_shadow || []).concat(X_SHADOW).slice(-200); saveState(st0); }
     console.log('Issue announced: ' + (ids.join(', ') || 'no channel succeeded'));
     return;
   }
@@ -206,10 +216,10 @@ async function main() {
     var prevScore = st.last.score;
     if (prevScore == null) { st.last.score = L.crisis_score; }
     else if (Math.abs(L.crisis_score - prevScore) >= 5) {
-      var dir = L.crisis_score > prevScore ? 'UP' : 'DOWN';
+      var dir = L.crisis_score > prevScore ? '↑ UP' : '↓ DN';
       instrument.push({ key: 'score:' + L.crisis_score, text:
         'HORMUZ CRISIS SCORE ' + L.crisis_score + '/100, ' + dir + ' ' + Math.abs(L.crisis_score - prevScore) +
-        ' FROM ' + prevScore + '; BRENT $' + (+L.brent).toFixed(2) + '; BLOCKADE DAY ' + day,
+        ' FROM ' + prevScore + '; BRENT $' + (+L.brent).toFixed(2) + '; HORMUZ DAY ' + day,
         commit: function () { st.last.score = L.crisis_score; } });
     }
   }
@@ -219,7 +229,7 @@ async function main() {
     var prevLvl = st.last.brent_lvl;
     if (prevLvl == null) { st.last.brent_lvl = lvl; }
     else if (lvl !== prevLvl) {
-      var dirB = lvl > prevLvl ? 'UP THROUGH' : 'DOWN THROUGH';
+      var dirB = lvl > prevLvl ? '↑ UP THROUGH' : '↓ DN THROUGH';
       var crossed = lvl > prevLvl ? lvl : prevLvl;
       instrument.push({ key: 'brent:' + lvl + ':' + (lvl > prevLvl), text:
         'BRENT TRADES ' + dirB + ' $' + crossed + '; NOW $' + (+L.brent).toFixed(2) +
@@ -235,7 +245,7 @@ async function main() {
     else if (atk > prevAtk) {
       instrument.push({ key: 'atk:' + atk, text:
         'HORMUZ: VESSELS ATTACKED SINCE FEB 28 RISES TO ' + atk + ' FROM ' + prevAtk +
-        '; BLOCKADE DAY ' + day + '; BRENT $' + (+L.brent).toFixed(2),
+        '; HORMUZ DAY ' + day + '; BRENT $' + (+L.brent).toFixed(2),
         commit: function () { st.last.attacked = atk; } });
     }
   }
@@ -291,8 +301,8 @@ async function main() {
       if (prevOdds == null) { st.last.odds = m0.yes_pct; }
       else if (Math.abs(m0.yes_pct - prevOdds) >= 5) {
         instrument.push({ key: 'odds:' + m0.yes_pct, text:
-          'POLYMARKET: "' + m0.question.toUpperCase().replace(/\?$/, '') + '" NOW ' + m0.yes_pct + '%, ' +
-          (m0.yes_pct > prevOdds ? 'UP' : 'DOWN') + ' FROM ' + prevOdds + '%' + (st.last.odds_at ? ' ON ' + new Date(st.last.odds_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }).toUpperCase() : '') + '; BRENT $' + (L.brent != null ? (+L.brent).toFixed(2) : 'N/A'),
+          'TRADERS’ ODDS: "' + m0.question.toUpperCase().replace(/\?$/, '') + '" NOW ' + m0.yes_pct + '%, ' +
+          (m0.yes_pct > prevOdds ? '↑ UP' : '↓ DN') + ' FROM ' + prevOdds + '%' + (st.last.odds_at ? ' ON ' + new Date(st.last.odds_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }).toUpperCase() : '') + '; BRENT $' + (L.brent != null ? (+L.brent).toFixed(2) : 'N/A'),
           commit: function () { st.last.odds = m0.yes_pct; st.last.odds_at = new Date().toISOString(); } });
       }
     }
@@ -316,7 +326,9 @@ async function main() {
     return;
   }
   if (hold) instrument = [];
-  instrument.forEach(c => { c.kind = 'instrument'; });
+  // Instrument alerts are remembered per day, so a level or score that comes back on a later
+  // day can alert again (the same value was once blocked forever by its old hash).
+  instrument.forEach(c => { c.kind = 'instrument'; c.key = c.key + ':' + today; });
   wire.forEach(c => { c.kind = 'wire'; });
   var candidates = instrument.concat(wire);
 
@@ -337,7 +349,7 @@ async function main() {
   st.counts = {};
   st.counts[today] = usedToday + sent;
   if (!hold && L.brent != null && sent > 0) st.last.brent_px = +L.brent;
-  if (X_SHADOW.length) st.x_shadow = (st.x_shadow || []).concat(X_SHADOW).slice(-50);
+  if (X_SHADOW.length) st.x_shadow = (st.x_shadow || []).concat(X_SHADOW).slice(-200);
   saveState(st); // always persist: baselines (st.last) seed on first run
   console.log('Done: ' + sent + ' alert(s) (' + instrument.length + ' instrument, ' + wire.length + ' wire candidates), ' + (usedToday + sent) + '/' + DAILY_CAP + ' today.');
 }
