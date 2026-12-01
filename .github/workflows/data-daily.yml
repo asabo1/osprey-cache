@@ -35,6 +35,11 @@ jobs:
         run: node scripts/fetch-freight.cjs || echo "non-fatal"
       - name: Chip supply chain (export rules, Taiwan Strait activity, foundry revenue)
         run: node scripts/fetch-chips.cjs || echo "non-fatal"
+      # The chip-retail workflow's own schedule has never fired (only manual runs since Nov 26), and every
+      # missed day is lost price history. This job's schedule does fire, so the collector rides along here.
+      # It keeps one line per item per day, so a second run the same day adds nothing.
+      - name: Chip retail prices (GPUs, DDR5 kits)
+        run: node scripts/fetch-chip-retail.cjs || echo "non-fatal"
       - name: Segment markets
         run: node scripts/fetch-markets.cjs || echo "non-fatal"
       - name: Country oil registry

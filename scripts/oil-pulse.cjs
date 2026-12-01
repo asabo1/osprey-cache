@@ -245,7 +245,7 @@ async function main() {
   var atk = daily.vessels_attacked && daily.vessels_attacked.count;
   if (atk != null) {
     var prevAtk = st.last.attacked;
-    if (prevAtk == null) { st.last.attacked = atk; }
+    if (prevAtk == null || atk < prevAtk) { st.last.attacked = atk; }   // a lower count means the tally was revised: follow it quietly
     else if (atk > prevAtk) {
       instrument.push({ key: 'atk:' + atk, text:
         atk + ' vessels have now been attacked near Hormuz since Feb 28, up from ' + prevAtk + '.' +
@@ -326,6 +326,7 @@ async function main() {
     instrument.forEach(c => { if (c.commit) c.commit(); });
     (daily.intel || []).forEach(i => { if (i.text) st.posted[hash(i.text)] = st.posted[hash(i.text)] || new Date().toISOString(); });
     if (L.brent != null) st.last.brent_px = +L.brent;
+    if (atk != null) st.last.attacked = atk;
     saveState(st);
     console.log('Baselines re-seeded after a ' + (gapH > 1e8 ? 'first' : gapH.toFixed(0) + 'h') + ' gap; nothing posts this run.');
     return;
