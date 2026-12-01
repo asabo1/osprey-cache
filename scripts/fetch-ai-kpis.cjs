@@ -350,9 +350,50 @@ async function k15() {
     note: 'Annualized rate, monthly.', partial: true, spark: rows.slice(-24).map((x) => ({ t: x.t, v: r1(x.v) })) });
 }
 
+// Data center construction: US Census, Value of Construction Put in Place (private, seasonally
+// adjusted annual rate, $ millions). Only an .xlsx is published, newest month first, with dates
+// like "Sep-26p" (p preliminary, r revised). The column is found by its header text, never by letter.
+function xlsxSheet(file) {
+  const z = (inner) => execFileSync('unzip', ['-p', file, inner], { encoding: 'utf-8', maxBuffer: 64e6 });
+  const dec = (t) => t.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#(\d+);/g, (_m, n) => String.fromCharCode(+n));
+  const strings = [...z('xl/sharedStrings.xml').matchAll(/<si>([\s\S]*?)<\/si>/g)].map((m) => dec([...m[1].matchAll(/<t[^>]*>([\s\S]*?)<\/t>/g)].map((t) => t[1]).join('')));
+  const rows = [];
+  for (const rm of z('xl/worksheets/sheet1.xml').matchAll(/<row[^>]*>([\s\S]*?)<\/row>/g)) {
+    const row = {};
+    for (const c of rm[1].matchAll(/<c r="([A-Z]+)\d+"([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g)) {
+      const v = (c[3] || '').match(/<v>([\s\S]*?)<\/v>/), inl = (c[3] || '').match(/<t[^>]*>([\s\S]*?)<\/t>/);
+      row[c[1]] = /t="s"/.test(c[2]) && v ? strings[+v[1]] : v ? v[1] : inl ? dec(inl[1]) : '';
+    }
+    rows.push(row);
+  }
+  return rows;
+}
+async function k17() {
+  const tmp = path.join(require('os').tmpdir(), 'census-privsatime.xlsx');
+  execFileSync('curl', ['-sS', '--fail', '--max-time', '60', '--retry', '2', '-A', BR['User-Agent'], '-o', tmp, 'https://www.census.gov/construction/c30/xlsx/privsatime.xlsx']);
+  const rows = xlsxSheet(tmp);
+  const head = rows.find((r) => Object.values(r).some((v) => /^data center$/i.test(String(v).trim())));
+  if (!head) throw new Error('no "Data center" column');
+  const col = Object.keys(head).find((k) => /^data center$/i.test(String(head[k]).trim()));
+  const MON = { jan: '01', feb: '02', mar: '03', apr: '04', may: '05', jun: '06', jul: '07', aug: '08', sep: '09', oct: '10', nov: '11', dec: '12' };
+  const pts = [];
+  for (const r of rows) {
+    const m = String(r.A || '').trim().match(/^([A-Za-z]{3})-(\d{2})([pr]?)$/), v = +r[col];
+    if (m && MON[m[1].toLowerCase()] && isFinite(v) && v > 0) pts.push({ t: `20${m[2]}-${MON[m[1].toLowerCase()]}-01`, v: v / 1000, prelim: m[3] === 'p' });
+  }
+  pts.sort((a, b) => (a.t < b.t ? -1 : 1));
+  const n = pts.length;
+  if (n < 8) throw new Error('too few months: ' + n);
+  const cur = pts[n - 1], g3 = (a, b) => (pts[a].v / pts[b].v - 1) * 100, c3 = g3(n - 1, n - 4), p3 = g3(n - 4, n - 7);
+  if (cur.v < 5 || cur.v > 1000) throw new Error('value out of range: ' + cur.v);
+  return mk({ id: 'K17', group: 'SPEND', label: 'US data center construction', unit: 'USD B', value: r1(cur.v), value_prev: r1(pts[n - 2].v), as_of: cur.t,
+    change: { kind: '3mo', pct: r1(c3), prev_pct: r1(p3), delta_pp: r1(c3 - p3) }, signal: sig(c3 - p3, 1, -1),
+    note: 'Buildings only, yearly rate, monthly.' + (cur.prelim ? ' Latest month is a first estimate.' : ''), partial: true, spark: pts.slice(-24).map((x) => ({ t: x.t, v: r1(x.v) })) });
+}
+
 const AGE = { K1: [120, 200], K2: [120, 200], K9: [120, 200], K10: [120, 200], K13: [120, 200], K8: [120, 200],
-  K3: [50, 100], K4: [50, 100], K5: [50, 100], K15: [50, 100], K6: [3, 10], K7: [3, 10], K11: [3, 10], K12: [3, 10], K16: [3, 10] };
-const GROUPS = { SPEND: ['K1', 'K10', 'K15'], CHIPS: ['K2', 'K3', 'K4', 'K5', 'K12'], MEMORY: ['K6', 'K7', 'K8', 'K9'], POWER: ['K13', 'K14'] };
+  K3: [50, 100], K4: [50, 100], K5: [50, 100], K15: [50, 100], K17: [50, 100], K6: [3, 10], K7: [3, 10], K11: [3, 10], K12: [3, 10], K16: [3, 10] };
+const GROUPS = { SPEND: ['K1', 'K10', 'K15', 'K17'], CHIPS: ['K2', 'K3', 'K4', 'K5', 'K12'], MEMORY: ['K6', 'K7', 'K8', 'K9'], POWER: ['K13', 'K14'] };
 const GW = { SPEND: 0.30, CHIPS: 0.30, MEMORY: 0.25, POWER: 0.15 };
 const KW = { K1: 2, K2: 2, K9: 1.5 };
 const NAME = { SPEND: 'Spending', CHIPS: 'Chips', MEMORY: 'Memory prices', POWER: 'Power' };
@@ -400,7 +441,7 @@ function verdict(kpis) {
     K1: k1, K2: k2, K3: k3, K4: k4, K5: k5, K8: k8,
     K9: () => micron('K9', ['RevenueFromContractWithCustomerExcludingAssessedTax', 'Revenues'], 'Micron revenue', 'MEMORY', (q, p) => (q >= p ? 1 : q <= p * 0.6 ? -1 : 0), 'Latest quarter; growth rate against the quarter before.'),
     K10: () => micron('K10', ['PaymentsToAcquirePropertyPlantAndEquipment'], 'Memory maker capex', 'SPEND', (q) => sig(q, 10, -10), 'Micron capital spending: money in now, supply later.'),
-    K12: k12, K13: k13, K14: async () => k14(), K15: k15,
+    K12: k12, K13: k13, K14: async () => k14(), K15: k15, K17: k17,
   };
   const kpis = [], sources = {};
   const record = (k) => { kpis.push(k); sources[k.id] = { ok: true, error: null }; };
