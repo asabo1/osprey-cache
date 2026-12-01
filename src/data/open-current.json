@@ -1,16 +1,8 @@
 {
- "generated": "2026-11-30T16:43:11.807Z",
+ "generated": "2026-12-01T23:39:10.059Z",
  "gate_days": 30,
  "license": "CC BY 4.0 (subscriber early access)",
  "crisis_score_daily": [
-  {
-   "date": "2026-10-31",
-   "crisis_score": 78,
-   "brent_usd": 113.43,
-   "wti_usd": 104.12,
-   "brent_wti_spread_usd": 9.31,
-   "score_method": "v2-2026-06-11"
-  },
   {
    "date": "2026-11-01",
    "crisis_score": 87,
@@ -250,135 +242,17 @@
    "wti_usd": 83.92,
    "brent_wti_spread_usd": 7.92,
    "score_method": "v2-2026-06-11"
+  },
+  {
+   "date": "2026-12-01",
+   "crisis_score": 78,
+   "brent_usd": 92.04,
+   "wti_usd": 86.47,
+   "brent_wti_spread_usd": 5.57,
+   "score_method": "v2-2026-06-11"
   }
  ],
  "events_sourced": [
-  {
-   "date_iso": "2026-10-31T00:00:42.000Z",
-   "severity": "WARN",
-   "text": "Iran war live: Oil tankers hit in Hormuz; Trump says conflict will end soon",
-   "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQelNIbUtVX3B2VzFuckxCZENUQmpfSHFxM1Z1dTcybmRkUmJfQjc5aXNWS2RUTzBYeTJhZWFETDgxOVZvb3VMdzVZM0FOamo0T08tUTQzSWtnQm85a2R2ZGI0bXNnRXB6VktrU3djS0xueTFvZjVDVVpzMHZIY2syYmdaNTVlVmFDUWEtY1lKSjR6NHB1UG9SQTRrdHhJSzBFX2FRMGFyLU84ekpwX0xEX2RwcV9pT1BzTGgtY1I0YUtTZ9IBxwFBVV95cUxQODNsX0VmMnZtcU5PTktTbWNsMVdlSnkzRmFQUUlaWF9IanFIVGpQMXJCYTdoR2U4N1F0Y3FZajRUMHViS2pPbk1UTGhidUhmTUE1Z2d0RExfelFwc2NJWGItMjN5MjJsWmZYUHpHbWhxdEZoVzBXT1VrRWthNnNoVzRwUWpkRFZtTFJXSUZKYjRQVGhMMF9XbUh1Y2F3LXJIS2xXRElUZVFJdk53YXc0b2g3MmpaNXZkUU9oSTFVTkNnUzkyZmJF?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T01:12:01.000Z",
-   "severity": "CRIT",
-   "text": "Middle East latest: Attacks on ships transiting Hormuz in October highest since start of war",
-   "source_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzF0OTFEeDd6NkxQYjVkWnpCRmQ1cEtKaVJZNWdaaDFySGVQOHY4cklQUXhQSUMxNjRXRFpjcFZhTFBud0ZyQmp4SlM5OGxqY3YtNzRTdGczNXVDRnpKRWJrN1A1TnZaY0pEVEkxRUJCZWtaS1dYT3llWnZIZGswajFiWXZveGhnUFpFZg?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T01:38:04.000Z",
-   "severity": "CRIT",
-   "text": "Explosions in Hormuz as Trump says Iran ‘wants to talk’",
-   "source_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCR1d5elI1eGxoSWpDbTRBcDYzU2wydnpkZ3RrWEt5cm1qakJ3N0ViY0lIWWZGNEI0NjdnNWh2X1NSX0JZMkYzZTkyRUNXOWYzMklzVGRR?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T02:27:08.000Z",
-   "severity": "WARN",
-   "text": "Iran-US draft proposes uranium transfer, Hormuz reopening within 7 days: Report",
-   "source_link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdDRrVEozT3dTcnF6bW9DRG1wUVBWSGxrYUQ0aTVKbXRNS0tPOGQwUm9NV2Zxdl9PVmVkQkdQSXhEclA4dnczS09rejd1bmZpc0pZeDRfbG1LS3pRZUcweUE5bUwwb3RkMkFjZGpTNXZEdGVCOU5VMHIwMVdRT3ZYcmJUY25OcmtPeHF6ZE1UU29zYXpZWFhDeW1fV0xrTS1tOFhOSUJzaWVQSUx5XzdwMGQwd1B2VkR5V0NNd3RGWDRsU3BfNjBSd1dhandyTjBJWHlnRHJKdnJITTM3aUU4eGhITUdWLXZpTnFUQkF6YWxzVmfSAfgBQVVfeXFMUFRFSUh2TWhFTjFTOEFSSkhuQkdsNHAzZGlhSnFDUU1BbW1zbjZmalUzYTRrb1RRd1k0MFRIZUg1UC1DLXRVXzdLZ3p3anBvazJxLU5tRnJmOE1QU1pQY1lqZDBvUEV4STJxQUc4NFFLVm9DMFJWSGlLNGE2VVd6dkRpSktaSWZPQU5fekRSZ0lKTEdIaFQzR2F1VEtqY29KbzRHNkVMQzEtWVFoeW80cFlTUkM0S1hGYnNOdVNDNHpGS3Vxb3ZmN2NTQW1EMEZCZEMxTWs5NXZiOGFzb3JVcXZOR1ZZcW9hWS1DTUFXd2luUy1wY2RjdEE?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T04:41:11.000Z",
-   "severity": "CRIT",
-   "text": "Oil prices soar 14% in October to 6-month high as US weighs fresh Iran strikes after midterms. More pain a",
-   "source_link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQ05HcXlwTHM0bEs3clBpUmNEVndIbjhBTWNCN1owMmJSVDRqTTlrMVJ6bFhEX05PWWRNN2xFV2xBelEzZm1wRVJ2QkxQdWQyQ0pMS0pzalNxSy1SZjdPQlFyQjNodllGREtYT0hSazViNU0xWHdxeTVwRjJwNnRqa1JrNnVJbjdwZ0RaYjNUMUdYbVJ0U2RpX0EwQzF1aGh6TnN5ZlViZUI5WVNyY3pKNkl5cUlsNDFfZWU2X2dUSmNaSU40dEJaRWR6bUM4dlAzWHM2dFA5QVYxRjg0bmhzMTFxWVFaOVRuNDZwWFBOeEVaRXdiWWkzeHlSVlRvN0pYV1l5ZkhBYmF5VWlMYWo1TzdQVjhjbktpNkRUbldWU0xfSmM5bDdv0gGsAkFVX3lxTFBqV0pqQ2xNcEFYaC1hRGVxT3I0UnhBMmNZelhvNmFZU2xTaUJXb0VjYU5LRFRUMDNGdnRjM0hDNFpNa0RzZFBvUk10UE1VUjA1UG1EaS1iVWtYUDdCT2JwNm5wZGt0Y0lTUE5Cc3ZmM3ZoSV8tV09DWDFIdTVXbkxNMlF5aUk3cFMxcWtZRWI2b29zWnRIaGZTcUEwaWFUSC1uR2VUMWlqdDZEUEphQzJWZlIybW9IdlE1eWRNN2EyVERwbWZmbkl2bllYQm9HQ0hZb3VHck5VLTEwV0M3Tm1kY3pyalgtZVR3QktzbUM3Z3pfS3RqdHd3cXVTMGgwVWFUSWFUcWZoaFNCQW1BblNCcEZTT0YtSWhkQkIzcXNhMFlibllmTlRCaG56SQ?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T05:25:10.000Z",
-   "severity": "CRIT",
-   "text": "India news: Tanker carrying 27 Indians attacked in Strait of Hormuz",
-   "source_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNkFkWUtZR3I2bFI0X1N4Tl9ubEJIQzZ2OFBLUFJDa3g3WG1NUjdKZmFjcFZiRjYtbzdKVWo0b3poSDg5NXZuRjc4X1VKWnpSN2YteEpGaUFXdXk2YWg0UERIU0F5b2F4R3JnWGN4QWF2RXdrUUxfVEo1MTFyTXowcXRZc3RsV1VUNFB2ZmVYUndrZzUzcTlZQ2I5MzM5RU9CQ1Y1Rg?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T06:37:00.000Z",
-   "severity": "WARN",
-   "text": "Oil hits six-month highs as Hormuz attacks threaten Iran peace efforts",
-   "source_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnhFLUtmOHdla0VwakhOSmVHR0lORTF6VlFVRFhGLWJXdlladlhFbVI1V1ExTGVZSDBUSXNueUREdVM5Z2N2dy1VenhSRV9NbkRSVnNFZWtLcnM4bmdidTE1eWlMeHYxT2lNSXczUGs0NVE1bDZyRTJuYlFPRURpdXJYTlBEa19O?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T07:11:50.000Z",
-   "severity": "CRIT",
-   "text": "Oil tanker attacks rock Strait of Hormuz as Oman rescues 25 sailors",
-   "source_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMzJKUFM1ZzhuejlNR3NoRTVIeG5jRE9JSGNrLVJQelliNjRiYTRnSlVqMHdPQktsOHUyLVFVWTlLeUZQN2hpZVRKYkNSLXh0LTZJdVplMXdTd2xSMTNCTWZQdnlGQUtnVTBtVXVkeGszMGZsekhQQXZjVHpNUV9JcDNNREo2engteG54S2wwYjZnU3cwS0Eyb2RsLU9ZdUdXSHU5VEhwMVFyYmRuN19QVw?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T07:29:56.000Z",
-   "severity": "CRIT",
-   "text": "Attacks on Ships in Strait of Hormuz Reach Record High in October - 8AM Media",
-   "source_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdFEwSFo5VUJYcFQ5LU45djBCcFRMcFpQQWRJWDR0dnc4dk1fbXdpMGNFemdLeHhxWUgwelRjUWc1QUNFS1JqbFJZbTF2bHpwUlV2RE4zZkhJUEpzdFd4cU45R0liTms2NVNqV2hBbnQ2NU8xd0lmeGZQX1NGVnhLc3Q2UzdoV2JkcTY4c09iRmR2QQ?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T10:30:00.000Z",
-   "severity": "CRIT",
-   "text": "Shipping Strikes In Hormuz Leave Both Sides With Economic Pain",
-   "source_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOHg3X0Rkemo5N2drTE8zV2lha0RVSm1MQ2FUWFVHRTZBQ3BHVVJ3aEZVSy1IZmJvQUYwaFI1ZGR5RmFOcTc3NTFqQTBfc1hQSkJUcTZRSGIzVUJrM3RuX2NLZGtZM2RLVjhDSEJTRHlIVUkxTlVyZWxMTExzd2p3V0U5WTd3aV9BQ0wzbHBjNDdqTVA2STA3TURNMDRXWFhSYk9wYnVZNjJOLWRmWDJuN2htMA?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T11:49:28.000Z",
-   "severity": "CRIT",
-   "text": "Tanker Struck By Limpet Mines In Strait of Hormuz In First Such Attack Since 2019",
-   "source_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVhTZWdoQzFTUW4yODZ4WU82aVNBcWdhazJBcWxnWlRoc3BsaVRfRVpWUHdTMm1JSnVEVGRhcHB2ZWphNFBwYkNienJKT2tLSnNNSjdydU95OVlMTVVNWnVvRzJXbmtiV190blhqY3ZXTGdybnRiUE0xbXpjcURLMzRRM2YtQ0hrOUZ5c2RSSG9NMnYyWTlBUi1jd21PeWlCNEhFY0hZZVM4eHhxNnVzQVF3?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T12:37:33.000Z",
-   "severity": "CRIT",
-   "text": "'Supertanker' strikes mine in Hormuz, losing two million barrels of oil - ABC News & Headlines",
-   "source_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWjVEQkpzOFF1Rzd1Y2NlbEsxeVBQNHp2dnpZdzBPRlRRME45RFQtbGhwdVc2REdiQ2hMY3NNMG5zbmpLR0RpXzZvQnB6NzlFbGh3cXRtR2MzVzZtQmVBQnMwRktDWFlmeXUtRU56UVdzWTdxNmpwZkRhUHN6cmxDVHdaVGd1YjgyblUwRmJKUm9LZEFocjM5OVFB?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T12:37:33.000Z",
-   "severity": "CRIT",
-   "text": "Iranian military ordered to counter any attack swiftly and without restraint - ABC News & Headlines",
-   "source_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGVXTWV1ODJDLTV3aVROaXRzMGhZQXF6djF1ZHJXZnl3Yy1fWDdLVVJtOEE3cHVYaUV3bkg2VmlEdVd0RGllOHhTRktvZ0FrX1FmLVpYWFdtYXhlNThRSUowRE5Yc0lvaG9fX2ZIckRkU055WF9nTTNldWFndXhfV25OTDQwZHZkSmZQX2RabXF1QkxnTmt6TG1iZml1ZEVrRjJPQWlvTkNTSjNPLTRXeFFB?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T12:41:56.000Z",
-   "severity": "CRIT",
-   "text": "Iran Claims US Attacked Two Fishing Boats in Strait of Hormuz",
-   "source_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2Z1NwR0NYMjZQX0FERENZUUFpV2hkTDJQZTNXWXRXR09OeUZxUTN6cHJfUEZwbDJlZmhxMWtlWXdZZVpKMFlfa1MzaXBHMENxVzZmWg?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T14:09:00.000Z",
-   "severity": "WARN",
-   "text": "Uranium Stockpile Transfer, Strait Of Hormuz Reopening: What Iran's Reported Draft Deal With US Proposes",
-   "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1NsU3dzTjJ5aExuSVZvRHFSNEEwOVBHNW9VYk15dFdpNVN4QTM4cmdJMnFxQnlaSDNCTDMtcXRTVVJqV3d6MzNBUXZkWmYwYWdlZTRSRXNuWVduX2JZODU4bEFoWHM3SkVWYnlMXzJTcVU3bjF0NndDMzJKYXR5c0lxaXJuYTRRYm1xV1VGR1cxWS0xWGlmeU1DSktDcWJNeHJzMEdTZGJIMjJNWFFrckE2RGluQS05cEViYWFXM2duWkhsSFRjUE9pZTBteml0cEMtMG5qUmx3MknSAeMBQVVfeXFMTzE3UGlBcEZreDhZRFdhUUZjRGs5QjBaWFhzX3UwSmJXa0J5QUNBa3B4WGFQRXREeTZYODQwY2tiZllqVzl6SXdRMzBOd281dHo4bGQ5N3RLVnlMdGRZWlMxYzJDQWZPWUhYZ2RnUV9HdmFUeFFBVWlNV3hhSnRqMHBHOFo0ei1yb1VYWnpEdjJwOVFZSjl6dGx5SzM0bllubi1xZ0dhaTFPanZkWGc0ai12dTVPZjBhN3NKYUpVLUV4V0ZsNmdxMWg5ODlXOFZRUk9XTjhhMldIWW5yZkVqeGsxTUk?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T14:24:04.000Z",
-   "severity": "CRIT",
-   "text": "Middle East War: Iran warns US and Israel against attacks; Saudi Arabia reports drone interception",
-   "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRDJjSFdpQjg0OTQ2NUhsVVh5Tlg1cGxGbjFKdm1sc2tON3k1Yk5sNDl5THZUb1MzUEtjVC1hUXgta1ByQzd6WTJYNG9HZG1NdWJlZkt2RkZpb2hEaGF1SGpjRkFTVUVldDRyV21rNVhkbE83R01IUUNPVE9WX3c3aG1VQ011ZDQ5Uk53NkxkYm1OQU5veWtncXZIMll0Um41a3dzNUZDSE90UDdRRjJra0p3SHR0bktGLVlnT2ZLRTM5QdIB1AFBVV95cUxQN1RtX0tyemJoMWpzY2VZUVg4QnZWcWFsWXhVd0g1OEhtcVo4V2JuU2NUSC1JN2JXNFFtX3BKSTN4R25kN0RMbFdRdUN2UHVPaXRsMGtDS0kyQnNTY0lJdlFGZWV4N282VkNRa0l1a0RsX09YcERUYS05eHNRc0NTcUlHcXBlRnNuZXJNQjFMN1NENXhqb3QyeFhwTEhOR0MxVWM5TXFPOWhFRTBLUmxoclc3aXg3ZXZXWWVWamx3U3hlOHd2LV9BanZhZkcxS0g1cGxwRQ?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T15:35:00.000Z",
-   "severity": "WARN",
-   "text": "Araghchi says Iran prepared for war as Tehran sets conditions for Hormuz reopening",
-   "source_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSGZ2a1hzUENXOVNhcXhPSTFLMncwOFY4dkdBQ3pJOUFzc0JSYXBHdjdqRUpLaldmQ0xfZEJEYnkwYVFyajBrLV9CQ3ZhRGNPSzBiRGN5MTkwNGNYNmN2aHFNMGQtMGE2NUoxV2VMWFlTandodUVqcmZwNXlnU3h5TVpfUUxUNmhPYi1NeU9KN1R4a3V3SE12cnFmS2lMVnJmbkRoRFFycllVRDgxTG1OVG9MRzNLQzJfcGNaMWNkcmtXVmNZN1o4?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T17:59:25.000Z",
-   "severity": "CRIT",
-   "text": "US Delegation Expected in Doha as Iran, Qatar Discuss Nuclear Program, Strait of Hormuz",
-   "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeFZxekVRNGozTVdkTzEtSUhHOHlSYngyOUhfN0VJNmN2NzUtNFp3V0tscTVlVHo4UDBQMmYzWk5PenNKOU9oeTdaRG9PQThncVhRalRlTTUwZS1vcFlRMDVZRnRHLTQwR2dPc0ZuT0d2ZmhhQ3RnalMzUDN1V3NxY3UzaEhkRG5URHF6VzRvdjFtbjlzaEZvTFYyR2JUN1JNaElYZk1qUHpnRDdJU0lsWkZaYUtkNl9FbUtnVjhn?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T18:15:15.000Z",
-   "severity": "WARN",
-   "text": "Iran Cuts Strait of Hormuz Reopening Plan Timeline to Two Days - 8AM Media",
-   "source_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnUtN2NQWHZPVUNwbi15clF4T3ZPemNfQzF4YkZ0SnV6VVdUMzRwd1hqdG93eVlWWllZRnVwTmNDSjFBTTdFenctSHlDVHF3TnBITEZ6OHMyQjM0OHY3enM4TnQwLVhxc0Z2SzRwN2pOV1hRd3RPTmVRVVNnekVQOXY2OWxSY2JPeEgxREFn?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T20:00:36.000Z",
-   "severity": "CRIT",
-   "text": "Iranian envoys meet Qatari mediators as threat looms of US strikes after midterms",
-   "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODBHZGo0TEhURWc2Rm9nLUJjaF9Hb09YLUpnU3JlTWJ0OHJKd3p0dFZEYWdpYUNPVlNJdFJoYXhGOVdOX29rdHhjQ2F0c2E2VjJRQndHcEtSY1JIdEFzTkJJd3RKX2lKYWxRMnRQYjZvVnpxNnJQTlBmUFY5TWMzZTJ4akRuS1pKNExQY2lCQTAzRVlWOG4wYnZRVV9tRWJQdDJKQ0owZVdZUS1ZQmZYbTlMR0xxbF9uZ3ZvWkRNNDJtX0JNclZhLQ?oc=5"
-  },
-  {
-   "date_iso": "2026-10-31T20:03:12.000Z",
-   "severity": "WARN",
-   "text": "Rezaei says no nuclear talks or reopening of Hormuz until US accepts Iran’s demands",
-   "source_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdk1rSkhYRW1adHdyNDc1UWNPalVweEtya0Z0cUFOTWMxRU5qWGp3ekRscnZrZGVBZW5Wa2tYVGdieG9DcDVIYXBjQ29wQUpMWFZQSWVpWW9GTF9oaGkwRGM2WWlrWWNkM1gtSUtwS3hsc2V0aXhFZUVwTnZqZS1lWGFEaUJOZkNDaHhNeTQxLWRJNFdyd0RuNnVpcE9xSk10ZWY2eHFsenhGQzJEcGpidEdQZWxZb1UtdTJPMWV0b190UzE0TF9R?oc=5"
-  },
   {
    "date_iso": "2026-11-01T05:23:42.000Z",
    "severity": "CRIT",
@@ -4328,6 +4202,12 @@
    "source_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5"
   },
   {
+   "date_iso": "2026-11-30T02:30:00.000Z",
+   "severity": "CRIT",
+   "text": "SpaceX denies report that Iran used Starlink in attacks against U.S.",
+   "source_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5"
+  },
+  {
    "date_iso": "2026-11-30T03:34:00.000Z",
    "severity": "CRIT",
    "text": "Fear as US confirms new strike on Iranian target: 'This war is escalating'",
@@ -4368,6 +4248,126 @@
    "severity": "CRIT",
    "text": "CENTCOM Destroys IRGC Sea Drone in Strait of Hormuz Mine-Laying Attempt",
    "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UQ2ZVc3k1RWxQVlRlbnhHZHVWY3U2UlpZdldXS1c3dGtrWUpRQVB0c09UY0Z0N1B0REN2RDNWN2F4RTloNG4wckE5YVMwTlpJdlRmUnk3Wk9scnFMT2VmbmVtcFZUVjN1bThjNEliZXc?oc=5"
+  },
+  {
+   "date_iso": "2026-11-30T10:57:34.000Z",
+   "severity": "CRIT",
+   "text": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+   "source_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3I4MGp5b2Mzb1VkTlZrMWFCRnRiUzdGNHNjZmxOSWNSWWo4RUNjODVlZnZXbzFmcUc1TGtfbnhOMm1pZnpNRXFfUUs2Q0phdy1heW9RZHVUU09sX0hxeWptU2NlZFktekRTc1J6ZkJKd0paMS1ySzF0ek5SVFFHbHVoTkhoaE5udlUtR2JxTWd5aVJyYjF0YjNKbDRkTFZlRjl0UnhNMUdXWGZDTDJNemdWUdIBuAFBVV95cUxOX2k3ZFJveE5QdUM3bzg2dU5VMWV5bnVrSjNPaFVLN3ZkcFNVVENDcThGWEhQTkVzRFdmNjhUV01hY29wZVZWc2Uxc2toTnhsRlBhSnlpWDRYZlpNaXJoWEdsdXEzcC1fckxtc2JmU0JyRjlGdWcwN2J1bWE2Vlhfcmo5ZWxEeTlQbFc2bmRBY2NsblZDZlNLNHZFNkU3ZmZBQkR0eHVXVmU2U01GZFQ0bVlzQ3dxMG93?oc=5"
+  },
+  {
+   "date_iso": "2026-11-30T11:43:34.000Z",
+   "severity": "CRIT",
+   "text": "Iran war live: Blasts reported in southern Iran; Houthis claim Saudi attack",
+   "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTFRV0Q4QTNwcHFjVGtvZ0NlSXpDZHpjWkxXeFlNdEYyQmZhWUY2RVotaVFtZnJjUlF3R1RlWXdUeC1ZNy1KYjFYdFpMTHJSNnNYVU9VOHlHTkU1eE5kVWgwWG9HLWVYeVhoSS1vdjhvMndqRkxJYm81R3hmQ0lnN2N2N3ByMTZDQXVIMkZxc3RPR0I3TUQ0VFdQd2YwU0x1MUVJTWNQdVZONGRQdHI1YkVkYlNQWnRLN1pn0gHAAUFVX3lxTFA1bGxkYUFYZGFpSGlPOGw2bzVkVlN5TWRNeDhqWktaa3pnYlBoaVROU29iQ0EtTTZqVjNSSmc2TkY4WUY0d0VJYm15bFhYSk1vQUJJVFE5TGhiQnJTZmozbXpZUWZnTGxDQU1lNHl2RVl0QUxDU2wwRGJkVXBVVTg2dXV4RlI1cVBCMmF2cGF5RGJVS1V2dEJ1eU1rUUR1ZE14SmVFTFFNZ3owWFRlRHZIbWRrdGNZODl6MVdQWVROOQ?oc=5"
+  },
+  {
+   "date_iso": "2026-11-30T12:14:38.000Z",
+   "severity": "WARN",
+   "text": "Trump: Israel should not strike Iran until new government is formed",
+   "source_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlB3eDlwYmFTMFJqaUdaZ1BUeXVlZmRpellFNGRSbWpFWVdBZlNRZE44aERmRVZ4T2ZCN2RhX3lhbEw1ZE1OZEY5aVVYVnZKZkxzbl9rdlNFd2xJaHFoLWZoUGZHS21hdTFhV2xBc3p2TDl3Rnk5UTg4MDRaaWZEdEY0MWo2cnpyM0dNWkVDNEVHX2VHR2c?oc=5"
+  },
+  {
+   "date_iso": "2026-11-30T12:29:30.000Z",
+   "severity": "CRIT",
+   "text": "Iran strikes tanker and tug in Strait of Hormuz",
+   "source_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzlfZmFQSnhiWWVScnQ1MW5ycE5UZXJKUUgtWHgydlZnV2g4UVQwbml1NDdaSi1jRkpRREpZLTBpV2dBS1Z2VzVtWVJNTGgxT01NWVdpU0NlNENKYnd3OFV3YVJLSk1ZbUNjZUpYOS1oVzR3NHhtZVhITUpmZHdYelJxRGJYal9zelFaZTAxRE1XbTBONWRYWE85VmQ0a1dVUmdKQg?oc=5"
+  },
+  {
+   "date_iso": "2026-11-30T13:20:55.000Z",
+   "severity": "CRIT",
+   "text": "Trump’s Victory Claim Blown Apart in Dramatic New Strike on Iran in Strait of Hormuz",
+   "source_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmhuR1F6cmtHNEpxdUdqeFdwUmNrUVl2MFZ6aW1LUGExQXBaZGV0VTJFdlgtY0JXZ2RhRWJqeEFiTm5DN2FGVVRzQWFMMlplMkxjTHBTRFQ2N093ZjJnc1dwVXFlTkZRTHNIcnBjN01UWFEwTnMtUDhLMENkUXNtUmQ2Z3BuSGNUZ3J2dlp3R3hKOGxDc1hhc09Ib2dFeDN5akNYc0ZUb2xVd0ZSa1p2US1vcw?oc=5"
+  },
+  {
+   "date_iso": "2026-11-30T15:50:25.000Z",
+   "severity": "CRIT",
+   "text": "U.S. Strikes Unmanned Vessel Laying Mines in the Strait of Hormuz",
+   "source_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDFrYWNoUXZMSDFnTkdQem9pcVM3WE5MOGQ0U19OQkMwYW5JR2NUMmxYdm9KRXotVDEwcm1MY0FHWUJJSXMtaVNjVWdZNnFiZTNFS2VtMW1NclhjMjdrS2FRQ05TcFktaG42UktVT1l1bWhRNm1yVmNqbVhhUEp2RWZWbGk3dzFoQ1VDaEtuYjRJbkRxT1NGa0V6RG1GTTF2U3NkOFZ3?oc=5"
+  },
+  {
+   "date_iso": "2026-11-30T16:42:32.000Z",
+   "severity": "CRIT",
+   "text": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
+   "source_link": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/"
+  },
+  {
+   "date_iso": "2026-11-30T18:41:59.000Z",
+   "severity": "CRIT",
+   "text": "Oil Hurtles Toward 18% Monthly Loss As Increased Hormuz Transits Trump Iran's Ground Troops Deployment",
+   "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV2J1cGhmekRyak9zZGlJQVBLZ0JORWx3czRZM3dVME1fYmF3bHVQd0RfTTBHd0tBWVVKbjRwakt5aXNUU2FyejdwVmZsYVFVdUp3NXhSeEdEa3MtUVEzQS1UQTZwNGhaaEkyTEhvZ2ppd0NTTnNTMDJXbm83ZHZrazZwZGZadmtSTnQ0WFpaTmphTmlIMDVobWw5ZFdSQkdXc2xuQ2FsbUxUam5IRXZFZzIxOFFlcE1ZUkRmNUZPbUxSRGppQ2djenRWYjZWOEQ3OXRTMGVsalZETGph?oc=5"
+  },
+  {
+   "date_iso": "2026-11-30T19:00:54.000Z",
+   "severity": "CRIT",
+   "text": "Nordic American Tankers profit growth misses expectations after drone strike",
+   "source_link": "https://www.tradewindsnews.com/casualties/nordic-american-tankers-profit-growth-misses-expectations-after-drone-strike/2-1-2081765"
+  },
+  {
+   "date_iso": "2026-11-30T21:05:44.000Z",
+   "severity": "WARN",
+   "text": "Strait of Hormuz oil tanker explosion raises concerns over marine war risks",
+   "source_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOHZPemctNWhQMXdoTE5HV25XSV9CNWdSOGY3emowbkdaSjdKNDZmOW5xQ1FPampqZlUySEFXV3F6VVNxMzQ2Z3p0UGU2dEstU1NpWDRHNVdKQVdPdVdjZWk5amJxOWV0cXVyQndjNlVQUGZwME01TWZRblIyZldtekx5dy0wQVNaQm82OFNXLXpianRqTnhNaTNLZXRsbnZDYUw5VA?oc=5"
+  },
+  {
+   "date_iso": "2026-12-01T01:00:00.000Z",
+   "severity": "WARN",
+   "text": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
+   "source_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnVuQmRZaUdMV0RCMndwVDc2R2RIQmRmeTBXVjBFWGJyem1sUVFyQXNRZDhiSDFxVTk2QUx3YTZhQ04weEE0Z213QUFfUXVWZG9GTVhyX1doeGppLVBmdnlsdUUwS0lmNTQ2S2JEVUpHODAzVFViNEE4b2VwQVhMWlZ6cmFpM1VwbktQb0d4emV3bmxnczFaQUFnY3lEeExReVB3VWp5MnhId2h0Wmpv?oc=5"
+  },
+  {
+   "date_iso": "2026-12-01T03:50:25.000Z",
+   "severity": "CRIT",
+   "text": "Recent attacks in Strait of Hormuz threaten a return to all-out war - ABC News & Headlines",
+   "source_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmVXLUc1M3VuZFZIYnEzcW15RkNYV1FMMWpYNk1SYnRiNTVNV2ZCRTRqUDRwMDJDd3FYWUZNa2JTZll0d1RVa2hhaXFFUWZwdWxUUDlMWTFRckVlWXNTVzJHbVRLUU9MUUxoOVZsczZqcGRzZkZ5ZVBFS3ZiZHJkcF95UDIwZldTbURSc2xiTWVtU3l6dzJBemdUd3pxWlVTbVVwUnEzZHZtZHl6?oc=5"
+  },
+  {
+   "date_iso": "2026-12-01T04:06:00.000Z",
+   "severity": "CRIT",
+   "text": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+   "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZk5lTmdCa1UtNEVwQUFnSWYtSDB6TC1KZ2lsTkRWal9QZ2NzYXNvRFBNUE9NeVhmRS1nMmYwWlZUTHJNTXo0LTZsNXJaVjVjQXBVQjk4eTc0X1N0YjJXdDFESDJoSTN0NWN5U3U4cTXSAXZBVV95cUxPUk9MX243N1A2alJHQWlvMGsxRHN6THQ2M2JnMjZCeXJfSUFJeWljUldKTnhIbHhjVXJPQjhEdFY4d09JSzVOODJfaGlYWk5wV2VYN0NRenhZa3h5OTVCaF95TTlNYzlhTTVBVnBDUG5IZS1UNzl3?oc=5"
+  },
+  {
+   "date_iso": "2026-12-01T09:10:53.000Z",
+   "severity": "CRIT",
+   "text": "Oil Prices Rise 2% as Hormuz Shipping Attacks Continue",
+   "source_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNejQ1UFZKeW9HSXJjYWxab1BWV1dVWElEeG1sZ2hXWE43d1YyWUMzUWlyQlRzajZ0bTRJbXI2MWpRM0FjcHBXVlR3NmprQzZ6QXBUX1ZxbjRrdWxKVENET2VZZGk5ZEJIZFNadmZfLXNaYm4wRmZtVFFmMHNmbTU3WmtGRWNSY0lnNDhaR1NoeHJqTkNuQm13Sw?oc=5"
+  },
+  {
+   "date_iso": "2026-12-01T10:15:54.000Z",
+   "severity": "CRIT",
+   "text": "Is Iran Using Double-Tap Attacks Against Ships in the Strait of Hormuz?",
+   "source_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5OOHJpTURUdzRFTFhDZTVqeW4tdndXR3MxUHVvOHdWbjMzMXJ4dDFVYUhfLWd6NHdlc2RR?oc=5"
+  },
+  {
+   "date_iso": "2026-12-01T12:02:56.000Z",
+   "severity": "CRIT",
+   "text": "US forces strike Iranian drone boat amid fears of sea mines at Strait of Hormuz",
+   "source_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOalFkWGdHS2ZLcDVRVndoUDU5djJ4eWNjRDFqWlpST3Jnc0lDN1dxWXJBMUtyWjZnV3dsUFV3THFtZ01LdWd4Y0dfZU52VWVoUjNQeFU4Yi13d0JWZjh4aTRKVGloUTczdGtTci1oX0pMX3J0Q2piZlhKb1JkN2lqeHA2QzNpbHFienA1dQ?oc=5"
+  },
+  {
+   "date_iso": "2026-12-01T12:11:07.000Z",
+   "severity": "CRIT",
+   "text": "Iran is Reportedly Expanding Attacks in the Strait of Hormuz. It is Now Targeting Tugboats Helping Oil Flow.",
+   "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFVVMGxKcjVTbGhPbkFhckNVVDJBLUZkZU11ZWtIcGNqSHVqNDJSVUYydXd3SWw3Q1I5LXlwQnI1dmhlazJSbGFUT193R3o4YXg3MWxhelUtYnduY0c2LUNQLW1jdmQ4SGVxZ0RzY002NUNGOG1QYVVKZTI1VlJmT3AzamxubG5lYkpmWHpTaHZRMmdxeTVKeElvX1BBQQ?oc=5"
+  },
+  {
+   "date_iso": "2026-12-01T13:47:46.000Z",
+   "severity": "CRIT",
+   "text": "Sanctioned Russian ro-ro believed sunk in attack off Egypt’s coast",
+   "source_link": "https://www.tradewindsnews.com/bulkers/sanctioned-russian-ro-ro-believed-sunk-in-attack-off-egypt-s-coast/2-1-2082268"
+  },
+  {
+   "date_iso": "2026-12-01T13:57:27.000Z",
+   "severity": "CRIT",
+   "text": "Iran Attacks The Boats That Rescue Tankers In Strait Of Hormuz - https://houseofsaud.com/",
+   "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sbnBweU1Gd0YzX1djQ1dFTVZkV0xFTU9oRjVaYzFiQmVWYjZWbVpCYTdYemR1d1l6eWdjZ3NxMXVEajJ0aWlwXzRhcUxjSVRkbV9MUHprODlsUVlkR2paZm5LN2t3T3JQ?oc=5"
+  },
+  {
+   "date_iso": "2026-12-01T15:26:30.000Z",
+   "severity": "CRIT",
+   "text": "US Iran War Live Updates: Tanker carrying Indian mariners attacked in the Strait of Hormuz",
+   "source_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNakRQME85REE3X1JfOVRoTVFfYU50SzZCa0w5dEtsYTd4bHY0VlRCdmdnTWJveENLcmthcktXX3A4cmgzRE44dnRrZ1o1R1hlbkVnRmk5MzdxU1FOTnFEbnJ3WUNENmdoQU1KTGg3OEV3bjZrRlJ3bjlWRk91QVVjYkxudFJlVmJXV2VuZC1xd3dfZmk3YlZzaGlWcWFtY1AzaENzTHowTDY4OXRQS0xSNWZsaVhrbFJubS0tZWRiaUNJbnJDSXdWeTk0UTRWaUk0YWhNbHBQZlhkV0p1dUtsRnRITTUyUTBzWWJvcnNZRy1jNUxQbkROSjdZUQ?oc=5"
   }
  ]
 }
