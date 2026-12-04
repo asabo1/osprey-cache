@@ -1,46 +1,47 @@
 {
-  "updated": "2026-12-04T10:38:35.831Z",
+  "updated": "2026-12-04T19:28:58.899Z",
   "counts": {
-    "total": 91,
-    "crit": 6,
-    "warn": 19,
+    "total": 92,
+    "crit": 9,
+    "warn": 20,
     "bySource": {
+      "The Microdose": 1,
+      "STAT News": 1,
+      "Investing.com UK": 3,
       "Wisevoter": 2,
-      "Pluang": 3,
-      "Yahoo Finance": 5,
-      "Yahoo Finance UK": 10,
-      "Yahoo! Finance Canada": 5,
-      "TradingView": 7,
+      "Yahoo! Finance Canada": 4,
+      "Pluang": 4,
+      "The Motley Fool": 1,
+      "Yahoo Finance UK": 7,
+      "TradingView": 8,
       "O'Dwyer's PR News": 1,
       "Pulse 2.0": 1,
-      "Global News": 2,
-      "MarketBeat": 1,
+      "Global News": 1,
       "Mugglehead Investment Magazine": 1,
       "Quiver Quantitative": 3,
       "Yahoo Finance Australia": 1,
       "scanx.trade": 1,
       "kalkine.ca": 2,
       "Simply Wall St": 3,
-      "StreetInsider": 1,
-      "Helus Pharma": 2,
+      "StreetInsider": 2,
+      "Helus Pharma": 1,
+      "Yahoo Finance": 3,
       "TipRanks": 4,
       "Minichart": 3,
       "Stock Titan": 3,
-      "Investing.com Canada": 3,
-      "Investing.com": 4,
-      "Investing.com India": 1,
+      "Investing.com Canada": 4,
+      "Investing.com": 6,
       "Stocktwits": 3,
       "GuruFocus": 3,
       "Kalkine Media": 1,
       "www.marketscreener.com": 1,
       "The Pharma Letter": 1,
       "Briefs Finance": 2,
-      "AD HOC NEWS": 1,
-      "The Globe and Mail": 1,
       "pharmaphorum": 1,
-      "Kalkine": 1,
+      "StockInvest.us": 1,
       "Nasdaq": 1,
       "Dealroom": 1,
+      "The Daily Upside": 1,
       "KPTV": 1,
       "FirstWord Pharma": 1,
       "Tech Times": 1,
@@ -49,10 +50,54 @@
     },
     "byTier": {
       "T2": 90,
-      "T3": 1
+      "T3": 2
     }
   },
   "items": [
+    {
+      "id": "aa6ee5e8f3cb",
+      "time": "2026-12-04T16:02:00.000Z",
+      "source": "The Microdose",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Usona’s new principles; Ketamine’s subjective effects linked to depression outcomes",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGFnTHY4aEtsc2hOaVZ1bXBhM3l5YlRCU0lmb3QzcDF2aG1naFJBbkRfMU9TLWhSVWVIYVA3YzZYXzRNTUpCTno5cThfbFlEdy1pVU5xNWdSYVg4Z2x2YjUxcGVwenFicExUYnlOMlMwMXlMdmNWVVNpWWVwNU9CekVKeEw?oc=5",
+      "tickers": []
+    },
+    {
+      "id": "72d267d5491e",
+      "time": "2026-12-04T14:25:39.000Z",
+      "source": "STAT News",
+      "sourceKind": "rss",
+      "sourceTier": 3,
+      "category": "regulatory",
+      "severity": "CRIT",
+      "direction": "BULL",
+      "impact": "HIGH",
+      "title": "Gearing up for the first FDA-approved psychedelics",
+      "link": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
+      "tickers": []
+    },
+    {
+      "id": "4ed67a9389b1",
+      "time": "2026-12-04T11:54:00.000Z",
+      "source": "Investing.com UK",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "trial",
+      "severity": "CRIT",
+      "direction": "NEUTRAL",
+      "impact": "HIGH",
+      "title": "Helus Pharma stock rating reiterated by H.C. Wainwright after Phase 3 trial readout",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORmN5Z3F6WnpZYWdWVUE1TzBrcVBlVlBXQXk3d2w3QThpMVBSR1kwb2Mxb0ZObE1kSVJGYzZoNWE3SlQtY0E4TkdYMURlOENIdkNCXzRYRUdvVFBHWGNFOURHWFVYUmxvbDN2aFh4RGRIYzZTRmI1UVdldE5zMHVBZDQ3eU8ySUkwaWlFbGpnZ3B4NDUydDZtNzVpQWFHRUxMeE1zQS1xZkN5a1htSVpkX0hpSVltU0FsR0NGankxU2dvWUdjaUhmWlZhWUZGdENEeHliLVBpX1l6UQ?oc=5",
+      "tickers": [
+        "HELP"
+      ]
+    },
     {
       "id": "9dbfdc032c32",
       "time": "2026-12-04T10:29:39.000Z",
@@ -66,6 +111,38 @@
       "title": "Compass Pathways Seeks FDA Approval for Psilocybin",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFRaLXFrWnhJSVNxTGNZdnpvbENkcm1rRzJmckhLdEFhMlJrcGs5Z1d4cHRxUVJ2RGE4Mm1rdlR5b3ZqOGIzNmp5VmhpZm1meURZS0N3RTdtQzR3MGRGd1hubXlkVWxRX01FTW1YQ29YRGRzWHRJYVExTk85VU45ZXF5cTRKeWpnNkFZMmZmcFpCOTZmWjFFVUsyZHk?oc=5",
       "tickers": []
+    },
+    {
+      "id": "93a339b1ffb3",
+      "time": "2026-12-04T07:58:54.000Z",
+      "source": "Yahoo! Finance Canada",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Helus Pharma Inc (HELP) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qZHZCQk1PZ0hMdjgwc19PY1R2OV9MQnVjOUQxcy00TjRDTHg0OVJNakpIWHl0MzZjYkhNZmRRVG5XUzUtS1dLck9XV2JGeFNKbVE?oc=5",
+      "tickers": [
+        "HELP"
+      ]
+    },
+    {
+      "id": "6ef87801ae9d",
+      "time": "2026-12-04T02:30:32.000Z",
+      "source": "Yahoo! Finance Canada",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Cybin D/B/A Helus Pharma (HELP.NE) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84UFdtVHR1SW5QVTlLMWszdWtad1VEemZRYXFRT3pnNGoxTDMyZ3dXRlJSMXQ5R3Ffb3BFQjRmem01Wk9GbDZNaTBSSm8xcjRhc25VN0N3?oc=5",
+      "tickers": [
+        "HELP"
+      ]
     },
     {
       "id": "3d1d19416cc6",
@@ -82,9 +159,9 @@
       "tickers": []
     },
     {
-      "id": "62177103a281",
-      "time": "2026-12-04T01:25:00.000Z",
-      "source": "Yahoo Finance",
+      "id": "80377c765487",
+      "time": "2026-12-04T01:05:00.000Z",
+      "source": "The Motley Fool",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "regulatory",
@@ -92,24 +169,8 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "Everything Investors Need to Know About Compass Pathways Before the FDA Decides on COMP360 in early 2027.",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN1VnVHZPM3RpZ2R5T2xtRVktYnBxWE00YTgxcHo5TTI4ZHBYVTc2QkpTWnNuM0pCN1BXamlWT0o3RjBuak5sb0lEcVdQT1BIcVphcW5DUTNjNEZCNkZiMWx0Y1ktTUIyM2VGVm9RdmNNd1FXQy1wcFdoVGJHODB3MVRxVlpNdTVPUF9RM2cyYklyck1XRk9HUGhwSGU1Nlh0dUhQU1V3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa1RHLUM3bTJzSG1PSHFRelF2NEgySDRvMzE3N2NXMV82akVjZ1lXZHVDaGNXTFk4U2dTNi1HbVRCNC1WOFJkV3cwRkl3RmwwLTdZSXdPcC1xbDBHc3dTX1FSdTJHaFc5WjNuOTlPeUtwTTlXWEJ3clN1anY0MVVCVkIyRmxrWXBuQ1JRWGJyemx6Qnl3TG5aNF9NR2VLd2xNZ0JYOEhwX0lleHRiZlNqVllVV0pGalZDMUdvZGdSQU1VS20wNjlibUh1TFozQlpCXy1UVHp3QWRtaWIzZjZsWA?oc=5",
       "tickers": []
-    },
-    {
-      "id": "5c8a328e80a1",
-      "time": "2026-12-04T00:25:16.000Z",
-      "source": "Yahoo Finance UK",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "earnings",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Helus Pharma Inc (R7E0.HA) cash flow",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NcFBkM2lNUGRTbHhTbXZ4cXNxcWE3UkI1UFg5R3N6cXBwUktYNVMwX3c3c25GM2Z2ZHA5RVZQZ0NNTDFqdndHMEVLbmY5ODVJRmFDSXVBVXJRT0F2ZGFvcHZlaw?oc=5",
-      "tickers": [
-        "HELP"
-      ]
     },
     {
       "id": "22320e36b324",
@@ -123,6 +184,22 @@
       "impact": "LOW",
       "title": "Helus Pharma Inc (R7E0.HA) balance sheet",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KUVRkWHc3TUl4NEVFTzIweWY5OGxoT2RqNi1lQ3BELXNZNmg1MkVCWGI3QS11ZUpsU0FXLWxQcmt0YkNhNjNSQ1k4bW5kaENrYjFmZm8xb09aS1VpUHp5QkVsc3lLcG1w?oc=5",
+      "tickers": [
+        "HELP"
+      ]
+    },
+    {
+      "id": "8e92f04dbf8d",
+      "time": "2026-12-03T23:44:14.000Z",
+      "source": "Yahoo Finance UK",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Helus Pharma Inc (R7E0.HA) company profile and facts",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVTzJjQzVFUDV4VkRTZTNGSG1KNTllZDlHY3dfanBZWEVrSF82NjhYeWtnOE1zRmZCVlRyZXc0WGdYeUQtdEZOay04bkVwMFBGV2ZXYTV5cUlDa3VkaS11aQ?oc=5",
       "tickers": [
         "HELP"
       ]
@@ -144,70 +221,6 @@
       ]
     },
     {
-      "id": "93a339b1ffb3",
-      "time": "2026-12-03T23:38:23.000Z",
-      "source": "Yahoo! Finance Canada",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Helus Pharma Inc (HELP) Stock Price, News, Quote & History",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qZHZCQk1PZ0hMdjgwc19PY1R2OV9MQnVjOUQxcy00TjRDTHg0OVJNakpIWHl0MzZjYkhNZmRRVG5XUzUtS1dLck9XV2JGeFNKbVE?oc=5",
-      "tickers": [
-        "HELP"
-      ]
-    },
-    {
-      "id": "1f9e728f8bee",
-      "time": "2026-12-03T23:33:24.000Z",
-      "source": "Yahoo Finance UK",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Helus Pharma Inc (R7E0.HA) analyst ratings, estimates and forecasts",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15WldlMHpINWdwVWdkSkk0QjIxcTBtUWhiYzJYZ2VVSWJHYVZNSmdmeW9adkh0YW5RZ2o4TU1zcVdSV2xNdnlxYnNtSEp0N0JKbENELTAyS0lfQms2VTJ1TFVn?oc=5",
-      "tickers": [
-        "HELP"
-      ]
-    },
-    {
-      "id": "af7452eb89c3",
-      "time": "2026-12-03T23:03:15.000Z",
-      "source": "Yahoo! Finance Canada",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Helus Pharma Inc (R7E0.HA) Insider Ownership & Holdings - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbnBqY2Y3eUFBYndoRWhpWVdaV00yYm1VMVRpazVEcXJrbVZzWjdoaThpbnlJcS0xd2daeFlMSFREeHJUVEhFVHVULTQ1c21DaGZsVUpvRmViaVB0TWFQSE4xN3REV2FaWUE?oc=5",
-      "tickers": [
-        "HELP"
-      ]
-    },
-    {
-      "id": "f41fc114574c",
-      "time": "2026-12-03T23:01:47.000Z",
-      "source": "Yahoo Finance UK",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Helus Pharma Inc (R7E0.HA) stock major holders",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OS0huMkE3MkoxUUdzMjk5RWpjZWpZZTBEN1hEUkozdW5wdUNBNXVJUk8zMnVjV1UtQnRLT1JKM0F5dExGMmd3SHlUa2t6TWhlQlppNUNrSkhFR3I3QmttSQ?oc=5",
-      "tickers": [
-        "HELP"
-      ]
-    },
-    {
       "id": "ad620695b4f4",
       "time": "2026-12-03T21:54:52.000Z",
       "source": "TradingView",
@@ -221,22 +234,6 @@
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUlh1b2t6WjhnUkIyQmdiUFBIQUN4amdSX0RxemVHYWxHYVgxbXM5dVRoRnJfcnFpeklFaHVTWG9yN05EcVVGUFRQWDVhRGxFdFE1dUJMX3AtdUFMOXFHRVZqTXY3UTVVVURqamkweGF2VHZuT2ZibjVTZlpZM0p1eUZpdDlOZ0pJWFF1R1p3TVdYMFFyQWpOWlRZVW1aTnJZTFpvdnVRYUg3OFVyUkM2OGY4QWoyZ2ptNG5XYWNuYldwY2wyRXF3NGREUWhqVHVlWmU1bjBJYWRiWWY1WEJLTW5BM0R0WGdXMzBwR2o3c2g1dnd6?oc=5",
       "tickers": [
         "CMPS"
-      ]
-    },
-    {
-      "id": "6ef87801ae9d",
-      "time": "2026-12-03T21:39:57.000Z",
-      "source": "Yahoo! Finance Canada",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Cybin D/B/A Helus Pharma (HELP.NE) Stock Price, News, Quote & History",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84UFdtVHR1SW5QVTlLMWszdWtad1VEemZRYXFRT3pnNGoxTDMyZ3dXRlJSMXQ5R3Ffb3BFQjRmem01Wk9GbDZNaTBSSm8xcjRhc25VN0N3?oc=5",
-      "tickers": [
-        "HELP"
       ]
     },
     {
@@ -282,22 +279,6 @@
       "title": "Penticton trial explores psilocybin as a potential treatment for PTSD",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRjROOEJLNGo2NHBqRmRJX2ZDbjl3YXRhdDhxYmJEaC1xTTNpQ2pzcUZ2YUhzdC1wV3Vwa1pJenVvUlFNLTNRcUJhdE9ZaXZad1JjRW82U3Q4NklQOEViNlZhTTBCYW04T0tjdFA5TWpxaFB6VldJRmxJSU84SEF6aTJTU01DeUJjVjRxbzh5WWVjdU90MjhxSU54MEFxNlZoUi1faldWcDlWdw?oc=5",
       "tickers": []
-    },
-    {
-      "id": "920bd1a92e2d",
-      "time": "2026-12-03T18:25:28.000Z",
-      "source": "MarketBeat",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Canaccord Genuity Group Issues Pessimistic Forecast for Cybin (NASDAQ:HELP) Stock Price",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdHNUTzNvZ0t1aFcyTDRIVUdQcUpXYWpJTkhTSjI5U0pucmdrZHB4SDNGeGVJZUNIS2JWR0ZBRmFoaXEydDFPbDZZbGl3SGI5Z3paZlRyeGphNkRTTmsybGxrWlVBWFRLNGFZeEdrVHVuZ0cyNUlUZjdmQ0YtMGFPdnY0SHpmOEgxYTF5LWgyX3Q1MHFSYVA2QkR5ei1MYmhxaEt1YnF4WGNLd2t4YzhVNy1fYjBlZmN3c3Q5VUlQeU84N3dfUV9jay05ZVNEdzYtYjBhekhJMHkyWVpaT3JrSw?oc=5",
-      "tickers": [
-        "HELP"
-      ]
     },
     {
       "id": "6e4b0173d825",
@@ -430,7 +411,7 @@
     },
     {
       "id": "56c34586cae6",
-      "time": "2026-12-03T16:21:27.000Z",
+      "time": "2026-12-03T16:22:01.000Z",
       "source": "Yahoo! Finance Canada",
       "sourceKind": "gnews",
       "sourceTier": 2,
@@ -685,9 +666,9 @@
       ]
     },
     {
-      "id": "6339b0a7c927",
-      "time": "2026-12-03T07:45:54.000Z",
-      "source": "Investing.com India",
+      "id": "a35a95b3e4b6",
+      "time": "2026-12-03T07:37:34.000Z",
+      "source": "Investing.com UK",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "sector",
@@ -695,25 +676,9 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "Form 4 Neurocrine Biosciences Inc: Julie Cooke (Chief Human Resources Officer) For: 30 November",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMnhEbDJHbG1mMTBxdWt3cWZXMnR3QmZwLTI2ZkczbzMzWDZrNEtZcWJadmY0YjROWUlhQi1tTDZKNWd1Sk1Eb2hjbzhLby1ma3YtSTV2M3FleWg1d25qblpXVEl4MXFReHlQckFtS2VERE0wbmdCRF91SXEwSUlVNk5uaUNmLTBaVU1GbzVHMU80aUNLRmRMWXdlZHlFZVRwRnlTMF9BbWlLd01yQzg1ZWo5WDdmOHNJQ05WaGFfbEdaVXZzeXJrS01JaS1Vd0FsS1JQTWVpVndVUGNTZHY5aE1fTDdTNEU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRURQUHlJYlFmd3k2OGJ4Zm1OUXdQNnBTNkFqbmEyTHRFZU80RTU5MEdqUTY5S3dsOWI4dTcwc3VkOHhMR2VaMHdPUXZaLVpCd1FkY1B4Q1lBd0tqaV9uS0FjNEpYZkw2YkJSWW9GaVlPbnozbXFXN3p0SUE5VmJQdzVxcHl2OFhxRkZFbUFfcFU1WXNTM1J3LWFtNVRvLXhCd1N6QjhpOGo5ZFIwMmF0amRXcHI4YkYwM0hIcXUxZDNyRDZ1QWctOEFIVWg4ZloyWmJ2dHFHem5mWGlzbDZlcFhKNVNLd0U?oc=5",
       "tickers": [
         "NBIX"
-      ]
-    },
-    {
-      "id": "ea2ea375c31b",
-      "time": "2026-12-03T06:48:07.000Z",
-      "source": "Yahoo Finance UK",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Cilo Cybin Holdings Limited (CCC.JO) Seasonal returns chart",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rVmZpUEJfX2hya0k5S0tZRkpibDh3T05HUng3MEpMaUF2X2VybXViUXNWM1NZNjFXeW11SXM1bzF3WkdpNWRLa1d6bE9Yd2lIalpsY1UxNHVmSjBNb3dQX0ZweU0?oc=5",
-      "tickers": [
-        "HELP"
       ]
     },
     {
@@ -767,21 +732,7 @@
       ]
     },
     {
-      "id": "a9d7ffb5902a",
-      "time": "2026-12-03T00:22:07.000Z",
-      "source": "Global News",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Wildfire P.T.S.D. psilocybin trial seeks participants.",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmNsU2hYbDUwM0pDLVptZjJRNC1halFzaHl0NjZpUlkyM2NGcFBaeXRnZVZ5NFBOQm5HZUhGRXVOOXJvRG1xRVZ4bEtCbW1aNUdDcW1qUFlqdXhkV2d5bGpNR1Zvdk1XR280aVRRZ0dESngtQVVmWGRPR2Rfb3M5RTNWRzk3RUpxNzVYUE5jb2F4UDA?oc=5",
-      "tickers": []
-    },
-    {
-      "id": "e846bc8d070e",
+      "id": "68b017427d5d",
       "time": "2026-12-03T00:16:49.000Z",
       "source": "Simply Wall St",
       "sourceKind": "gnews",
@@ -791,7 +742,7 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "COMPASS Pathways (CMPS) Appoints Ashley Kaplowitz To Lead Investor Relations",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcDlMaFN3RnprUFNPOHFBaTZDbkNOYUlMdDhDb2g0U0pzaXpuRnBwc0s5YXUwY2NEYS1uV1ZJdk4yN1VqQ0VuZExGcVdvLWZRS0Y4ZVVfaXhrNVZGbmZNaUpQd0k5eHpoRE1ORE9UOXhseDJSV001VG9FVmJTZUV0M2cwRTVKZ0VuSWlkdHhMTTBiYW52WTdkblRzcVRwVm5kbEE5YmVKRFhHemRBYVFKRnAydjJfS0V6QUlFMHVxVmpaQjNpNHdlN3dISXVFd0VmRDUtZU9qbndYT01WZFJvUGpLYU1vM01zdlHSAeoBQVVfeXFMT3A5TGhTd0Z6a1BTTzhxQWk2Q25DTmFJTHQ4Q29oNFNKc2l6bkZwcHNLOWF1MGNjRGEtbldWSXZOMjdVakNFbmRMRnFXby1mUUtGOGVVX2l4azVWRm5mTWlKUHdJOXh6aERNTkRPVDl4bHgyUldNNVRvRVZiU2VFdDNnMEU1SmdFbklpZHR4TE0wYmFudlk3ZG5Uc3FUcFZuZGxBOWJlSkRYR3pkQWFRSkZwMnYyX0tFekFJRTB1cVZqWkIzaTR3ZTd3SEl1RXdFZkQ1LWVPam53WE9NVmRSb1BqS2FNbzNNc3ZR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPanVmMHdsSnVfTEo0ODFtLUVaa252NzJucmRHNjA2M3dXOVpYOVVTbklYU1pZcUxqSm4tdWRWYVpQNng1YW5vTlIzdDhSUjdkWHpSaU85Z1EwOXp6a2hVR01mWVpzbWw2SGlXSTNSdGtOT09MeVFsVG0xOWZwdm1XNlc0V2R2cjNrMmtYbUFYdnVCZUxWaEdKWnVfWUUxUm9OY0l3X0dMbmpjU1V4dXhDRGQyS1l4SWlNbjd5R0pFeUpzZGtqOGtjTFVvbGJmZWRja2ZkajdWMlAxZkx2X0QzZzR5dGvSAeoBQVVfeXFMT3A5TGhTd0Z6a1BTTzhxQWk2Q25DTmFJTHQ4Q29oNFNKc2l6bkZwcHNLOWF1MGNjRGEtbldWSXZOMjdVakNFbmRMRnFXby1mUUtGOGVVX2l4azVWRm5mTWlKUHdJOXh6aERNTkRPVDl4bHgyUldNNVRvRVZiU2VFdDNnMEU1SmdFbklpZHR4TE0wYmFudlk3ZG5Uc3FUcFZuZGxBOWJlSkRYR3pkQWFRSkZwMnYyX0tFekFJRTB1cVZqWkIzaTR3ZTd3SEl1RXdFZkQ1LWVPam53WE9NVmRSb1BqS2FNbzNNc3ZR?oc=5",
       "tickers": [
         "CMPS"
       ]
@@ -1018,22 +969,6 @@
       ]
     },
     {
-      "id": "7869027121ab",
-      "time": "2026-12-02T16:33:02.000Z",
-      "source": "AD HOC NEWS",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "WARN",
-      "direction": "NEUTRAL",
-      "impact": "MED",
-      "title": "Helus Pharma Prices $125 Million Offering at a Discount, Funding Two CNS Programs",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY3RLWU5hUllHYmM3bGNPZjZ6cHJvNFN6cndtakVqbWlhc3VMX0ZaS19EaVlaX2drSEtxbEotLUZ3WU9nYmtvQ1JERXVBeFF2VVdRamczUjJPWVhsTVFTX0ltUWZVejVlV2JCOEwyMXAyUFFxNF9CaWlMR09OR2ZTNHpKZ0hBU2syRkVBQlJpU1BrckpxNTB3OGF1aHFRWDlYNE5UdjY1UzRFQmUwWWpoM1ZneGdFQU1fZy1EcTJzZjlUbi0tc1RDbS1EVEEtR1YwTGRIWnppTnpvejdOT1lNMkh1bUpSZw?oc=5",
-      "tickers": [
-        "HELP"
-      ]
-    },
-    {
       "id": "144ece569267",
       "time": "2026-12-02T15:47:00.000Z",
       "source": "Minichart",
@@ -1064,20 +999,6 @@
       "tickers": [
         "NBIX"
       ]
-    },
-    {
-      "id": "e76ec7f9dbf5",
-      "time": "2026-12-02T13:11:03.000Z",
-      "source": "The Globe and Mail",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "Psyence BioMed Updates U.S. Ibogaine Program, Australian Trial",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbGhxYXdlcFZfZ2NWdTFmTnMxd0hPSzlMcGxSQW5lZXNjck44eFU2Zl9iNnZmTmwtbWxOUi1UM2QxZ012QkpzTG9faF9LcWp6YUk3TWY5UDNxcXowM3NmZVpPdTg2Y19CUmw4SmVhV3NHamIxdlNaa0NBY0x1ajFOU1p5R2VQT09GbnJJWWlKNUtib2xWV1Job3RfbEF2eU1yY2l6MjlIY1NpR0ZFMGdwZ0pmMUF2V05yVHNYVHVDaGFOVHhuZEd6N3ktdmE1MUM1bGk4NG9yUEJjUmducFhV?oc=5",
-      "tickers": []
     },
     {
       "id": "2457cbe9a6dd",
@@ -1126,18 +1047,36 @@
       ]
     },
     {
-      "id": "b1ce23ac93cd",
-      "time": "2026-12-02T11:05:00.000Z",
-      "source": "Kalkine",
+      "id": "539dc55ef036",
+      "time": "2026-12-02T12:00:42.000Z",
+      "source": "StreetInsider",
       "sourceKind": "gnews",
       "sourceTier": 2,
-      "category": "trial",
+      "category": "sector",
+      "severity": "WARN",
+      "direction": "BEAR",
+      "impact": "MED",
+      "title": "Helus Pharma prices $125M public offering at $8 per share",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMGFGWmpaS0RBbUlYRGFabGQyb1czcldwaVNVUElQUlgzb3Y3NVNHUVJoWGtXbkJkNGtmU2x1SGZLT25NQk9ITVM4MkNUbUYxWDJDbnNEbUViV2VuaE5LSzd6Q0otTGtNWExsT0ZPRGhvdExETWtEa254dkhxS3hFWEtpaDUxYXdyR3hqU3NzM2plUFRVZjNRdkJQc3VLdUlVcjdSd1pVenZVZlhnTXRQX0E0WFdGQzZ4SkxNYndUZw?oc=5",
+      "tickers": [
+        "HELP"
+      ]
+    },
+    {
+      "id": "51296c22e7d2",
+      "time": "2026-12-02T08:00:00.000Z",
+      "source": "StockInvest.us",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
       "severity": "INFO",
-      "direction": "BULL",
+      "direction": "NEUTRAL",
       "impact": "LOW",
-      "title": "What Has Psyence BioMed (NASDAQ:PBM) Put in Place for Its U.S. Ibogaine Program and Australian Trial?",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV0xmTmpSdEVJTjBSRTEyc2h1ajhONmhYVVEzTGhLa3BNU1RUbEJyY01ORTRzOXUtVHBPbHZESlYwQzRlZEdBX253ODJsOFdzNzNZQzZ6SUdLX2R3ellTNC03dlJnTUY2RDZzX1otc3dIOHRFQTVMblZEQlE2R2t6ZVg3NE1LMldsTFZwdTNJX0tkR2VQUFFmTGtLc20tQTFyZ0NsZXlJSC0xcmFpc21UVlV6WWZ4MFBjWHpjSUhIaEJ0VWc5VmdKdE5ZemhvbEU?oc=5",
-      "tickers": []
+      "title": "Vistagen Therapeutics Stock Price Forecast. Should You Buy VTGN?",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5laHhYZzc5NHhaSWN5MWRWR05vbjNaSDFEcW9ELUZpcjlYSGsxWWZGeTc0XzhtczFxU2xtM2VSYWtwaWJ4T0pXeQ?oc=5",
+      "tickers": [
+        "VTGN"
+      ]
     },
     {
       "id": "31fc2d0a6a32",
@@ -1204,22 +1143,6 @@
       ]
     },
     {
-      "id": "b6b99bae2773",
-      "time": "2026-12-02T06:19:26.000Z",
-      "source": "Yahoo Finance UK",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pWnpwRjd5TWJIV01HVThNUmszQXZQU1B0aFBWdWZHcm1nNW9qSWx1VkRLT1o3SU1ld2JWUTBCSEdHbkxUZ2s1eUZjdkJPamZKY3c?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
-    },
-    {
       "id": "af54f1ff9af9",
       "time": "2026-12-02T06:14:14.000Z",
       "source": "Wisevoter",
@@ -1231,22 +1154,6 @@
       "impact": "MED",
       "title": "Helus Pharma Prices US$125 Million Share Offering",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeHB0am9TWk94VDNzZ1BNMXpZRi05X01sZHVYTXRMZ1BwODFrUE1sQVJGelRKaUdsNXdpTXNPYmZ0dzcyTDR4V0h2WWY4ZkxuRDI1a2d2TVhuWVhKcnhIeHFXU2NBc0JwLXVuTzNRb1FPWjJwQlo3SVhBNGpMQ3l0ZVhicUc?oc=5",
-      "tickers": [
-        "HELP"
-      ]
-    },
-    {
-      "id": "5f25042fe9b9",
-      "time": "2026-12-02T05:58:04.000Z",
-      "source": "Investing.com",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "WARN",
-      "direction": "BEAR",
-      "impact": "MED",
-      "title": "Helus Pharma prices $125M public offering at $8 per share",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZjFYeEpGdDVDanJEOUNuTUdpSGtoVDFzYUhvcHdXMlE2MmVVMHp5LU5oU2drc1dBSDd2dUhtZGpfalppWkZwaWZZYWlfN01zVDloaV8wR2k2MjJ6X0EzTzJKbjlNVmJZU2U2NWRXd2cyUkVUVjBqOTYtMXVkTVY5N2ZkZVRQdTZWb2VBelo2d1VCUUZfbUI2YU5GOFh1TjBvMEhBQ05Sa3FjRm9zUEdlUkRn?oc=5",
       "tickers": [
         "HELP"
       ]
@@ -1301,25 +1208,9 @@
       ]
     },
     {
-      "id": "e8412a1bd5e7",
-      "time": "2026-12-02T05:25:13.000Z",
-      "source": "Helus Pharma",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "WARN",
-      "direction": "BEAR",
-      "impact": "MED",
-      "title": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWxpbXZ3QkQzdmNESU9hSUV2cVd4WnBEQWFsYU90ZWIzSEl0X1JVMmlzTGNETFF6MVhTZUJ5enFCdTNVeGZGSU5JM3VMc3ZFNXdfZGYtdjlwbml1QnZOelpKbm1mVkdRcklsN3AwRUdONDQ0UU13UHlrRnVnY1lPelNBR2RLakVOazBNVEZpY2dnNXBBakxRZDFYdTQ2ZHBTYm5hbE5wRDRWdXM4Z0dIU0l1aWtYTlU?oc=5",
-      "tickers": [
-        "HELP"
-      ]
-    },
-    {
-      "id": "950c0f6835ba",
+      "id": "f70c9a41f208",
       "time": "2026-12-02T05:01:00.000Z",
-      "source": "Yahoo Finance",
+      "source": "The Daily Upside",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "trial",
@@ -1327,7 +1218,7 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "Abbvie Pushes Psychedelic Drug Candidate to Late-Stage Trial",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMEJhMmNKUElLT2lYMjJrSlF2cU03TC11VzZ1T3ZtNG9hTHJjS3M3eXU5OXI5ZDRNTERfRHNiUDREQzhoN1dRTV9DNll4TmZNNG5mMGhXVlIyUXRVMVRUS1gyRjA5cEgtYU5CRzcwLXJEZmVVMTgwaTlZMXF4Wko4U1ZmbG1JMlhFbm52bnk3NG9vM21hRlV3dm11ekhaeWZMdmNr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT2QtY1VsWWhSOExsQ2JWR2treUZWZWlUbUdvVGRxZ1M3TmtSMmhCZEJ5RWNXS1ZydWlCcDBOUnF4VTE2M3VqekFjdy1veERtLUZTX0xscVpXakQzb1JSQ0Vlek00cUE2UlRsMV9ISzUtQU9MaWV1QmU3cjZKczRQMkRKQW9fSEp3YnpwbWxZbjRnSlhNMXdmWkZmS1dxYzBkdmYyZllJTjRxMkpZVW5pVzF6SlQ?oc=5",
       "tickers": [
         "DRUG"
       ]
@@ -1412,6 +1303,22 @@
       ]
     },
     {
+      "id": "c118207380f7",
+      "time": "2026-12-02T00:25:30.000Z",
+      "source": "Yahoo Finance UK",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Helus Pharma Inc (R7E0.HA) stock price, news, quote and history",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1anVmbUlvRWVBTlJTUjNXTjlmVFRfMG9JTGVVZWtJcXJTa003SE9rWk94M1FiT0JkZ1BJVlJtZjNuZU12Rm51bjQ4TF9sQV81d3BmUnNqT1JlTWlIVDdVYUp1cU1PQQ?oc=5",
+      "tickers": [
+        "HELP"
+      ]
+    },
+    {
       "id": "4cc391f4f244",
       "time": "2026-12-02T00:01:04.000Z",
       "source": "Tech Times",
@@ -1467,6 +1374,119 @@
       "impact": "LOW",
       "title": "HELP: SEC Form SUPPL filed by Helus Pharma Inc.",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUFEcThDN1NwR3BYNXVWNHNJSWw5bkZPSlNTVlJzci1MMjNOZU5Mc19OX2R2YVRFaS1JUjFhWEpBVnlYalBGaDdqTGxyWmtlMVFkWktPdm9qbUstQTE4S2pwVVBTMi1ET0NjYzB5RmFZNkZlVUxoZGtuWXp0V2JMZG1mZm9WSjQ5RUpZ?oc=5",
+      "tickers": [
+        "HELP"
+      ]
+    },
+    {
+      "id": "e249d9f93cd6",
+      "time": "2026-12-01T22:15:21.000Z",
+      "source": "Investing.com",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "BULL",
+      "impact": "LOW",
+      "title": "Definium at Evercore ISI HealthCONx: dt120 advances toward 2027 launch",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZUlKMHR5Y2ZhRDBpcnloUnM4S2hrTVBtUzVOVEd0cks0SlJBTjRkUDI5QndTem9sYkM2Z24yYUVrUGdocGp4dUk1S2VJMmhHN3hXUm8zQXRHZnBuZDJISnZkQVp1MHpZS20tdF8zcFNYOHdab3JGWW5sa1hLN0ZHS3JsdjE1ZDhqUDhGLUREZjBJaUt1VGpqWVFKS2NPb1pSakdNNlY3M0wzSWM0ejVaR3VnYWZjaHZicTE5VjIzMlhhc0U?oc=5",
+      "tickers": [
+        "DRUG"
+      ]
+    },
+    {
+      "id": "074c37b862eb",
+      "time": "2026-12-01T22:08:00.000Z",
+      "source": "Investing.com UK",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "CRIT",
+      "direction": "NEUTRAL",
+      "impact": "HIGH",
+      "title": "COMPASS Pathways at piper sandler healthcare conference: launch hinges on rescheduling",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb29LNUFKVXJJS3VTSFpDeVg2SVM3WFpuRjBGZHVwU05oMnNjZ09VaDZ0eWlMcjRaUEJ0eWhyVUdoTkwzVGw2Y3pQN0FkQUZVbGZMM3dTcUlaNjBVaFFFNnlyVlJoR2paTWI2NUU3VnFmcEk1eWYzZnZoV3BpRVF1MVJpQUV5dDcxVzJINUppVkhkblVsV0Nfb2JDdXVlUnpDX2tURlEzNzZIZ3FTQmpiY3huYmtsd0pXVVB4Qm5xdnhuY1VtM1ZtZzBGWmFRYjRaSTBYUDVGNk1uV3VZbERz?oc=5",
+      "tickers": [
+        "CMPS"
+      ]
+    },
+    {
+      "id": "fd83b2e4c4ac",
+      "time": "2026-12-01T21:57:47.000Z",
+      "source": "Investing.com",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Why is Helus Pharma stock sliding today?",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOHJzbGdQbXFnZWJEcHFyb00xWjdiV2ljM215NEVreDdabGNnQlJfNmVPaWRmTU9rWHd3V3p3M3R5WkpzbGZpSm55ZHI1NEZGZEdhZVk2d25FTjJzbnBEU0hDZEl0dmtHSGowVGZjWkdvNFZCemhqU0U0dEpmSWM2VzJkdERZT1N3Mm9sVlVVdmQ4a3E3NXEwdlJteURFOGFVaW44?oc=5",
+      "tickers": [
+        "HELP"
+      ]
+    },
+    {
+      "id": "597fc0e5f5f9",
+      "time": "2026-12-01T21:46:35.000Z",
+      "source": "Investing.com Canada",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "WARN",
+      "direction": "BEAR",
+      "impact": "MED",
+      "title": "Helus Pharma launches public offering to fund drug programs By Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTY2al9KVVRuYW5wRVZlODFsWnlTODZFMlVrZjE3Ykl2U01idEU3RGNHRTJzSTBNUTY1Q0VLeW5OZ25VRXNSYnpLVE52VVdsNG1KZWNuUXdMMWM1dWhSeEN3YXBJUDRhQjhzOTRUNzk4cTk3eEwzV1EtdWxZUGZ6WGsyaEdieGZjYWVSaGtpR0dhYjBmZVhGWV9pVTgzZWg1UmY2bjMtRkVsUF9heERpNDR5enVzRWxmVWd4SA?oc=5",
+      "tickers": [
+        "DRUG",
+        "HELP"
+      ]
+    },
+    {
+      "id": "e3010b6022e6",
+      "time": "2026-12-01T21:14:40.000Z",
+      "source": "Pluang",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "WARN",
+      "direction": "BEAR",
+      "impact": "MED",
+      "title": "Helus Pharma plans a public offering of common shares and pre-funded warrants, subject to market conditions.",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeE92T1o1S1ZtZzBOMDhvX0JQVHdRaU8wcUJZOW1ENFA3MTRqZTJ6SlNaTVFNQmpKYUpjN0RORnZRREpwa005aVVzRFlIeXF0ZVBrbFdXV0tXQUdiM05seTk2TjVZelZkd2tUZW5FVXptTzZPWUgyVWVUVHVEb0VQTXY2cE1xdw?oc=5",
+      "tickers": [
+        "HELP"
+      ]
+    },
+    {
+      "id": "e7494cd49657",
+      "time": "2026-12-01T21:12:04.000Z",
+      "source": "Investing.com",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "COMPASS Pathways at Evercore ISI HealthCONx: launch path stays long",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMjluRDh5TldhYzBRMHg4Smt6cmZGZnJrR0g3VkVZd1Z4OXdzWXlHWkk1WjNnZE5yQ2dpc2hpX255WGxQNkoycnJUVnc0RTJjT2ZoZ0lWcTMyeTZaWENTMkhUTTdvTk13VjlTQWlMMW1tVk1TOWNoeEZoSHhqY2RDeWdILUZZa0FOZjhTajU5bVllYUo2SnJsZ1hvdWdPTDNxSnhCeVh6WXp3S3BrV3kyb0prWkFYdUlIdEhrcTRVYw?oc=5",
+      "tickers": [
+        "CMPS"
+      ]
+    },
+    {
+      "id": "001399df0f51",
+      "time": "2026-12-01T21:10:02.000Z",
+      "source": "TradingView",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "WARN",
+      "direction": "BEAR",
+      "impact": "MED",
+      "title": "Helus Pharma announces proposed public offering",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVnV6a1FXRXpKRGlBV0ZUcVA3RDNhbEhQOFQ3V2xqWlN1ektOR2E5VURSYkRkMG43WExZb25GSDYyN1QyMUdMNDNYME93VnQ3NUtDXy1qaWNOMGZ4bW01QjMwZTBpNmxyVnktblhjblFmajdqWTF3SGRveXlYaHJDRmpPZnpJdFVqTGR2dXp1QW8yVWVOb1BDNV9RSURvaG1GcEs5bWVROGNEZ3JOV1M0?oc=5",
       "tickers": [
         "HELP"
       ]
