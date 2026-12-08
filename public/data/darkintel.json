@@ -1,57 +1,15 @@
 {
-  "updated": "2026-12-07T16:46:19.751Z",
+  "updated": "2026-12-08T16:25:45.149Z",
   "sources": {
     "portwatch": {
       "ok": true,
       "latest": {
-        "date": "2026-11-29",
-        "total": 3,
-        "tanker": 0,
-        "cargo": 3
+        "date": "2026-12-06",
+        "total": 2,
+        "tanker": 1,
+        "cargo": 1
       },
       "series": [
-        {
-          "date": "2026-10-31",
-          "total": 8,
-          "tanker": 4,
-          "cargo": 4
-        },
-        {
-          "date": "2026-11-01",
-          "total": 1,
-          "tanker": 1,
-          "cargo": 0
-        },
-        {
-          "date": "2026-11-02",
-          "total": 2,
-          "tanker": 1,
-          "cargo": 1
-        },
-        {
-          "date": "2026-11-03",
-          "total": 4,
-          "tanker": 2,
-          "cargo": 2
-        },
-        {
-          "date": "2026-11-04",
-          "total": 5,
-          "tanker": 0,
-          "cargo": 5
-        },
-        {
-          "date": "2026-11-05",
-          "total": 5,
-          "tanker": 1,
-          "cargo": 4
-        },
-        {
-          "date": "2026-11-06",
-          "total": 6,
-          "tanker": 1,
-          "cargo": 5
-        },
         {
           "date": "2026-11-07",
           "total": 2,
@@ -189,28 +147,70 @@
           "total": 3,
           "tanker": 0,
           "cargo": 3
+        },
+        {
+          "date": "2026-11-30",
+          "total": 7,
+          "tanker": 1,
+          "cargo": 6
+        },
+        {
+          "date": "2026-12-01",
+          "total": 1,
+          "tanker": 0,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-02",
+          "total": 1,
+          "tanker": 0,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-03",
+          "total": 6,
+          "tanker": 1,
+          "cargo": 5
+        },
+        {
+          "date": "2026-12-04",
+          "total": 0,
+          "tanker": 0,
+          "cargo": 0
+        },
+        {
+          "date": "2026-12-05",
+          "total": 2,
+          "tanker": 0,
+          "cargo": 2
+        },
+        {
+          "date": "2026-12-06",
+          "total": 2,
+          "tanker": 1,
+          "cargo": 1
         }
       ],
-      "lag_days": 9
+      "lag_days": 3
     },
     "nga": {
       "ok": false,
-      "error": "Request timed out after 10000ms"
+      "error": "HTTP 503"
     },
     "adsb": {
       "ok": true,
       "sample": {
-        "total": 27,
+        "total": 67,
         "military": 0,
         "mil_method": "dbFlags_truthy",
         "types": {
+          "A20N": 11,
+          "B38M": 10,
           "TWR": 10,
-          "unknown": 4,
-          "B77W": 2,
-          "B738": 2,
-          "GLF4": 1
+          "A320": 7,
+          "unknown": 5
         },
-        "observed": "2026-12-07T16:46:09.990Z"
+        "observed": "2026-12-08T16:25:44.225Z"
       }
     }
   }
