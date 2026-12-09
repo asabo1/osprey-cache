@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:02:48.925Z",
+ "updated": "2026-12-09T02:33:39.922Z",
  "window_days": 90,
  "source": "SEC Form 4 XML, transaction codes parsed; only open-market P counts as buying, only S as selling (awards/exercises/gifts/withholding ignored)",
  "totalClusterBuyers": 6,
@@ -80,10 +80,10 @@
    ]
   },
   "HELP": {
-   "buyFilings": 7,
+   "buyFilings": 5,
    "sellFilings": 0,
    "clusterBuyers": 4,
-   "buyShares": 603000,
+   "buyShares": 403000,
    "sellShares": 0,
    "latest": [
     {
@@ -120,13 +120,6 @@
      "code": "P",
      "shares": 100000,
      "price": 12.3867
-    },
-    {
-     "date": "2026-09-04",
-     "owner": "So Eric H. L.",
-     "code": "P",
-     "shares": 100000,
-     "price": 12.089
     }
    ]
   },
@@ -169,52 +162,52 @@
   },
   "NBIX": {
    "buyFilings": 0,
-   "sellFilings": 6,
+   "sellFilings": 7,
    "clusterBuyers": 0,
    "buyShares": 0,
-   "sellShares": 41059,
+   "sellShares": 115330,
    "latest": [
     {
-     "date": "2026-11-30",
-     "owner": "Cooke Julie",
+     "date": "2026-12-04",
+     "owner": "Gano Kyle",
      "code": "S",
-     "shares": 700,
-     "price": 164.1057
+     "shares": 23155,
+     "price": 175.2138
     },
     {
-     "date": "2026-11-30",
-     "owner": "Cooke Julie",
+     "date": "2026-12-04",
+     "owner": "Gano Kyle",
      "code": "S",
-     "shares": 2900,
-     "price": 165.2199
+     "shares": 18838,
+     "price": 176.4682
     },
     {
-     "date": "2026-11-30",
-     "owner": "Cooke Julie",
+     "date": "2026-12-04",
+     "owner": "Gano Kyle",
      "code": "S",
-     "shares": 1700,
-     "price": 166.0449
+     "shares": 8707,
+     "price": 177.2751
     },
     {
-     "date": "2026-11-30",
-     "owner": "Cooke Julie",
+     "date": "2026-12-04",
+     "owner": "ABERNETHY MATT",
      "code": "S",
-     "shares": 468,
-     "price": 166.9048
+     "shares": 5400,
+     "price": 175.254
     },
     {
-     "date": "2026-11-17",
-     "owner": "LYONS GARY A",
+     "date": "2026-12-04",
+     "owner": "ABERNETHY MATT",
      "code": "S",
-     "shares": 1200,
-     "price": 163.1106
+     "shares": 12202,
+     "price": 176.6251
     },
     {
-     "date": "2026-11-17",
-     "owner": "LYONS GARY A",
+     "date": "2026-12-04",
+     "owner": "ABERNETHY MATT",
      "code": "S",
-     "shares": 4011,
-     "price": 163.938
+     "shares": 8123,
+     "price": 177.2843
     }
    ]
   },
@@ -265,45 +258,6 @@
   }
  },
  "parsed": {
-  "0000912282-26-001257": {
-   "ticker": "HELP",
-   "owner": "So Eric H. L.",
-   "txns": [
-    {
-     "code": "P",
-     "shares": 100000,
-     "price": 12.089,
-     "date": "2026-09-04"
-    }
-   ],
-   "filingDate": "2026-09-10"
-  },
-  "0000912282-26-001256": {
-   "ticker": "HELP",
-   "owner": "Glavine Paul",
-   "txns": [
-    {
-     "code": "P",
-     "shares": 100000,
-     "price": 11.7828,
-     "date": "2026-09-03"
-    }
-   ],
-   "filingDate": "2026-09-10"
-  },
-  "0001643653-26-000016": {
-   "ticker": "NBIX",
-   "owner": "BENEVICH ERIC",
-   "txns": [
-    {
-     "code": "S",
-     "shares": 2154,
-     "price": 154.61,
-     "date": "2026-09-09"
-    }
-   ],
-   "filingDate": "2026-09-10"
-  },
   "0000912282-26-001264": {
    "ticker": "HELP",
    "owner": "Glavine Paul",
@@ -955,6 +909,56 @@
     }
    ],
    "filingDate": "2026-12-07"
+  },
+  "0001567160-26-000013": {
+   "ticker": "NBIX",
+   "owner": "Gano Kyle",
+   "txns": [
+    {
+     "code": "S",
+     "shares": 23155,
+     "price": 175.2138,
+     "date": "2026-12-04"
+    },
+    {
+     "code": "S",
+     "shares": 18838,
+     "price": 176.4682,
+     "date": "2026-12-04"
+    },
+    {
+     "code": "S",
+     "shares": 8707,
+     "price": 177.2751,
+     "date": "2026-12-04"
+    }
+   ],
+   "filingDate": "2026-12-08"
+  },
+  "0001724097-26-000012": {
+   "ticker": "NBIX",
+   "owner": "ABERNETHY MATT",
+   "txns": [
+    {
+     "code": "S",
+     "shares": 5400,
+     "price": 175.254,
+     "date": "2026-12-04"
+    },
+    {
+     "code": "S",
+     "shares": 12202,
+     "price": 176.6251,
+     "date": "2026-12-04"
+    },
+    {
+     "code": "S",
+     "shares": 8123,
+     "price": 177.2843,
+     "date": "2026-12-04"
+    }
+   ],
+   "filingDate": "2026-12-08"
   }
  }
 }
