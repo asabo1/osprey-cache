@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T15:25:14.290Z",
+ "updated": "2026-12-10T05:53:48.327Z",
  "window_days": 90,
  "source": "SEC Form 4 XML, transaction codes parsed; only open-market P counts as buying, only S as selling (awards/exercises/gifts/withholding ignored)",
- "totalClusterBuyers": 6,
+ "totalClusterBuyers": 3,
  "tickers": {
   "CMPS": {
    "buyFilings": 0,
@@ -80,10 +80,10 @@
    ]
   },
   "HELP": {
-   "buyFilings": 5,
+   "buyFilings": 2,
    "sellFilings": 0,
-   "clusterBuyers": 4,
-   "buyShares": 403000,
+   "clusterBuyers": 2,
+   "buyShares": 103000,
    "sellShares": 0,
    "latest": [
     {
@@ -99,27 +99,6 @@
      "code": "P",
      "shares": 100000,
      "price": 13.4705
-    },
-    {
-     "date": "2026-09-08",
-     "owner": "Glavine Paul",
-     "code": "P",
-     "shares": 100000,
-     "price": 12.4719
-    },
-    {
-     "date": "2026-09-08",
-     "owner": "Glavine Paul",
-     "code": "P",
-     "shares": 100000,
-     "price": 12.4719
-    },
-    {
-     "date": "2026-09-08",
-     "owner": "So Eric H. L.",
-     "code": "P",
-     "shares": 100000,
-     "price": 12.3867
     }
    ]
   },
@@ -212,219 +191,31 @@
    ]
   },
   "NRXP": {
+   "buyFilings": 1,
+   "sellFilings": 0,
+   "clusterBuyers": 1,
+   "buyShares": 28240,
+   "sellShares": 0,
+   "latest": [
+    {
+     "date": "2026-12-08",
+     "owner": "Javitt Jonathan C",
+     "code": "P",
+     "shares": 28240,
+     "price": 1.7996
+    }
+   ]
+  },
+  "RLMD": {
    "buyFilings": 0,
    "sellFilings": 0,
    "clusterBuyers": 0,
    "buyShares": 0,
    "sellShares": 0,
    "latest": []
-  },
-  "RLMD": {
-   "buyFilings": 2,
-   "sellFilings": 0,
-   "clusterBuyers": 2,
-   "buyShares": 400000,
-   "sellShares": 0,
-   "latest": [
-    {
-     "date": "2026-09-10",
-     "owner": "Shenouda Maged",
-     "code": "P",
-     "shares": 79800,
-     "price": 4.25
-    },
-    {
-     "date": "2026-09-10",
-     "owner": "TRAVERSA SERGIO",
-     "code": "P",
-     "shares": 100000,
-     "price": 4.1
-    },
-    {
-     "date": "2026-09-09",
-     "owner": "Shenouda Maged",
-     "code": "P",
-     "shares": 120200,
-     "price": 4.2
-    },
-    {
-     "date": "2026-09-09",
-     "owner": "TRAVERSA SERGIO",
-     "code": "P",
-     "shares": 100000,
-     "price": 4.18
-    }
-   ]
   }
  },
  "parsed": {
-  "0000912282-26-001264": {
-   "ticker": "HELP",
-   "owner": "Glavine Paul",
-   "txns": [
-    {
-     "code": "P",
-     "shares": 100000,
-     "price": 12.4719,
-     "date": "2026-09-08"
-    }
-   ],
-   "filingDate": "2026-09-11"
-  },
-  "0000912282-26-001263": {
-   "ticker": "HELP",
-   "owner": "Glavine Paul",
-   "txns": [
-    {
-     "code": "P",
-     "shares": 100000,
-     "price": 12.4719,
-     "date": "2026-09-08"
-    }
-   ],
-   "filingDate": "2026-09-11"
-  },
-  "0000912282-26-001261": {
-   "ticker": "HELP",
-   "owner": "So Eric H. L.",
-   "txns": [
-    {
-     "code": "P",
-     "shares": 100000,
-     "price": 12.3867,
-     "date": "2026-09-08"
-    }
-   ],
-   "filingDate": "2026-09-11"
-  },
-  "0001213900-26-098970": {
-   "ticker": "RLMD",
-   "owner": "Shenouda Maged",
-   "txns": [
-    {
-     "code": "P",
-     "shares": 120200,
-     "price": 4.2,
-     "date": "2026-09-09"
-    },
-    {
-     "code": "P",
-     "shares": 79800,
-     "price": 4.25,
-     "date": "2026-09-10"
-    }
-   ],
-   "filingDate": "2026-09-11"
-  },
-  "0001213900-26-098969": {
-   "ticker": "RLMD",
-   "owner": "TRAVERSA SERGIO",
-   "txns": [
-    {
-     "code": "P",
-     "shares": 100000,
-     "price": 4.18,
-     "date": "2026-09-09"
-    },
-    {
-     "code": "P",
-     "shares": 100000,
-     "price": 4.1,
-     "date": "2026-09-10"
-    }
-   ],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036391": {
-   "ticker": "ATAI",
-   "owner": "Kochendoerfer Gerd",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036390": {
-   "ticker": "ATAI",
-   "owner": "Craig Kevin James",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036388": {
-   "ticker": "ATAI",
-   "owner": "Johnson Anne Nagengast",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036387": {
-   "ticker": "ATAI",
-   "owner": "Barrett Christopher Ryan Cave",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036386": {
-   "ticker": "ATAI",
-   "owner": "Short Glenn Frank",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036385": {
-   "ticker": "ATAI",
-   "owner": "Faerm Michael E.",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036384": {
-   "ticker": "ATAI",
-   "owner": "Fischer Laurent",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036383": {
-   "ticker": "ATAI",
-   "owner": "Hoffman John Francis",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036382": {
-   "ticker": "ATAI",
-   "owner": "Kalali Amir H",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036381": {
-   "ticker": "ATAI",
-   "owner": "Smiley Andrea Heslin",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036380": {
-   "ticker": "ATAI",
-   "owner": "Braunstein Scott",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036389": {
-   "ticker": "ATAI",
-   "owner": "Rao Srinivas",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036379": {
-   "ticker": "ATAI",
-   "owner": "HERSHBERG ROBERT",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036378": {
-   "ticker": "ATAI",
-   "owner": "JOHNSON SABRINA MARTUCCI",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
-  "0001140361-26-036377": {
-   "ticker": "ATAI",
-   "owner": "Angermayer Christian",
-   "txns": [],
-   "filingDate": "2026-09-11"
-  },
   "0001193125-26-389892": {
    "ticker": "DFTX",
    "owner": "Karlin Daniel",
@@ -959,6 +750,19 @@
     }
    ],
    "filingDate": "2026-12-08"
+  },
+  "0001437749-26-039260": {
+   "ticker": "NRXP",
+   "owner": "Javitt Jonathan C",
+   "txns": [
+    {
+     "code": "P",
+     "shares": 28240,
+     "price": 1.7996,
+     "date": "2026-12-08"
+    }
+   ],
+   "filingDate": "2026-12-09"
   }
  }
 }
