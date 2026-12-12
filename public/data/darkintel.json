@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:49:18.419Z",
+  "updated": "2026-12-12T20:31:42.212Z",
   "sources": {
     "portwatch": {
       "ok": true,
@@ -191,7 +191,7 @@
           "cargo": 1
         }
       ],
-      "lag_days": 6
+      "lag_days": 7
     },
     "nga": {
       "ok": false,
@@ -200,17 +200,17 @@
     "adsb": {
       "ok": true,
       "sample": {
-        "total": 62,
-        "military": 1,
-        "mil_method": "dbFlags_bit1",
+        "total": 52,
+        "military": 0,
+        "mil_method": "dbFlags_truthy",
         "types": {
           "TWR": 9,
-          "A320": 7,
-          "B38M": 6,
-          "A21N": 6,
+          "A388": 8,
+          "A320": 6,
+          "A21N": 5,
           "A20N": 5
         },
-        "observed": "2026-12-11T21:49:18.419Z"
+        "observed": "2026-12-12T20:31:40.989Z"
       }
     }
   }
