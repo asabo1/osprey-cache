@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T09:39:55.538Z",
+  "updated": "2026-12-17T11:30:28.666Z",
   "latest": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "wti": 79.41,
     "wti_prev": 78.34,
     "wti_delta": 1.07,
@@ -13,6 +13,10 @@
     "score_method": "v2-2026-06-11"
   },
   "scores": [
+    {
+      "date": "2026-12-17",
+      "score": 78
+    },
     {
       "date": "2026-12-16",
       "score": 78
@@ -127,10 +131,6 @@
     },
     {
       "date": "2026-11-16",
-      "score": 78
-    },
-    {
-      "date": "2026-11-15",
       "score": 78
     }
   ],
@@ -413,6 +413,18 @@
     }
   ],
   "snapshots": [
+    {
+      "date": "2026-12-17",
+      "wti": 79.41,
+      "wti_prev": 78.34,
+      "wti_delta": 1.07,
+      "brent": 86.06,
+      "brent_prev": 86.18,
+      "brent_delta": -0.12,
+      "spread": 6.65,
+      "crisis_score": 78,
+      "score_method": "v2-2026-06-11"
+    },
     {
       "date": "2026-12-16",
       "wti": 77.83,
@@ -1480,24 +1492,12 @@
       "spread": 3.49,
       "crisis_score": 78,
       "score_method": "v2-2026-06-11"
-    },
-    {
-      "date": "2026-09-16",
-      "wti": 104.81,
-      "wti_prev": 105.83,
-      "wti_delta": -1.02,
-      "brent": 108.13,
-      "brent_prev": 108.75,
-      "brent_delta": -0.62,
-      "spread": 3.32,
-      "crisis_score": 78,
-      "score_method": "v2-2026-06-11"
     }
   ],
   "currencies": {
-    "mxn": 19.87,
-    "gbp": 1.2837,
-    "eur": 1.0753
+    "mxn": 19.96,
+    "gbp": 1.2771,
+    "eur": 1.0695
   },
   "natgas": {
     "price": 3.33,
