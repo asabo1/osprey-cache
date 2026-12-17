@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:03:42.114Z",
+ "updated": "2026-12-17T23:36:25.347Z",
  "window_days": 90,
  "source": "SEC Form 4 XML, transaction codes parsed; only open-market P counts as buying, only S as selling (awards/exercises/gifts/withholding ignored)",
  "totalClusterBuyers": 3,
@@ -30,11 +30,18 @@
   },
   "DFTX": {
    "buyFilings": 0,
-   "sellFilings": 8,
+   "sellFilings": 9,
    "clusterBuyers": 0,
    "buyShares": 0,
-   "sellShares": 289111,
+   "sellShares": 299111,
    "latest": [
+    {
+     "date": "2026-12-15",
+     "owner": "Barrow Robert",
+     "code": "S",
+     "shares": 10000,
+     "price": 32.1514
+    },
     {
      "date": "2026-12-10",
      "owner": "Karlin Daniel",
@@ -69,13 +76,6 @@
      "code": "S",
      "shares": 31813,
      "price": 32.709
-    },
-    {
-     "date": "2026-12-04",
-     "owner": "Wiley Matthew T.",
-     "code": "S",
-     "shares": 5000,
-     "price": 36.05
     }
    ]
   },
@@ -772,6 +772,19 @@
     }
    ],
    "filingDate": "2026-12-16"
+  },
+  "0001193125-26-501566": {
+   "ticker": "DFTX",
+   "owner": "Barrow Robert",
+   "txns": [
+    {
+     "code": "S",
+     "shares": 10000,
+     "price": 32.1514,
+     "date": "2026-12-15"
+    }
+   ],
+   "filingDate": "2026-12-17"
   }
  }
 }
