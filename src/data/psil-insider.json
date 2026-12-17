@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:44:29.618Z",
+ "updated": "2026-12-17T02:54:27.197Z",
  "window_days": 90,
  "source": "SEC Form 4 XML, transaction codes parsed; only open-market P counts as buying, only S as selling (awards/exercises/gifts/withholding ignored)",
  "totalClusterBuyers": 3,
@@ -104,11 +104,32 @@
   },
   "ALKS": {
    "buyFilings": 0,
-   "sellFilings": 4,
+   "sellFilings": 5,
    "clusterBuyers": 0,
    "buyShares": 0,
-   "sellShares": 61088,
+   "sellShares": 82763,
    "latest": [
+    {
+     "date": "2026-12-16",
+     "owner": "Cooke Shane",
+     "code": "S",
+     "shares": 15317,
+     "price": 61.1264
+    },
+    {
+     "date": "2026-12-16",
+     "owner": "Cooke Shane",
+     "code": "S",
+     "shares": 6218,
+     "price": 61.9052
+    },
+    {
+     "date": "2026-12-16",
+     "owner": "Cooke Shane",
+     "code": "S",
+     "shares": 140,
+     "price": 63.487
+    },
     {
      "date": "2026-12-04",
      "owner": "Gaffin David Joseph",
@@ -129,13 +150,6 @@
      "code": "S",
      "shares": 2035,
      "price": 46.17
-    },
-    {
-     "date": "2026-10-02",
-     "owner": "Gaffin David Joseph",
-     "code": "S",
-     "shares": 2034,
-     "price": 41.03
     }
    ]
   },
@@ -216,18 +230,6 @@
   }
  },
  "parsed": {
-  "0001193125-26-395892": {
-   "ticker": "DFTX",
-   "owner": "Vallone Carol A",
-   "txns": [],
-   "filingDate": "2026-09-18"
-  },
-  "0001193125-26-395893": {
-   "ticker": "DFTX",
-   "owner": "Krebs Andreas",
-   "txns": [],
-   "filingDate": "2026-09-18"
-  },
   "0000912282-26-001293": {
    "ticker": "HELP",
    "owner": "Halstead Michael",
@@ -745,6 +747,31 @@
    "owner": "TRAVERSA SERGIO",
    "txns": [],
    "filingDate": "2026-12-15"
+  },
+  "0001520262-26-000139": {
+   "ticker": "ALKS",
+   "owner": "Cooke Shane",
+   "txns": [
+    {
+     "code": "S",
+     "shares": 15317,
+     "price": 61.1264,
+     "date": "2026-12-16"
+    },
+    {
+     "code": "S",
+     "shares": 6218,
+     "price": 61.9052,
+     "date": "2026-12-16"
+    },
+    {
+     "code": "S",
+     "shares": 140,
+     "price": 63.487,
+     "date": "2026-12-16"
+    }
+   ],
+   "filingDate": "2026-12-16"
   }
  }
 }
