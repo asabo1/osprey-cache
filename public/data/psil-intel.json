@@ -1,23 +1,24 @@
 {
-  "updated": "2026-12-18T02:47:22.580Z",
+  "updated": "2026-12-18T08:53:33.633Z",
   "counts": {
     "total": 91,
     "crit": 16,
-    "warn": 6,
+    "warn": 7,
     "bySource": {
-      "Yahoo": 1,
+      "Investing.com": 4,
+      "Investing.com UK": 1,
+      "Kalkine": 8,
+      "Yahoo Finance": 9,
+      "TradingView": 9,
       "StockTitan": 1,
-      "TradingView": 8,
       "scanx.trade": 6,
       "GuruFocus": 7,
       "Psychedelic Alpha": 2,
       "Psychology Today": 1,
       "kalkine.ca": 8,
-      "Investing.com": 4,
       "www.tokenpost.com": 1,
       "Seeking Alpha": 3,
       "kalkine.com": 3,
-      "Kalkine": 7,
       "Nasdaq": 1,
       "TipRanks": 2,
       "Marijuana Moment": 1,
@@ -29,24 +30,21 @@
       "Demokratis.co.id": 1,
       "Peradaban.id": 1,
       "marketscreener.com": 1,
-      "Yahoo Finance": 9,
       "Clinical Trials Arena": 1,
       "StreetInsider": 1,
       "GeneOnline": 1,
-      "Investing.com India": 1,
+      "Investing.com Canada": 1,
       "Longbridge": 1,
       "Quantisnow": 1,
       "FirstWord Pharma": 1,
       "Yahoo Finance UK": 1,
       "Investor's Business Daily": 1,
-      "Yahoo! Finance Canada": 1,
       "JournalArta": 1,
       "Kalkine Media": 1,
       "Drug Discovery News": 1,
       "BigGo Finance": 1,
       "Benzinga": 1,
       "BioPharma Dive": 1,
-      "Gadget Review": 1,
       "Endpoints": 1
     },
     "byTier": {
@@ -56,18 +54,84 @@
   },
   "items": [
     {
-      "id": "0806b023c471",
-      "time": "2026-12-18T00:33:00.000Z",
-      "source": "Yahoo",
+      "id": "0f963f13c426",
+      "time": "2026-12-18T08:40:37.000Z",
+      "source": "Investing.com",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "sector",
       "severity": "INFO",
       "direction": "NEUTRAL",
       "impact": "LOW",
-      "title": "Stage 4 cancer patient shares experience with psychedelic mushrooms",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTG5NYnRHbVl2RUpRSGt4WWlpZHlaWWxqRmtJcU9YRFpiLXhSdDB5bWNBbDQzQ2VPTEtOejl2RUFwcERfOHhtSEdwZkdzYVZyUm5Qd2l6UmpsTW14SW1sZi0zX09DMmgtRW1sN3pHR0UxN0VEM1J1dWlVY2kzbjFNM0Zfd08?oc=5",
-      "tickers": []
+      "title": "Definium Therapeutics CEO sells $321,514 in stock",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcFkxdjNHRnl1N0JfSUw4MHlhQVdwNkd2S2U4akdJT093MGtxUkEyVGZqUE9NblN6MjFkSXdVWXZxSk0yN2RGN2NDV3gwajkwNnZxZEc5SHNlVjFPTUExWHJXdnlQZE5mZkoyam5KaUcwel82N2JVbHZHMmktazZkTWRaVk1FZmhib2Y0RjZRbm81SkJTZjNPdWNXTmdzMW1VdVhWclFzdDhveVZ5QmJwSnZn?oc=5",
+      "tickers": [
+        "DRUG"
+      ]
+    },
+    {
+      "id": "558114faef2c",
+      "time": "2026-12-18T08:36:00.000Z",
+      "source": "Investing.com UK",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Form 4 Definium Therapeutics Inc: Robert Barrow (Director, CEO) For: 15 December",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbmlZT2I0YWtsMlFOMFpSdUp4NDQ5LXQtUGIxNXFQTDJ5VWNKUVNKaFpqZHVTMGZydzZaWGVxSnlXMXRfbl9HcFpCaGloSHRmMW1JUU1wa2dTUE1vcm9JdXZaVGxQMUhaQ0lGTG9SUlUyYWNKbHNBNEJaWXkyY2k1dGYyY3hVRlBaa0k5SXZrUWx1bFVOSGF6dHhMd09wWG5ENjhGbUgxVWxjSFZLWmdVZzRRQm1lRFRwOGRjZkhIaE1hQktKejlFNjFZeGJqRGdtYXc?oc=5",
+      "tickers": [
+        "DRUG"
+      ]
+    },
+    {
+      "id": "54b2788cdf33",
+      "time": "2026-12-18T06:56:00.000Z",
+      "source": "Kalkine",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "BEAR",
+      "impact": "LOW",
+      "title": "Could Compass Pathways (NASDAQ:CMPS) Donate COMP360 Psilocybin to the U.S. Department of Veterans Affairs?",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOWxaSGppREVLQnNpdXhfTy1MY0pSOXJWQ1Q0WGVocGNua1JBSWZjd042UlRqemxPSklZdjI5ZDJOcGpoaGMxU3JlMGRRWWVCUmhrY3ZvUXFSVXg5Q3dlSmJWR0JycERLeklGQ1VVR21McVdTSy1KRHBTY0hwQUZiSkN2WUxwMkpXbnZsXzA1aG14d2NyLW1BanRVcl9DQjdPSjNpeFMwMHJaZ0N6eGhxejZxQ2kzV0FONHNKQmdrTDNreWJkVlJDdkhHclU2bGZ0Q1V0TG9R?oc=5",
+      "tickers": [
+        "CMPS"
+      ]
+    },
+    {
+      "id": "b8558b4eb636",
+      "time": "2026-12-18T06:16:00.000Z",
+      "source": "Yahoo Finance",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "WARN",
+      "direction": "NEUTRAL",
+      "impact": "MED",
+      "title": "Is GH Research (GHRS) Already Priced For Its Phase 2b Win?",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQU1FTFltam1Fejh3NXpqZ0M3eFYteEVzbWZ2MUkxdXBqTFVQT2d2M1VkV2RFeW1xcTJEb1BQblJ4emljY1JDYnltcVYyYkxKdWJRaDZicnFtalM0aV81aUJzcTFsZTU5WXVyeldQZko4REhCYzEtRklnWGlNNlMwNTQ4Z210dW9sSVFveU1mM1N6WEl2WWdn?oc=5",
+      "tickers": [
+        "GHRS"
+      ]
+    },
+    {
+      "id": "9ac3c70226cf",
+      "time": "2026-12-18T06:12:00.000Z",
+      "source": "TradingView",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "trial",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "NRx Pharmaceuticals Outlines 2027 Trial Plan for Experimental ALS Antibody",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORmdOX0t6Ui1DZVZyWHZnbGFJbl9kMTJjV2gySHlpWlA1MDR1Qlp3ZkRLdGlHc01UdEpudVNDQVhyNzF5UFhua1BBZktabnVTM1lKOFkteTBFeTV4OXBhc3dOWWE0YlNaWjZlRUxwTnF0MFJGYktQOVByUEZ4TVRKVGkxcmhYbXdoQlp0MGgydXZmZ3RMbzh4eW5zYmJmdXM2OVVRSUFzS1pwcXlNZXBHeXZGRFZyamgwZW9SNmwwWWN1MkxlbGpycHpHMDFZTFYy?oc=5",
+      "tickers": [
+        "NRXP"
+      ]
     },
     {
       "id": "83c8ed83bbe7",
@@ -116,6 +180,20 @@
       "tickers": [
         "DRUG"
       ]
+    },
+    {
+      "id": "04689db439c8",
+      "time": "2026-12-17T19:32:32.000Z",
+      "source": "scanx.trade",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "BULL",
+      "impact": "LOW",
+      "title": "Compass Pathways analysis shows COMP360 support is distinct from psychotherapy",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlFlUm5rZjhJMVBhb0RNdlNzTlBPcjhhZXItWTNtN0Fudml3UVQ5WTZfZ2F1Ym9UQUFNNS1UTnJSWTd0ajhkN3pMcEhHSmZKU09ia2ZwejJWSy1ZWF9UT3dWT0VrLWlvdW9EQlFDbUdfWVFQZ0RKcXZzMVVpa2hTOTl0Y1dTWWxKR2NJUFJwd25pM1ROT0gtcFFONVNYaWpocW5IUWwxR05peXhyQjZGcVJVTQ?oc=5",
+      "tickers": []
     },
     {
       "id": "2a3b37085253",
@@ -910,9 +988,9 @@
       ]
     },
     {
-      "id": "d96ec1d363f0",
-      "time": "2026-12-17T02:54:49.000Z",
-      "source": "Investing.com India",
+      "id": "d8b7dd388ff5",
+      "time": "2026-12-17T02:47:16.000Z",
+      "source": "Investing.com Canada",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "sector",
@@ -920,7 +998,7 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "Form 4 Alkermes plc.: Shane Cooke (Director) For: 16 December By Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcHp0SkZiNVo4N1I5d3ZGWDdUN2s3Z1Q5SV9WRGtBMVNVaDNPSkxWN3BnYXVaTGM1RFN0ZW1ZOWk2OU9pQ2s2c0xDbVhfZll5LVZYVHRyQ3ltM2ExdFRNNFhhRjNwczZYcW5kZU5nU042My1CYURucXFES21haGFoZGpuN2VGR09ieWNhNHlsTk5KaHVOeXhCS2dVaGlqSE9LTDhkM2xfM0JFX20wVnY2UFg0eGZmdFZz?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSmkzN2g1OElIUkhjbXE3TE1MQTRjLTBDZHdRd0l4V2VkelBhM2tiTHh0M01HQWFxTkNyekxaUTdlc3FXLTRZbE40NVIyMHdEZXVnYVVaTEwtbVpuX1RHYV9Xd05YTVctaTctMmdNdk9WVTN3N2dmaWlCYjNLZktKMVMtQ2Z4V0pZM1M0NGh3TERVbW1sT3NreDlaSVdwZzB0RkFKbm4yMjd4VzVsX0xPTEx5NnFUTUE5?oc=5",
       "tickers": [
         "ALKS"
       ]
@@ -1088,37 +1166,6 @@
       ]
     },
     {
-      "id": "04689db439c8",
-      "time": "2026-12-16T20:49:26.000Z",
-      "source": "scanx.trade",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "Compass Pathways analysis shows COMP360 support is distinct from psychotherapy",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlFlUm5rZjhJMVBhb0RNdlNzTlBPcjhhZXItWTNtN0Fudml3UVQ5WTZfZ2F1Ym9UQUFNNS1UTnJSWTd0ajhkN3pMcEhHSmZKU09ia2ZwejJWSy1ZWF9UT3dWT0VrLWlvdW9EQlFDbUdfWVFQZ0RKcXZzMVVpa2hTOTl0Y1dTWWxKR2NJUFJwd25pM1ROT0gtcFFONVNYaWpocW5IUWwxR05peXhyQjZGcVJVTQ?oc=5",
-      "tickers": []
-    },
-    {
-      "id": "822c6ec980d9",
-      "time": "2026-12-16T20:40:26.000Z",
-      "source": "Yahoo! Finance Canada",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Definium Therapeutics, Inc. (DFTX) Stock Price, News, Quote & History",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tVEpGelRENGFNRjdVOWJRdmRKSHZFOXZlcnY3LTdlZHFFY3hrRW0wcWpEOF92blFZZjBabHVSbHd2VDAwMWdHWFBJMlVXN0pMX3c?oc=5",
-      "tickers": [
-        "DFTX",
-        "MNMD"
-      ]
-    },
-    {
       "id": "6e4775e2e097",
       "time": "2026-12-16T20:09:17.000Z",
       "source": "Yahoo Finance",
@@ -1132,22 +1179,6 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONEpXeUtnSjNtUVE0V2Z5R2U4MXdWODBxU1Z6NlFjaGNzZGlqSDhpRjNGcFowT2lldWE4cnVtOE55ejJ2cGlYWkJ2a1BRZU5MaEx1RDJRRmpVekIwQnFXWXNTdUwyYTFQQVRzNDAxSU9HVmVSSGhVNnpTT2NQbWRxZ2daUG9GdGFNc0lOWlo1VjdxdjdvYWNpcU9oV3o?oc=5",
       "tickers": [
         "ALKS"
-      ]
-    },
-    {
-      "id": "28a19cf3acd8",
-      "time": "2026-12-16T19:55:56.000Z",
-      "source": "scanx.trade",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Definium Therapeutics issues 115,600 stock options to six new hires",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenE1X0UwdGtRUnF1YndnRk1MLTJLUDhlZFdHQl93bWJOSE9qVFFxT3h3VUUyM3g3MXEwaUFxdEhRU1FPTHdsOE4teERHbDZkSTN4M0tWbmplSlRBV2pBZkFOQUhIOUE3RUxYQUtWX1ZhZEFGR0xsYTdjN2k5QVNnM2tYcXNBMzlvLU1IM1M1WEFsMmxMMXhfQnpyeHNUVE9xRnloalRWdFZESzlZQWNMcTRHNEg1RlRaY0RIWlZfeWQ0UQ?oc=5",
-      "tickers": [
-        "DRUG"
       ]
     },
     {
@@ -1214,6 +1245,22 @@
       "tickers": [
         "DRUG",
         "ALKS"
+      ]
+    },
+    {
+      "id": "104725a123e2",
+      "time": "2026-12-16T19:11:54.000Z",
+      "source": "scanx.trade",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Compass Pathways grants inducement awards to eight new employees",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUt3N0ZuSWNvLWxBUnowMDNFcVFUeTNPNWQxODV1LVRIUnlzZk9FMVgtb05paHIxY0hJaW1ZSTBXblJyTDdwNTBKanVGZ0RCMWRCNWdrS0hBc2h5NVNDcEtXNWNkak5ZMnN3V21aWUJYa0ZpM1lBbEdaaXV0VGtJSnBMQWhVak5YUE9SVHB4cVRkc0RjcElDd2VUdjZpQ3hsdGRPTVJIeEJnRXJhMjhaZWk4TS0yaXNoN0xtRzFR?oc=5",
+      "tickers": [
+        "CMPS"
       ]
     },
     {
@@ -1427,52 +1474,6 @@
       "tickers": [
         "ALKS"
       ]
-    },
-    {
-      "id": "81983c784de5",
-      "time": "2026-12-16T16:22:51.000Z",
-      "source": "Investing.com",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Jefferies raises Alkermes stock price target to $95 on strong trial data",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZlRzbDVrM2pzOE5XVlZEMGM3MS1YU0hEV1VJTzc0Y29KVklJcXNZdG5TRENLdndfQVVwOVNwVmlCZ01CbUxUODJmUmJoSUY5X0ZiYnROWEhqYVQ1TWxPS3FMOWFJYm9SY3I3emhOUnFlSDNsMTJkSDdyRUM3NkNnU1JFMWhQNFlfUEc3cmtWMC1HbHZxZnZYdUxyWThZckNnSE9jMWRVZU1VVFZqQkpURG12bFlkWGx5VUxkRlRUYkVCdGg3NHRmaFVPaw?oc=5",
-      "tickers": [
-        "ALKS"
-      ]
-    },
-    {
-      "id": "6bfc671934c7",
-      "time": "2026-12-16T16:08:04.000Z",
-      "source": "Yahoo Finance",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "How Pipeline Expansion At Neurocrine Biosciences (NBIX) Has Changed Its Investment Story",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS25oSDRPZDNRUk1FaUdTNE85UXRIcm02b1puWGNzYmdoTzdxRDdhcFpTdHk0NnpXSm52X2xaOEcxZGdXZVlETDM3MW9KU3NENTVwTHNaMUZwbFVNamNXbF9XVXhuZ2ZwdktNcEFmWVo2d0l2Z0M4eVNKR0tTMVZzUkhJdmRKRmlfMHRkUVNHX1A4aGRBOGhOaHdIbU1ES21zMWd5N1VvS1Y2WFE?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
-    },
-    {
-      "id": "35d307d76381",
-      "time": "2026-12-16T15:15:31.000Z",
-      "source": "Gadget Review",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "British Biotech Files to Put Synthetic Psilocybin Through the FDA",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1NYcjFFcjQzLTVwNzhGb3lIUHNuVVFVcG01NzdPMzFNOVJxODlvMURKUjBNVjNXRlV2SEZrZzR0NnZuSVpES3R3ejVGdW9ZR3RNdnB3blZod3FiWXBab2hCOVdEc1RYSTRMMFVXZmpUaHY1MDk5SENvUXNNQTBBWmRLc3FCbVRfMTdjUXNXT0gzNnNSbEhCUC1B?oc=5",
-      "tickers": []
     },
     {
       "id": "58f204fad73e",
