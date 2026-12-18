@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-17T23:35:40.067Z",
+  "updated": "2026-12-18T02:47:22.580Z",
   "counts": {
     "total": 91,
     "crit": 16,
     "warn": 6,
     "bySource": {
+      "Yahoo": 1,
       "StockTitan": 1,
       "TradingView": 8,
-      "scanx.trade": 8,
+      "scanx.trade": 6,
       "GuruFocus": 7,
       "Psychedelic Alpha": 2,
       "Psychology Today": 1,
@@ -18,6 +19,7 @@
       "kalkine.com": 3,
       "Kalkine": 7,
       "Nasdaq": 1,
+      "TipRanks": 2,
       "Marijuana Moment": 1,
       "Simply Wall St": 1,
       "Psychiatric Times": 1,
@@ -27,7 +29,7 @@
       "Demokratis.co.id": 1,
       "Peradaban.id": 1,
       "marketscreener.com": 1,
-      "Yahoo Finance": 10,
+      "Yahoo Finance": 9,
       "Clinical Trials Arena": 1,
       "StreetInsider": 1,
       "GeneOnline": 1,
@@ -39,12 +41,12 @@
       "Investor's Business Daily": 1,
       "Yahoo! Finance Canada": 1,
       "JournalArta": 1,
-      "Stock Traders Daily": 1,
       "Kalkine Media": 1,
       "Drug Discovery News": 1,
       "BigGo Finance": 1,
       "Benzinga": 1,
       "BioPharma Dive": 1,
+      "Gadget Review": 1,
       "Endpoints": 1
     },
     "byTier": {
@@ -53,6 +55,20 @@
     }
   },
   "items": [
+    {
+      "id": "0806b023c471",
+      "time": "2026-12-18T00:33:00.000Z",
+      "source": "Yahoo",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Stage 4 cancer patient shares experience with psychedelic mushrooms",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTG5NYnRHbVl2RUpRSGt4WWlpZHlaWWxqRmtJcU9YRFpiLXhSdDB5bWNBbDQzQ2VPTEtOejl2RUFwcERfOHhtSEdwZkdzYVZyUm5Qd2l6UmpsTW14SW1sZi0zX09DMmgtRW1sN3pHR0UxN0VEM1J1dWlVY2kzbjFNM0Zfd08?oc=5",
+      "tickers": []
+    },
     {
       "id": "83c8ed83bbe7",
       "time": "2026-12-17T22:30:35.000Z",
@@ -132,7 +148,7 @@
       "tickers": []
     },
     {
-      "id": "7b66e7b694e3",
+      "id": "15f7b8edc6ee",
       "time": "2026-12-17T17:56:59.000Z",
       "source": "Psychology Today",
       "sourceKind": "gnews",
@@ -142,8 +158,24 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "Psilocybin: Recreational Use Versus Clinical Use",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb3R0blFMbVJFWXNwUGd0UXY0QnNkZkdrUW5TVXVrbk5Qc1FjS1hsQ1ZoNXVpNndNWVQ5Q3NKN1lESnRBdEpZSVZGNDczclpzZVlUdHFRT1BEMnIxdGhGdUtWbDRqNUJrMHN0VWM2aHg1Vmh1amcyenFUdkJ5ZFp2SWk5V0Y1THlJcWNKTWhjZGZjc05nUkNtMW9KUzhsRDNMTnNwQWx0Mm9VT0R0WlZ6N3VZWTNfNGkyVnc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa25Qblkwd1hZTmt6eVduejdCeDhsaHh4Q1BMMEgzbnBqQV9WZUpvekRZcnk0M0xVdE9yWmdvckE5ZUdSbjhqUWRxMl9rOGt1clhtVDhSaFBCX1JwLWF5OTVid3c3ZUpHQ1NyaGZZT0JRMEo0Q0ZfRk9PWkhZX3JZQmVDSmpjUVh3elFUM1dDcmg4anRmT1NRYmhKNFkxVDZGRml2M25hU3FrcWpXcXhrcEI2TzVVYUZ3ZEE?oc=5",
       "tickers": []
+    },
+    {
+      "id": "151026e0a792",
+      "time": "2026-12-17T17:43:08.000Z",
+      "source": "scanx.trade",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "trial",
+      "severity": "CRIT",
+      "direction": "NEUTRAL",
+      "impact": "HIGH",
+      "title": "Definium's DT120 Meets Primary Endpoint in Phase 3 GAD Trial",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGlpaU1iVjdMQ2ZWcjhyc3ljZE1iLXprR1RaWEl2ZUZjRzIwNmMwcGw1N0pFR3JoV1p0RGswYlJXYTJXUDAyWFFqeWFuRWFmT2F2YUtQVUJZMkk5cXAxejg1MmZmanNpcDdCN1BPZF84aGVVVDFyYnpOQjc5SHhINUJ5SUU5VXJYUmVWOUllV1M3RUZSTFVuTzlTYlRaajhjY04wWV9NR3lNVWpybUhtaEFudnBnVnU1?oc=5",
+      "tickers": [
+        "DRUG"
+      ]
     },
     {
       "id": "d4dff6ff58b4",
@@ -432,6 +464,20 @@
       ]
     },
     {
+      "id": "5e90d323f2fd",
+      "time": "2026-12-17T15:35:41.000Z",
+      "source": "TipRanks",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Psychedelic: Compass Pathways plans to donate COMP360 psilocybin to VA",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb3FGR201cWNiU2ctYzZSdkNQUWlIUnhuMjNnRkdOZUgzbHEzMEdsLUNsajZzbzA3a21uVThLbDk0cnJnRzlHdW8tVm1VTXJaNlhoVnhXaXMwaTdINkZIRkxZekVYZEhfUTdyc24tUGNBeUhNM2J4b080ZHpfUVRqMVd3NEg5Nl8xVGJxVUFDQl9kbTE2bVFUWUlhYWJiNGVidjJQd1hZQ3ZERW1MZW52VWhDM1pKSUhVbnB3?oc=5",
+      "tickers": []
+    },
+    {
       "id": "6d64521ae698",
       "time": "2026-12-17T15:11:31.000Z",
       "source": "Marijuana Moment",
@@ -705,22 +751,6 @@
       "tickers": []
     },
     {
-      "id": "8935b3819ed8",
-      "time": "2026-12-17T12:09:28.000Z",
-      "source": "Yahoo Finance",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Alkermes (ALKS) Stock Gets Fair Value Bump As Orexin 2 Optimism Builds",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTDFzM0NDTERONGozUmJGR0VNNXZlWEhPXzNVNmJRUFk2UGNGdmE4R0NTN2t2eGlrVkZ1VV81cEJncEhoT3hOV3pGa2h5WjZHdGZuWG5vM01xNldIQmRyaVZPcTJsOWR6LXZ1dVZCblcza2ZMYWdyMnpUcGpYMGpLNm1ZZmN6NHQ0c0oyVTNEY01pY0Vha3p6YjNn?oc=5",
-      "tickers": [
-        "ALKS"
-      ]
-    },
-    {
       "id": "271f045d1008",
       "time": "2026-12-17T12:04:25.000Z",
       "source": "GuruFocus",
@@ -750,6 +780,22 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmk3UGp1QU1rSjFNc2tNZmh1V25tMFgybklkekxXS0FqSWpLOVdmUlVnR3Vwak1ybDh0b2ZBUEU0LVl2MnZTbjV0aEYzZkJTNXd1R0wzaHlTTHB2RTc5eWdrYkZUZkwzSjJFYlZQb05YTkVVc0xuMnV1TDhGenlGTi1UbUJYdl9HQm5CdkNpNnN2bUc5dTV3TDBOS1h2eVNON1FHTkhjOUk?oc=5",
       "tickers": [
         "ALKS"
+      ]
+    },
+    {
+      "id": "bc932e88e6ff",
+      "time": "2026-12-17T11:36:25.000Z",
+      "source": "TipRanks",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Compass Pathways expands relationship with U.S. Department of Veterans Affairs",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS1dnOTFqWHF4RzlIbEw1YW9pUS1zZThFOTVOWjRYNkRwVUdudlZLVmhPWUUwY0dWZHJlWU9OdWlINV9RaFROcXJaYl9jOFlULXg0WkpGaHNxb1BCSWFCSHlINXUyVDJyTnh4QzFsZk43Ry05SmF2VXdzOXZNLVQtMjJORVZsd0RvZmFMTldGcFZuOXlUbjdEMjNlOHp6R3IweFBwM3RITXNkODFSd250Vl9tS0Exc2htWG9jNjNuZDZEUWF0R04yTmNwRWFpSGNWVjlmOFV3ZXlDc05hR0E?oc=5",
+      "tickers": [
+        "CMPS"
       ]
     },
     {
@@ -1138,22 +1184,6 @@
       ]
     },
     {
-      "id": "e2ea7eaf4c2d",
-      "time": "2026-12-16T19:19:20.000Z",
-      "source": "scanx.trade",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Canaccord Genuity raises Helus Pharma price target to $58",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1kxRF94NF9oUjNOanlaUkNFVi1GbkhzUm16WjAzbmJPT0owQ1ZueFlOeFJiWTRIa001VDgtNzEyTVlzOE42WlNvdEN3a3BaQy1FSjJfMDVlY3B4S0hXWk9Jc3ptWTdIWDQ5MVNnM2ljQ2V3RHVCckxzYmdWazJWc3Eta0FoZk80UDQyOU5fR3NubFlGTzNHb2JSWVZWZmUwNlJFUGZuY2VBaWl4X3NZ?oc=5",
-      "tickers": [
-        "HELP"
-      ]
-    },
-    {
       "id": "6405f6fa8e46",
       "time": "2026-12-16T19:18:23.000Z",
       "source": "Investing.com",
@@ -1167,22 +1197,6 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU1FmZFFhOEI5Q01RdkN5aGU4ZG1LUXpIekpzNjlhS3lfeGw2M2hvVVRQT3o3T1YxZmFCWXJuS3NuQVhQbmVMSzk0Y0lTTU1DRVNWckNSNWpfOFlYYTVBTDJJNU5KLTVyRlFYdFg3ZlI5aldwcXctVThxVVNFQnh5dEZlNm83dTllRUl3ckFBYzR0NUZKRlVPVEtPN0VkTFlweTVvTkFSVXp6S3ZNYjB0SFZfM3pYUVlMYzFMRDJMdlVVejNqY3pMdGl3?oc=5",
       "tickers": [
         "ALKS"
-      ]
-    },
-    {
-      "id": "151026e0a792",
-      "time": "2026-12-16T19:16:26.000Z",
-      "source": "scanx.trade",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "CRIT",
-      "direction": "NEUTRAL",
-      "impact": "HIGH",
-      "title": "Definium's DT120 Meets Primary Endpoint in Phase 3 GAD Trial",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGlpaU1iVjdMQ2ZWcjhyc3ljZE1iLXprR1RaWEl2ZUZjRzIwNmMwcGw1N0pFR3JoV1p0RGswYlJXYTJXUDAyWFFqeWFuRWFmT2F2YUtQVUJZMkk5cXAxejg1MmZmanNpcDdCN1BPZF84aGVVVDFyYnpOQjc5SHhINUJ5SUU5VXJYUmVWOUllV1M3RUZSTFVuTzlTYlRaajhjY04wWV9NR3lNVWpybUhtaEFudnBnVnU1?oc=5",
-      "tickers": [
-        "DRUG"
       ]
     },
     {
@@ -1203,22 +1217,6 @@
       ]
     },
     {
-      "id": "104725a123e2",
-      "time": "2026-12-16T19:11:54.000Z",
-      "source": "scanx.trade",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Compass Pathways grants inducement awards to eight new employees",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUt3N0ZuSWNvLWxBUnowMDNFcVFUeTNPNWQxODV1LVRIUnlzZk9FMVgtb05paHIxY0hJaW1ZSTBXblJyTDdwNTBKanVGZ0RCMWRCNWdrS0hBc2h5NVNDcEtXNWNkak5ZMnN3V21aWUJYa0ZpM1lBbEdaaXV0VGtJSnBMQWhVak5YUE9SVHB4cVRkc0RjcElDd2VUdjZpQ3hsdGRPTVJIeEJnRXJhMjhaZWk4TS0yaXNoN0xtRzFR?oc=5",
-      "tickers": [
-        "CMPS"
-      ]
-    },
-    {
       "id": "027d5a3243c6",
       "time": "2026-12-16T18:55:21.000Z",
       "source": "TradingView",
@@ -1232,23 +1230,6 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0VXbGlUclREWHZHWWRCOUYzVDVDSkhIUFF2bUZHNGRJc1Vwd012RXJva0h1ZjFNa1p0cTZ6RDBVTkd4MG1mcV9ROVlTTkJSVmx4c1RzckVlY0M4REVOcmNONzYzMmZQN2xWZ2xTSmQtVGlmM1ZReUE0ME5kNXE4ejc0QUgxRVVFcVpyU3VkS1V5MnlpUkZ1ZUoxeF9BSWd3b2VyNlN5QzBfbDQ0VUZzZ0ctSjNuclNmSVVFZzA0U0FSTk91bzhacDQxVQ?oc=5",
       "tickers": [
         "ALKS"
-      ]
-    },
-    {
-      "id": "935e1d1323d6",
-      "time": "2026-12-16T18:36:02.000Z",
-      "source": "Stock Traders Daily",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "DFTX Holds $32.80 Support, Eyes $42.16 Resistance",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYXRZUkVzckJYNV9COWk1ZDRTWmxjVXV3VzM0MlJaYlpTamF1WHJQdFZPTXJJaFNqb3pzNTl6TFROTlBlcTBhTEJaSHRtSV9xak1TY2ZpWEszdmJMM3dldkZoWDJRVUN6MWhwUUdPNlFrZkFrcWlBdGE5Z3dYeU5OVmlDTTR5YzZKay1XUTJQbUEtLVR4RjZaX0JsNEk0eXo1ZFppYW5sWXVmRjFCUU1QdWV3V0YwMEtMd3FJUXFzRExzRUJpdnc?oc=5",
-      "tickers": [
-        "DFTX",
-        "MNMD"
       ]
     },
     {
@@ -1478,6 +1459,20 @@
       "tickers": [
         "NBIX"
       ]
+    },
+    {
+      "id": "35d307d76381",
+      "time": "2026-12-16T15:15:31.000Z",
+      "source": "Gadget Review",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "British Biotech Files to Put Synthetic Psilocybin Through the FDA",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1NYcjFFcjQzLTVwNzhGb3lIUHNuVVFVcG01NzdPMzFNOVJxODlvMURKUjBNVjNXRlV2SEZrZzR0NnZuSVpES3R3ejVGdW9ZR3RNdnB3blZod3FiWXBab2hCOVdEc1RYSTRMMFVXZmpUaHY1MDk5SENvUXNNQTBBWmRLc3FCbVRfMTdjUXNXT0gzNnNSbEhCUC1B?oc=5",
+      "tickers": []
     },
     {
       "id": "58f204fad73e",
