@@ -1,29 +1,31 @@
 {
-  "updated": "2026-12-18T23:39:11.195Z",
+  "updated": "2026-12-19T02:44:04.809Z",
   "counts": {
     "total": 90,
     "crit": 15,
-    "warn": 4,
+    "warn": 3,
     "bySource": {
+      "NAI500": 1,
+      "Nasdaq": 3,
+      "TradingView": 9,
       "Investing.com Nigeria": 1,
-      "Investing.com UK": 2,
+      "Investing.com India": 1,
       "Quantisnow": 2,
       "StockTitan": 2,
       "BigGo Finance": 1,
       "Military Times": 1,
       "The Motley Fool": 2,
       "JournalArta": 2,
-      "TradingView": 8,
       "The Globe and Mail": 1,
-      "Nasdaq": 2,
       "Dealroom": 1,
       "Yahoo! Finance Canada": 1,
       "ChartMill": 1,
-      "Investing.com": 4,
+      "Investing.com Canada": 2,
+      "Investing.com": 3,
       "Kalkine": 5,
       "Yahoo Finance": 8,
-      "scanx.trade": 7,
-      "GuruFocus": 7,
+      "scanx.trade": 6,
+      "GuruFocus": 6,
       "Psychedelic Alpha": 2,
       "Moomoo": 1,
       "Psychology Today": 1,
@@ -43,7 +45,6 @@
       "marketscreener.com": 1,
       "Clinical Trials Arena": 1,
       "StreetInsider": 1,
-      "Investing.com Canada": 1,
       "Longbridge": 1,
       "Investor's Business Daily": 1
     },
@@ -52,6 +53,52 @@
     }
   },
   "items": [
+    {
+      "id": "1be5c859db7a",
+      "time": "2026-12-19T01:45:16.000Z",
+      "source": "NAI500",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "BULL",
+      "impact": "LOW",
+      "title": "Compass Pathways Surges 28% Weekly on Bullish Analyst Coverage, Psilocybin Therapy Regulatory Progress",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMXkyTXdTNjJwajN5bVd0Ri1Xb1NTWkFEdXlyN3hTR1J2a2xBOUVheFFNSHBXdnV6ZmotREZKRmU5eGxsei1mXzFYWnJuTGdTNThkSS0zYjRadnZZT2VmNGszZFVpRnEwdE5hcGdaWGRuUUt3MHp5ZnV3eElRZFBuc0pfZ2VFM3lFVXlKazJjZk83TVNOd1lGNm5EcW42X0YtdDBCMWppeHNQN0JMTDdlbE5xS2N5TGRqWTI5bm4xdUFGNERvX0YwYzI2ZE9CQQ?oc=5",
+      "tickers": []
+    },
+    {
+      "id": "9ac053642f57",
+      "time": "2026-12-18T23:39:00.000Z",
+      "source": "Nasdaq",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Vistagen Therapeutics, Inc. Implements Workforce Reduction and Cost-Cutting Measures",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDhra3BvWXdDN0ZPU2tmMF9zUWl0N3ZZZ3hmTFRXdXJxcUY1SWxiZVZad1JFTnRCZmREcmg5WVZGUUg5YUVWOWlvMGFrRUFjaXN0ZGQ4Y1RlQmwwTUp1dFdHaFpnY1Y0dGFkSkUzLTdIcWktVW1EWF9sQ3ZKY1FrYnpyXzQxZGh1VzFYT0o2eVdNY1JrcU1HRzNoV3RMQVkzeHNtTEctOW8wejBDdmhvVTloRHA?oc=5",
+      "tickers": [
+        "VTGN"
+      ]
+    },
+    {
+      "id": "647dd29035c7",
+      "time": "2026-12-18T23:17:49.000Z",
+      "source": "TradingView",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Vistagen Therapeutics - Implements 36% Workforce Reduction On December 17, 2026 - SEC Filing",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNGNuTGs0aUNidWZSYUVBSnU1emhBQjJQN1JEM2Q5TktDTEhHMGJNUi1TZzlScFgwdEoxa0ZqZ1RKVElnZjNHTnJFYS1xLXUwUk42S3dTVTNyd09uOHIzTm1xWmg1TWFILUgtXzF1QXBQLVJlenZKX096T3N4RUcyNlNJUWxWUnBFVlhEc3FzWk5iMTl4VXJXVmtoNGxsRUdoVl82VWhZR2dsWkFQRVhfZTVzeWdJV25reWlVQlNuYjJJMTh0ZUE3WEFXQ2xNR054OTkyT3c3cVBFLUktUVU3eW9pdUF1azZKWnE4Ng?oc=5",
+      "tickers": [
+        "VTGN"
+      ]
+    },
     {
       "id": "c8949e5c2500",
       "time": "2026-12-18T23:16:04.000Z",
@@ -69,9 +116,9 @@
       ]
     },
     {
-      "id": "61ab584e6fa8",
-      "time": "2026-12-18T22:12:00.000Z",
-      "source": "Investing.com UK",
+      "id": "d9eb89f23487",
+      "time": "2026-12-18T22:23:36.000Z",
+      "source": "Investing.com India",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "sector",
@@ -79,7 +126,7 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "Form 8K NRX Pharmaceuticals Inc For: 18 December By Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ19uTnY0bmRUR0JzdWRHVW94WjNCWXg1WG5tcGdXdjRYa0xzRnd3bDRCbVc2SUh0cnlSZEIyaUJOSU9peE9xRjMzZHh0MHNBTEJocTV5Wk03T0tCRDBBekV1UzM1dEJiQk5GOHYyTVE1NXNUQ3pydEQtZnFzemI3ZUI5eThCUDE4d0RuLTRnSjBoV3BqRVBnUVlNRnpXWHVTZURPZ3RYWUUtd3At?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZXQ3U0VSTk1oM1ZiZGFjQngxQlBWMWRuOFl6d0p4ZWhXZ2EzVnlobTJlNF9sT1NZczhJelZJWE9LUXZHem1ZNFRLUVlPcVBkcUI3eXlDaHhWVFE3V0xMV1FOU3NzM0lUc1NZbXFoQk1OZzBraHc4eEgxbFdRNFZqMzl2dFJzM2hwYjFiZGJjNVo2NWpjd2JmRDBaTm9DQ3JjT0I3Vm1PM1FfU0Fo?oc=5",
       "tickers": [
         "NRXP"
       ]
@@ -273,6 +320,22 @@
       ]
     },
     {
+      "id": "6d19f8139c85",
+      "time": "2026-12-18T08:43:37.000Z",
+      "source": "Investing.com Canada",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Form 4 Definium Therapeutics Inc: Robert Barrow (Director, CEO) For: 15 December",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVmw4b1c1aTBKRXVCTHoydVJiYW10LXF2MUw2UER3ZkpNOThwX2dnbFRpVE9pZTZWOU1nSm5wVzA3eGhRLVhRT2kxdDN4SHhzVHlOZkQ0cm5tdjN5Y2F5WFMxa3BvOEpYa2VUUnJwSVVvRUxUUWhEcC1kTHB2UU55Zk56c2R6X0Q1aEhXWkZ4SjJiYWFMR2FEd2IxOFhDVWk1QnpNcXlZa0JxR0J5WHJKN2RnbmFCeHpON3gzUUl1OTV0ME5BVU45eW1vWG9Vc2lzTWc?oc=5",
+      "tickers": [
+        "DRUG"
+      ]
+    },
+    {
       "id": "0f963f13c426",
       "time": "2026-12-18T08:40:37.000Z",
       "source": "Investing.com",
@@ -284,22 +347,6 @@
       "impact": "LOW",
       "title": "Definium Therapeutics CEO sells $321,514 in stock",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcFkxdjNHRnl1N0JfSUw4MHlhQVdwNkd2S2U4akdJT093MGtxUkEyVGZqUE9NblN6MjFkSXdVWXZxSk0yN2RGN2NDV3gwajkwNnZxZEc5SHNlVjFPTUExWHJXdnlQZE5mZkoyam5KaUcwel82N2JVbHZHMmktazZkTWRaVk1FZmhib2Y0RjZRbm81SkJTZjNPdWNXTmdzMW1VdVhWclFzdDhveVZ5QmJwSnZn?oc=5",
-      "tickers": [
-        "DRUG"
-      ]
-    },
-    {
-      "id": "558114faef2c",
-      "time": "2026-12-18T08:36:00.000Z",
-      "source": "Investing.com UK",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Form 4 Definium Therapeutics Inc: Robert Barrow (Director, CEO) For: 15 December",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbmlZT2I0YWtsMlFOMFpSdUp4NDQ5LXQtUGIxNXFQTDJ5VWNKUVNKaFpqZHVTMGZydzZaWGVxSnlXMXRfbl9HcFpCaGloSHRmMW1JUU1wa2dTUE1vcm9JdXZaVGxQMUhaQ0lGTG9SUlUyYWNKbHNBNEJaWXkyY2k1dGYyY3hVRlBaa0k5SXZrUWx1bFVOSGF6dHhMd09wWG5ENjhGbUgxVWxjSFZLWmdVZzRRQm1lRFRwOGRjZkhIaE1hQktKejlFNjFZeGJqRGdtYXc?oc=5",
       "tickers": [
         "DRUG"
       ]
@@ -1413,55 +1460,6 @@
       "tickers": [
         "DRUG",
         "ALKS"
-      ]
-    },
-    {
-      "id": "6405f6fa8e46",
-      "time": "2026-12-16T19:18:23.000Z",
-      "source": "Investing.com",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "WARN",
-      "direction": "NEUTRAL",
-      "impact": "MED",
-      "title": "Truist raises Alkermes stock price target to $75 on strong Phase 2 data",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU1FmZFFhOEI5Q01RdkN5aGU4ZG1LUXpIekpzNjlhS3lfeGw2M2hvVVRQT3o3T1YxZmFCWXJuS3NuQVhQbmVMSzk0Y0lTTU1DRVNWckNSNWpfOFlYYTVBTDJJNU5KLTVyRlFYdFg3ZlI5aldwcXctVThxVVNFQnh5dEZlNm83dTllRUl3ckFBYzR0NUZKRlVPVEtPN0VkTFlweTVvTkFSVXp6S3ZNYjB0SFZfM3pYUVlMYzFMRDJMdlVVejNqY3pMdGl3?oc=5",
-      "tickers": [
-        "ALKS"
-      ]
-    },
-    {
-      "id": "10dae2786b60",
-      "time": "2026-12-16T19:15:05.000Z",
-      "source": "GuruFocus",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "Alkermes Stocks Surge 23.3% After Sleep Drug Succeeds in Mid-Stage Hypersomnia Study",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXdIbjNXcEhmcmgyNmU0REtfNVZhaDBJXzh5by12MWlPbnFXSXZGbkxnUWFXREFRMTJmOS1TY3p3ZFRDVXpMTlJMc0hVaW40TUF2R0pqdVgzbEIwcVo3b0dHTjVOcFpreURhRGVScHZYOUxUdXNxdFFETGpHU0E0TWR2ekFTcUs2WmQ5Yjd6bkhkZkdRZ0w3V0Y5U0ZqRXlfUGhXbnpLbEtEeE1uQVZ3T25JZnRUT3RoZmY2NA?oc=5",
-      "tickers": [
-        "DRUG",
-        "ALKS"
-      ]
-    },
-    {
-      "id": "104725a123e2",
-      "time": "2026-12-16T19:11:54.000Z",
-      "source": "scanx.trade",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Compass Pathways grants inducement awards to eight new employees",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUt3N0ZuSWNvLWxBUnowMDNFcVFUeTNPNWQxODV1LVRIUnlzZk9FMVgtb05paHIxY0hJaW1ZSTBXblJyTDdwNTBKanVGZ0RCMWRCNWdrS0hBc2h5NVNDcEtXNWNkak5ZMnN3V21aWUJYa0ZpM1lBbEdaaXV0VGtJSnBMQWhVak5YUE9SVHB4cVRkc0RjcElDd2VUdjZpQ3hsdGRPTVJIeEJnRXJhMjhaZWk4TS0yaXNoN0xtRzFR?oc=5",
-      "tickers": [
-        "CMPS"
       ]
     }
   ]
