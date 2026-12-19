@@ -1,19 +1,21 @@
 {
-  "updated": "2026-12-19T14:44:29.880Z",
+  "updated": "2026-12-19T18:55:22.313Z",
   "counts": {
     "total": 90,
-    "crit": 14,
+    "crit": 15,
     "warn": 4,
     "bySource": {
+      "Yahoo Finance": 5,
+      "Simply Wall St": 3,
+      "Traders Union": 1,
       "MLQ.ai": 1,
-      "Yahoo! Finance Canada": 1,
-      "Simply Wall St": 2,
-      "scanx.trade": 7,
-      "Nasdaq": 5,
+      "Yahoo! Finance Canada": 2,
+      "scanx.trade": 8,
+      "Nasdaq": 4,
       "NAI500": 1,
-      "Investing.com": 4,
       "TradingView": 9,
-      "Investing.com UK": 2,
+      "Investing.com Nigeria": 1,
+      "Investing.com UK": 1,
       "Quantisnow": 1,
       "StockTitan": 2,
       "BigGo Finance": 1,
@@ -24,13 +26,14 @@
       "Dealroom": 1,
       "ChartMill": 1,
       "Investing.com Canada": 2,
+      "NewsBreak: Local News & Alerts": 1,
       "Kalkine": 5,
-      "Yahoo Finance": 7,
       "GuruFocus": 4,
       "Psychedelic Alpha": 2,
       "Moomoo": 1,
       "Psychology Today": 1,
       "kalkine.ca": 5,
+      "Investing.com": 3,
       "www.tokenpost.com": 1,
       "Seeking Alpha": 3,
       "kalkine.com": 3,
@@ -44,14 +47,61 @@
       "Peradaban.id": 1,
       "marketscreener.com": 1,
       "Clinical Trials Arena": 1,
-      "StreetInsider": 1,
-      "Longbridge": 1
+      "StreetInsider": 1
     },
     "byTier": {
       "T2": 90
     }
   },
   "items": [
+    {
+      "id": "64f7f0cf5857",
+      "time": "2026-12-19T15:08:40.000Z",
+      "source": "Yahoo Finance",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "trial",
+      "severity": "CRIT",
+      "direction": "NEUTRAL",
+      "impact": "HIGH",
+      "title": "GH Research (GHRS) Could Be 123% Undervalued As Phase 2b Results Push It Toward Phase 3",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObi1DV25EWl9hRlVUbjBhXzJXb3BXSmJGdjg4dzBOQ2V4OVhmSlJhMnQxSnF6cVk5VWY4RUU5RktBVTlJVlFBazJ6NDRwVFl2NnRRRGxFbnF1LUFjV0VmM2xQQmZWbTlWRk5wRXY2b0Q3dy1tTDE3Qk04Vm5ZUFlRMDhCYzFhVnhsWlhwV24yYjA?oc=5",
+      "tickers": [
+        "GHRS"
+      ]
+    },
+    {
+      "id": "bb25a8f5da41",
+      "time": "2026-12-19T15:08:34.000Z",
+      "source": "Simply Wall St",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "BULL",
+      "impact": "LOW",
+      "title": "COMPASS Pathways (CMPS) Pledges VA Supply Deal, Is 52% Undervalued Enough?",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZGlIb0lYVWQxSnVJdjZWbVVOSUdYYmlUWlpZalF1bmFLbklLUU44WkJMRHA3LW16TG0tYnJOUGVSYTBzSUdXNnE2eWZkcDJBRkhicm00cjQ2X24xb25WQ3R4NHNkVjN2RXBFUURwLURHSzJnaHFzMDczbE1NY20xV0l6WUpBQTJVZlZvTFNDWWh4SFV6OUlGUUFLOHVVMGdDR2RSQWxZa3RSSmdVaDBmTmNDVWw3aF9lQVFhdmVkSUZQMTZXY0d3QjA1eG9rNkhvczVsSUZmai1IMnFFQ1EzY1d0ZFDSAeoBQVVfeXFMTjJ4RGxiQWhBV2x6cXlocVB6dEF2ajFmWkNIV0lhZXY5ZFR5amI2Y0FXcmRjS3F6allwZHQ4SDBleGlqWl8tZUpETWZ1ZVczV2t3eUR1NXpuMVg0SEx4WFQ4QXBVMEl2WDltekVIYlQyNG9jVkE2ZFM3RUZFNkEwaEJKM2kxTHNBSFJoUHJ4S1JKTzYweUhqMTMxZEJXQUFoV08zdGlsS2VuWDBMYWZkazNUMWhEWjREREYzdkQ5OFVObEtMQUtNdTJtbjRONERYNE9DOWdwdy1CckJ6ZzFfbkM3WHBXRXJobER3?oc=5",
+      "tickers": [
+        "CMPS"
+      ]
+    },
+    {
+      "id": "b267d74994b6",
+      "time": "2026-12-19T14:38:57.000Z",
+      "source": "Traders Union",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "COMPASS Pathways Plc - American Depository Shares Stock Price Prediction: Today, Tomorrow, Next Week (CMPS)",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80NmxLdjJiWE1WakhIR2tBSHFtYUVvR2dhcVRGN0NqMkdKRFFpNFFtdEM2VVdwbGdIem1RaVB6RGgzWmFCbWl2bW0tM05rYl9DQjdHMEpvcDRUS2NTakJ0OV92MkpzblZ4N3JZUmhZUXpLSnRTVGEycWdWNA?oc=5",
+      "tickers": [
+        "CMPS"
+      ]
+    },
     {
       "id": "deea51d635d0",
       "time": "2026-12-19T13:54:08.000Z",
@@ -197,22 +247,6 @@
       ]
     },
     {
-      "id": "23a5b5afdf92",
-      "time": "2026-12-18T23:34:29.000Z",
-      "source": "Investing.com",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "NRX Pharmaceuticals elects Dennis McBride as director and ratifies auditors",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVFlBX195bWZBY3Z5NGxPWVBXcEg3U2Q2SGprM203Q05IR0lwelVLLXl5bTF5TFktbGIxRlR5cU9QVHowT2VRb2s3N2VlT3ZxcmlJSFZnUW9PVmlGeGpjWEU4SDl6YlBXNWx2UEo3OEdFMHNOSFlDUFg4S1FxaW1tcGtnTlpqaFNZdUY3eGtBcGxFTmFzek5SVHI2dWJMOFE2djFQUlZwWXQwRU1fOTVYejZXOTE4MWRyWU5aMVpPRy0wdGRhTUlmRENfbw?oc=5",
-      "tickers": [
-        "NRXP"
-      ]
-    },
-    {
       "id": "647dd29035c7",
       "time": "2026-12-18T23:17:49.000Z",
       "source": "TradingView",
@@ -226,6 +260,22 @@
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNGNuTGs0aUNidWZSYUVBSnU1emhBQjJQN1JEM2Q5TktDTEhHMGJNUi1TZzlScFgwdEoxa0ZqZ1RKVElnZjNHTnJFYS1xLXUwUk42S3dTVTNyd09uOHIzTm1xWmg1TWFILUgtXzF1QXBQLVJlenZKX096T3N4RUcyNlNJUWxWUnBFVlhEc3FzWk5iMTl4VXJXVmtoNGxsRUdoVl82VWhZR2dsWkFQRVhfZTVzeWdJV25reWlVQlNuYjJJMTh0ZUE3WEFXQ2xNR054OTkyT3c3cVBFLUktUVU3eW9pdUF1azZKWnE4Ng?oc=5",
       "tickers": [
         "VTGN"
+      ]
+    },
+    {
+      "id": "c8949e5c2500",
+      "time": "2026-12-18T23:16:04.000Z",
+      "source": "Investing.com Nigeria",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "NRX Pharmaceuticals elects Dennis McBride as director and ratifies auditors By Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTTZGaUdhcDVfZ0g2TUZFd296c1VoMnk3cERLY1NLbVJkNTJCMlpMQ1Jhd0xacW53djZ3Qzk4cGY3WGswZ09YaWM4bzZrZGdDbzZEdkpvaXdVVmNKblJKNWhUZEVjYXRFWjlycVdRWTFRekpCaWoxcklvUzR6WndKVEZ3ZzFSeS0zOWkwUmFocllKeVJ4elltY3UwTmNody14S2VmTTFvMlJ3NDMzLUVKV2NpbXVaTndGRndLVUVXQUs2ZGZidGhGbFE2Y0otN0lRWFE?oc=5",
+      "tickers": [
+        "NRXP"
       ]
     },
     {
@@ -274,6 +324,22 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUp0LXZ2T0dPRWJoZVMwbjJiUmJZM21WUnh2WXVFdC1lQ3owUnZFenRSTi1Temg0M1VQYWlrNHNwY0ZhMnVSSlR5ZDYzdlRNOEF3U3VHcGZEaEwxT0Z4Yk5VV0lUam40VGpWbnEwalZUeFpIOGp4ZGdOQzQtdzlSWkstREZfUVlqSy1CTWhJZHBxQXAxVGJCMWRROWwzcWNhOVZmYUs3SkhiLXBucEg4dTg3VFc?oc=5",
       "tickers": [
         "VTGN"
+      ]
+    },
+    {
+      "id": "b6bc8d90219d",
+      "time": "2026-12-18T18:33:29.000Z",
+      "source": "Yahoo! Finance Canada",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Compass Pathways PLC (5Y6.SG) Stock Forum & Discussion - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwcjY4RkZtLXo5VUFYMFNiS0tuOV9GbUdpRHZOa2JFZ3hWa1kyLURySXlLbnRFZzVpMG1Oajl6QzZITkJOUkR4LU5DWE1pM3ZRcmdLU0tiUHVHMi0tZTZBSndB?oc=5",
+      "tickers": [
+        "CMPS"
       ]
     },
     {
@@ -449,9 +515,9 @@
       ]
     },
     {
-      "id": "558114faef2c",
-      "time": "2026-12-18T08:36:00.000Z",
-      "source": "Investing.com UK",
+      "id": "6d19f8139c85",
+      "time": "2026-12-18T08:43:37.000Z",
+      "source": "Investing.com Canada",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "sector",
@@ -459,9 +525,25 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "Form 4 Definium Therapeutics Inc: Robert Barrow (Director, CEO) For: 15 December",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbmlZT2I0YWtsMlFOMFpSdUp4NDQ5LXQtUGIxNXFQTDJ5VWNKUVNKaFpqZHVTMGZydzZaWGVxSnlXMXRfbl9HcFpCaGloSHRmMW1JUU1wa2dTUE1vcm9JdXZaVGxQMUhaQ0lGTG9SUlUyYWNKbHNBNEJaWXkyY2k1dGYyY3hVRlBaa0k5SXZrUWx1bFVOSGF6dHhMd09wWG5ENjhGbUgxVWxjSFZLWmdVZzRRQm1lRFRwOGRjZkhIaE1hQktKejlFNjFZeGJqRGdtYXc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVmw4b1c1aTBKRXVCTHoydVJiYW10LXF2MUw2UER3ZkpNOThwX2dnbFRpVE9pZTZWOU1nSm5wVzA3eGhRLVhRT2kxdDN4SHhzVHlOZkQ0cm5tdjN5Y2F5WFMxa3BvOEpYa2VUUnJwSVVvRUxUUWhEcC1kTHB2UU55Zk56c2R6X0Q1aEhXWkZ4SjJiYWFMR2FEd2IxOFhDVWk1QnpNcXlZa0JxR0J5WHJKN2RnbmFCeHpON3gzUUl1OTV0ME5BVU45eW1vWG9Vc2lzTWc?oc=5",
       "tickers": [
         "DRUG"
+      ]
+    },
+    {
+      "id": "584914fba24b",
+      "time": "2026-12-18T07:10:54.000Z",
+      "source": "NewsBreak: Local News & Alerts",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "trial",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "NRx Pharmaceuticals Outlines 2027 Trial Plan for Experimental ALS Antibody",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdjRTQWViQnBVU08wY1JTVHJxRzlnNXVDNWlqVUp1QkdTSUxhakFMSExLeExmUmdydXZwS01PbDNJdUx5TGFndFhEYkhlQ1FtRHNCM1FicG1TRWlSQ0JRbE13SUUzekJCU2hWbGppNGc5TUFIUnBzYlRiSG5iY2ttQ2VGLTE5YXRjd1pmNDcxY2ZJX1A2LUlJbkNoVWZ2andTcEZkR3JMVHlDemVQN2dtQlJLcDJvUUhuRXF6dThnTEQ5YkJjRFR5ODhRbTh2NVhT?oc=5",
+      "tickers": [
+        "NRXP"
       ]
     },
     {
@@ -481,6 +563,22 @@
       ]
     },
     {
+      "id": "bba02771ffa3",
+      "time": "2026-12-18T06:44:04.000Z",
+      "source": "scanx.trade",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "BTIG reiterates Buy on Compass Pathways, keeps $25 price target",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON1lPUXNpSVdZRmZ3V1Y3b2xFTXBvQW9UTXVabjcyZ1pfSGdoczNkX1ZEY1F5c1pIdE5ONUlISU9rZEFWZUxiM3V0Yzd3R0JwWlZORTRnZGJTcnBKcmhzVkNIdkFYdDYzeTFMVTNPbFBrUURMVVJZZkc3ZGVmZlZOMWlVTGJhcFdRUThZTUZCYVBvRGJEbEo3aElMUXRiekpsdU5wRDNVSGZuZHpzTGQ2eW1NbTZTX2Z5QmloNDFOYw?oc=5",
+      "tickers": [
+        "CMPS"
+      ]
+    },
+    {
       "id": "b8558b4eb636",
       "time": "2026-12-18T06:16:00.000Z",
       "source": "Yahoo Finance",
@@ -494,22 +592,6 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQU1FTFltam1Fejh3NXpqZ0M3eFYteEVzbWZ2MUkxdXBqTFVQT2d2M1VkV2RFeW1xcTJEb1BQblJ4emljY1JDYnltcVYyYkxKdWJRaDZicnFtalM0aV81aUJzcTFsZTU5WXVyeldQZko4REhCYzEtRklnWGlNNlMwNTQ4Z210dW9sSVFveU1mM1N6WEl2WWdn?oc=5",
       "tickers": [
         "GHRS"
-      ]
-    },
-    {
-      "id": "4b331fa72856",
-      "time": "2026-12-18T06:12:00.000Z",
-      "source": "Nasdaq",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "NRx Pharmaceuticals Outlines 2027 Trial Plan for Experimental ALS Antibody",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUVfdlF2c18ySUQyTFZSb3NNeE0tbnN1TEhDMV92VXpJWk12UzlCVkgwWUNsX1o3Y2lMQWVtZ2tfYUx2RDVHVGRGRzd1ck9jclJ2aHl5N09mcV9WOTFHcDRmNFB3VXZXeHlBdHdldHprcTAxX3NQZC1MZDhtSDFHSHVKV0t6aE52WFBNcjRxLW5GQTVrUW5vb2w0OThsSU5XcE85WA?oc=5",
-      "tickers": [
-        "NRXP"
       ]
     },
     {
@@ -1377,86 +1459,6 @@
       "impact": "MED",
       "title": "Alkermes shares climb 12% on positive phase 2 sleep disorder trial results",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNczNscXlZMGt4VFFQVlhpNzVtdUdnVTkzTWJTcEczLUZyNDJNZGlvbGMtak40LTlwVDFWRmdiQVg5bjI4ZWw4Sk1KbmItRGplQ0U4TEwwME43S2tmZlY0R2FJNWVBWDRmdmV4aFp4MURyTjNjVjNkbUhlN0M4QXpBZGNkbnp3Zy0xRHVuYkU3S1pDblktUjU0LVN0dFhGYi1oVTFEd3pNQjRsajhDZjlpY3lIM01vMmtNaFBadmNkTEJpalljdkdWREJB?oc=5",
-      "tickers": [
-        "ALKS"
-      ]
-    },
-    {
-      "id": "c0733f2483ee",
-      "time": "2026-12-17T05:10:00.000Z",
-      "source": "Yahoo Finance",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "Alkermes (ALKS) Stock May Be Reasonable Following Positive Sleep Trial News",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMXgwSVUwY2ZhMTVjTEhXUDBYVlg2UFhTamFCZWFRdlp1TlZqcVZrYVpMUG5LdFNmWG55VEk5THlxVkJIRy1kdlhhYVUzSDYwM0xlYUtRd0NwVHUwQXd6ZlhDQ2RMd3MzRVhoaEwyMF9BeTZXbDBLME96bzRFdEwzVDdxSl95dzJRQmFRRGktTHNPYVR6SnM3WWI3VVRlTHlL?oc=5",
-      "tickers": [
-        "ALKS"
-      ]
-    },
-    {
-      "id": "99b7b7e8b64b",
-      "time": "2026-12-17T04:09:00.000Z",
-      "source": "Yahoo Finance",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Alkermes (ALKS) Stock Reaches Heights Not Seen in Years",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcWpvb1lEblBONmdnS29sZVo2Ym9LNUthY3hBbEtLZ2NPdWFleWVVZXdOcUxnN1hrazhpeDBnNFA2RFF5UTFlZ1RTQy0wZV9pVVdNNU9TT1daSVRQeTMtRW5XNGhDNkptX25DaWNUam1ZWTZmN2UzcXdfN1lWVkMxYm5mcW02YnMxMHJrRlM5c0g3UmdSRG5LSVVvNHU?oc=5",
-      "tickers": [
-        "ALKS"
-      ]
-    },
-    {
-      "id": "d8b7dd388ff5",
-      "time": "2026-12-17T02:47:16.000Z",
-      "source": "Investing.com Canada",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Form 4 Alkermes plc.: Shane Cooke (Director) For: 16 December By Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSmkzN2g1OElIUkhjbXE3TE1MQTRjLTBDZHdRd0l4V2VkelBhM2tiTHh0M01HQWFxTkNyekxaUTdlc3FXLTRZbE40NVIyMHdEZXVnYVVaTEwtbVpuX1RHYV9Xd05YTVctaTctMmdNdk9WVTN3N2dmaWlCYjNLZktKMVMtQ2Z4V0pZM1M0NGh3TERVbW1sT3NreDlaSVdwZzB0RkFKbm4yMjd4VzVsX0xPTEx5NnFUTUE5?oc=5",
-      "tickers": [
-        "ALKS"
-      ]
-    },
-    {
-      "id": "525f5f554205",
-      "time": "2026-12-17T01:32:22.000Z",
-      "source": "Yahoo Finance",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Neurocrine Biosciences, Inc. (NBIX) Stock Forecasts",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdVRZUlExZm9YR3oxNV9FSjQwbWhoblNhNGxMMm1EeHVQSjViM3ptWGhWTFZrUUVHcEhxaDh0bWM5VXpfWlhWRjlrc2pObHVSR1hxbDg1TWJ3eGZaWEtwZ2tocU1CWE9PM1pTYk9xQlVYMDFoTTBRVlZtR0Zud0FGbUpkN1BkTTctT0RrVUt5RQ?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
-    },
-    {
-      "id": "50c705b199b1",
-      "time": "2026-12-17T00:51:18.000Z",
-      "source": "Longbridge",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "Alkermes $Alkermes(ALKS.US) was today's top gainer, its best day in over 10 years.",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40RUVNcGV2TmEycEVKd3M4ZkJiWjZfajF3Rk5McENqdTZTVEhMZWt5U3pyZDk3Q1p0WFdjUC0zTVRwdVVIeUNqOWtiR3ZROEZ0NkI0Zk4wbjY?oc=5",
       "tickers": [
         "ALKS"
       ]
