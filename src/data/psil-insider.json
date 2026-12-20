@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T22:05:07.843Z",
+ "updated": "2026-12-20T00:54:45.838Z",
  "window_days": 90,
  "source": "SEC Form 4 XML, transaction codes parsed; only open-market P counts as buying, only S as selling (awards/exercises/gifts/withholding ignored)",
- "totalClusterBuyers": 3,
+ "totalClusterBuyers": 2,
  "tickers": {
   "CMPS": {
    "buyFilings": 0,
@@ -80,10 +80,10 @@
    ]
   },
   "HELP": {
-   "buyFilings": 2,
+   "buyFilings": 1,
    "sellFilings": 0,
-   "clusterBuyers": 2,
-   "buyShares": 103000,
+   "clusterBuyers": 1,
+   "buyShares": 3000,
    "sellShares": 0,
    "latest": [
     {
@@ -92,13 +92,6 @@
      "code": "P",
      "shares": 3000,
      "price": 12.91
-    },
-    {
-     "date": "2026-09-21",
-     "owner": "Halstead Michael",
-     "code": "P",
-     "shares": 100000,
-     "price": 13.4705
     }
    ]
   },
@@ -230,19 +223,6 @@
   }
  },
  "parsed": {
-  "0000912282-26-001293": {
-   "ticker": "HELP",
-   "owner": "Halstead Michael",
-   "txns": [
-    {
-     "code": "P",
-     "shares": 100000,
-     "price": 13.4705,
-     "date": "2026-09-21"
-    }
-   ],
-   "filingDate": "2026-09-21"
-  },
   "0001104659-26-112065": {
    "ticker": "DFTX",
    "owner": "Karlin Daniel",
