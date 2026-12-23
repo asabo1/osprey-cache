@@ -1,29 +1,32 @@
 {
-  "updated": "2026-12-23T01:18:57.107Z",
+  "updated": "2026-12-23T07:42:59.998Z",
   "counts": {
     "total": 90,
-    "crit": 9,
+    "crit": 11,
     "warn": 3,
     "bySource": {
+      "Medical Daily": 1,
+      "The Globe and Mail": 2,
       "Simply Wall St": 4,
+      "TradingView": 12,
+      "Minichart": 2,
       "Investing.com India": 2,
       "NPR": 1,
       "https://hrtoday.in/": 1,
-      "TradingView": 12,
-      "Minichart": 1,
       "Fierce Biotech": 1,
       "Yahoo! Finance Canada": 4,
+      "www.marketscreener.com": 2,
       "Nature": 1,
-      "The Globe and Mail": 1,
       "Kalkine": 2,
+      "TradingKey": 1,
       "USA Today": 1,
       "Stock Traders Daily": 1,
+      "Moomoo": 1,
       "GuruFocus": 2,
-      "Nasdaq": 6,
+      "Nasdaq": 4,
       "Investing.com": 4,
       "StreetInsider": 1,
       "Alkermes": 1,
-      "TipRanks": 1,
       "MedShadow Foundation": 1,
       "ABC News - Breaking News, Latest News and Videos": 1,
       "Malay Mail": 1,
@@ -33,35 +36,61 @@
       "GlobeNewswire": 1,
       "Pluang": 1,
       "ChartMill": 2,
-      "South China Morning Post": 1,
       "GeneOnline": 1,
       "Yahoo Finance UK": 3,
       "Yahoo News UK": 1,
-      "www.marketscreener.com": 1,
       "PsyPost": 1,
       "Quantisnow": 1,
-      "scanx.trade": 4,
+      "scanx.trade": 3,
       "Traders Union": 2,
-      "Yahoo Finance": 2,
+      "Yahoo Finance": 4,
       "MLQ.ai": 1,
       "NAI500": 1,
-      "Benzinga": 1,
       "StockInvest.us": 2,
       "Investing.com UK": 2,
-      "Yahoo Finance Singapore": 1,
       "BigGo Finance": 1,
       "Military Times": 1,
       "The Motley Fool": 1,
       "JournalArta": 1,
       "Dealroom": 1,
       "StockTitan": 1,
-      "MarketBeat": 2
+      "MarketBeat": 1
     },
     "byTier": {
       "T2": 90
     }
   },
   "items": [
+    {
+      "id": "134265c77258",
+      "time": "2026-12-23T05:07:19.000Z",
+      "source": "Medical Daily",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "CRIT",
+      "direction": "NEUTRAL",
+      "impact": "HIGH",
+      "title": "FDA Decisions on Psilocybin and MDMA Could Come in 2027. Patients May Still Wait for Treatment",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14aDZYY3JuWGZTOU52QUthaHVhRl9IQnJVS2RfNGlmZmlDMVRiaTd0aVJ0OHFRaHRWUld2enlEdDdPdjJmTkhUYW9OcHk1Q2lpUWI2VVFOVVdpTkRXVC0zQnBzQ1JuX2o2dEFrTlVPaEZUdWxlWWVXNktR?oc=5",
+      "tickers": []
+    },
+    {
+      "id": "642a2bdee563",
+      "time": "2026-12-23T00:56:15.000Z",
+      "source": "The Globe and Mail",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Alkermes Announces Board Chair Succession Effective January 2027",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT0g2czNUblNRYjVCZ1NZZm0yaGtEMWtWSWw0T0FRbjdBa1ZoWFVoR3B3ZmlUejVEcXRmMWZuX1ZwbUszbWxwVEY1REt0RmdRZEtGSDUyS3JyN0MzUy11UTExdEZjY2JmWmFCQkdTYzd6WEFibmtubDdSZGtFWHI0M3dLM1hWRTVJMFdmNDlpelUxMmJZSnlHdE1yamhuNGQ4Zlg3blZtRlcxamtKb20tRXFUMERSMjlWWVpjTFYwcTlGcmZEbzdmXzRBVWE1Y3VBYU5WUmdnVG53NkNkRmc?oc=5",
+      "tickers": [
+        "ALKS"
+      ]
+    },
     {
       "id": "972505680b6c",
       "time": "2026-12-23T00:17:10.000Z",
@@ -76,6 +105,38 @@
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdnB5Zkl2UTVsRXpvcGV4UGZnUkJuUkpqM2FLa1ExUklJVXQ2ZW0zdW5CNUJaQVFaR2NIQ1ZLZTBlTUg5WEh5VFB4b3FwMnJkTU9ZWHc0aEZKb1hnRHZwNHhVako2TEJvOWktVktBVk9GX2JzenU4bkRJa2VYdjRlTGFuQ2cwX0tFRDZhVExXTHhxdS0xQW5YOFdWNEhxS2h5UkFrSU9SYjU3dVhQS3FFYlQ2bUF1SEdVUEJjSlJQWWIzSHJCN1pFQVR4YzZDcTlRX0lxSVFDbzBsYlNlcFhZ0gHkAUFVX3lxTFAwVjNPbFRyMjB4ZjBRSHAzblp5NzZUVTQxb0J3bXl4SU01ZkNLZ0dHa2czRUhDeGw4VnBNb3gyNTIxV1ZCSG5ZVmlXMm5nUjJjMDM0dS1Ubmt2al8ydjhEVldDLWlJaVJrQ3hvb2tXX3ZISWUwRjc5Y1VfMnhTVUVzNVUyNE1ZME9hUmd4RjdPTzlISjZHQXlfcDg0YWtLTVpjcWxEM0tZWDVDYjltb29qcTFuYmgtQ0FHb3hpUzBvWTJaSXJEd3A0dnhzWnUtcXV1R2pDM0VMdUdyZTNkWHVFUFMydg?oc=5",
       "tickers": [
         "HELP"
+      ]
+    },
+    {
+      "id": "d75e2562f55b",
+      "time": "2026-12-23T00:06:07.000Z",
+      "source": "TradingView",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Alkermes plc Market Cap – NASDAQ:ALKS",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vQ081RHZoQXJaeGRCbkpnUV83MTFoYnhNeTFzbFJqMGtQSzY3Rm1LbHNmcURHYU1aTXRfSm1uTGpFYm5WamV1bnZ4UWFFdkVnNWpEbTN6OUtMbnlvTl94YVpyZlJhWHlhdFhVbkx1LW9pMk1OYUs2LTl3?oc=5",
+      "tickers": [
+        "ALKS"
+      ]
+    },
+    {
+      "id": "c4af15767262",
+      "time": "2026-12-22T23:47:00.000Z",
+      "source": "Minichart",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "trial",
+      "severity": "CRIT",
+      "direction": "NEUTRAL",
+      "impact": "HIGH",
+      "title": "Vistagen (VTGN) Launches Strategic Alternatives Review, Releases Proposed Fasedienol Phase 3 Presentation",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQRHNocVBRak1HV0RuQ2hBdXlMRTEzMFBxQmVHM3ZldEZjbGZKcUw1T0VDY29iNERXaVR6QlF3WEtyVDM4bkxRWW82RGNydjItakR0Y2d1Qlo3LW43VnNYY0lic0Jya0hmbnhOM0d2SGJlX3RwNGpndXVBNzBpcVJMZDhfQ05NMGxiWkVCVWRibFVjalRZejJ6MmFUbkpNUFJBVHZROTJNU0JqblNUNHlqblNMWGVjeWp3X1VaMzlWcWU5SUJNNnRBczB6aDFCZkJ4cWZtbF9yZ2hobE4yRU9CMkdCYlgwYjgwTjFSRGs4dy1YN0ZfYzlLVGFGakpuYXpsTmFBSUVYZGYxN1pxSlZqMXNB?oc=5",
+      "tickers": [
+        "VTGN"
       ]
     },
     {
@@ -238,6 +299,20 @@
       ]
     },
     {
+      "id": "d607c5176f79",
+      "time": "2026-12-22T12:00:04.000Z",
+      "source": "www.marketscreener.com",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Psyence BioMed’s Strategic Partner, PsyLabs, Initiates GMP Manufacturing of Nature-Derived Psilocybin API and Targets 2027 Clinical Supply",
+      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPZFJydEctc2tYM1ItWmNYWmZNMTZ0STRGQzRac09mWGpWdWNJdTMtUjV6YlJPajBJb2Q5ZWM4bWIxVGFseEpiTG5KcU93NzF6NV96Q0dqcHh2MzNMcEVCZEFUYkptd3B5WGp3aUcydmNqdVBLdVhTUFhCbDJ4ZEZSR3NmOE1TWmNtMmJLbHRCMkEwTHd0YmxvWmUyOTdPVENpZkVBaDVJaEZrMHphaF9GUmc0M2g2bGl5b2lxa0c4N0pYcG02Q19QUWp5cVNOUTZzUldZQlVxWXV4X0JBaHNENjktX2N3a2c2WDE1NlRvMU1GNTNPa2FBUWFCVTVqbVVaOVd2UENfS2FqbjRKYjJIMXhVYlZNcEdkR0Vud2RpbnNRcDdvUVFQRFdvWThkQlNmNG1xcUZ1VENaWG5hdHdzYmhlTkxNd3N0WTlpQ29yQWo0cW1yMWVmWklJZDJhVGJoaGtfSG1R?oc=5",
+      "tickers": []
+    },
+    {
       "id": "5ac5f3ebb053",
       "time": "2026-12-22T11:20:00.000Z",
       "source": "Nature",
@@ -284,6 +359,22 @@
       ]
     },
     {
+      "id": "8f201b31f4a6",
+      "time": "2026-12-22T07:10:55.000Z",
+      "source": "TradingKey",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Llamada de resultados de Alkermes (ALKS) del T3 de 2026: $480.1M en ingresos y catalizadores de orexina",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SNFdTajdQTU84WVF3SkR0aWNmRmpBbDFwVWVTZGJIcVBpRjJKZG5XbEZ4cEtpcFgzcUZzVVBadWR2Tk1RNXdfbTZCeFpLLVMzQ1kzZUczR293c2U2LUF4LTZURGxFMWs?oc=5",
+      "tickers": [
+        "ALKS"
+      ]
+    },
+    {
       "id": "cf47a94f7c24",
       "time": "2026-12-22T06:54:06.000Z",
       "source": "USA Today",
@@ -311,6 +402,23 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRG9acG9FRWlOdklSSmlnMHlkOUlMX09jc1Z2aGdLNWlpLTNGTEh0WnVTSjZBUktFcjJXTS1fYk9XMzh6b3BHbW12aGN5QkNuUkFza1cxejRLQmFxY3M4UDdwMEtWX080M2trcUJnTDlNV196WEpwWm82NTA4S1pObTFhTW43QlRTN05sOEpNQ2RuRHdQWlNZWDd6TFRFRTRLUmlaSVMtUXRXZGdzS29ETXdCZ0Y3ZjJtOEZwRXo0RFJkX3VONjJJZTNn?oc=5",
       "tickers": [
         "GHRS"
+      ]
+    },
+    {
+      "id": "d256f2e0becf",
+      "time": "2026-12-22T04:23:31.000Z",
+      "source": "Moomoo",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Options Whale Alert: $122K Bullish Short Put Opened on $DFTX",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFhucW4yNnJnM29DbmN2cW9XU3luWW1HOFZSUVluTEphSmNzREY5b2RtTzlEakhnUUhUa2pBV1dCMTZ6bnBTSzNCOXktWnNWNEtTajhKLV8xYXZILVNaUEFsbDVxOG5lcFQzNUlSNmgzMGJjYnlFRXBWYV9XU01NUTlaY05wdG1UNC1mVjV6a1dHTU1VVmxLRU1aVTBzeVhlSFhF?oc=5",
+      "tickers": [
+        "DFTX",
+        "DRUG"
       ]
     },
     {
@@ -423,22 +531,6 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQnVXUExqWUttVEFMLWFLS242OG9hQjVJLTNUX2NfVk9PUkVCVVQxdXRDNTd4Q2dQSHBmQVF2eXEzeWhKTUFELXdaRnJxNWkyTnlMZlEwY0JKRlllZW5hN0dfZFVTOXRLSTdmMHlFMjcyZ2VmTVUxbjJqWjRHTUdPc0NublhJS0Z5WE1nd2Z1N2VTX0hONjZwTGF5WHI5TWY1RldreXhDTExCMkUzWk92VnJjTDgzMVc0WEtIUA?oc=5",
       "tickers": [
         "ALKS"
-      ]
-    },
-    {
-      "id": "6ad078aa8c42",
-      "time": "2026-12-21T19:06:24.000Z",
-      "source": "TipRanks",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Helus Pharma Announces Thomas Reilly as CFO, Effective Jan. 18, 2027",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaXRRbXdoVWotdnJWVWFOVGJzRWZLcGw3Q25zeWIwcXl6clNPbnZsUUdWSGlyWU44NXcwNDdKeEpNSXZwT1lCZ0UyUGczREFMdXNaalFPWktzc1B0eFdzYjVHSnBHQ2t1cTBYMjRaU203aHVRaFJyNi1kMXIwT3BKS1N3aFJ1MGNuWmZabHlqWUJ6el9xS0lSVzZCbmw4NHZjQngzNHNENWZSaEJSMG1ERUJoV2hmdkl2?oc=5",
-      "tickers": [
-        "HELP"
       ]
     },
     {
@@ -675,20 +767,6 @@
       "tickers": [
         "NRXP"
       ]
-    },
-    {
-      "id": "3f7ea90db0b4",
-      "time": "2026-12-21T08:45:39.000Z",
-      "source": "South China Morning Post",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Australia’s world-first MDMA therapy opens ‘way forward’ after trauma",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT0ZvTGVxb213ZGYzZkNURFZWb1hIMGFRZWF1ZnNSSzhtMl91M19sS051N25xMEtsUExveXJRTkJjOTJxenM1cHlaMmxIN1U4cVpmVGplN0tURXNlUS1VSXlDNkViRlFCOWJxUC1kMjVTN0hGeEtIb2Z1RHQ0YVF1MGpFUDFYZ3pzMEtzZWkwNHRoX1Z3SWVqQnd3S3NxUnpVVWhFb2pvSTdydVhTdTlFRE94Q2psbndfQjFWbU5YUUNCMmPSAcMBQVVfeXFMT21Udzc4OXJsOGdiLTQwUU1ObG1aMDkwVWh4X1Eyd24zQTZ6dkJkMHVDd1ZXX0VvQkJMN1JoMHJmWUhIcDFlUHZUQnBOak1VeS10eHpwOUg0Tjh5U3ZrdTI2Q3RhM1Q0Uy1lM25zLXp1OTNjQnN4dWFQVk10WWpNSDdJUS10eVlKdzdRd0d4U20tQXMtQ010VmUxSmRfMmwwLVlzaVlvckJOTHNqeGIxS1IzM0phZlp3TWJmN3c5NEU3Q3hB?oc=5",
-      "tickers": []
     },
     {
       "id": "7137fe0c9446",
@@ -972,22 +1050,6 @@
       "tickers": []
     },
     {
-      "id": "a2e141a9ae44",
-      "time": "2026-12-19T00:58:00.000Z",
-      "source": "Benzinga",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Helus Pharma Inc (HELP) Stock Price, Quote, News & History",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xcVJmcVIzcG5kdWoxc1A0Z2R2aU9aM3FyQjRTWTQ1TXMxUzRBLVRyMzdycVBUZTZrdVdxNnJnZ2FrcGZwQ0JjbkFURQ?oc=5",
-      "tickers": [
-        "HELP"
-      ]
-    },
-    {
       "id": "9ac053642f57",
       "time": "2026-12-18T23:39:00.000Z",
       "source": "Nasdaq",
@@ -1084,22 +1146,6 @@
       ]
     },
     {
-      "id": "fdb715732265",
-      "time": "2026-12-18T21:00:01.000Z",
-      "source": "Yahoo Finance Singapore",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "COMPASS Pathways plc (CMPS) stock price, news, quote and history",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RWl9KNkZEbXlWZU90c0NwN002Ry1OMWotQmtXOE9KVENOeEMwR01RdjN5NW4yTF9sV1NJbDFCVjR4N2d6SHBoYTBvdVdROEhYU0E?oc=5",
-      "tickers": [
-        "CMPS"
-      ]
-    },
-    {
       "id": "d812c9e0ebf5",
       "time": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo! Finance Canada",
@@ -1114,6 +1160,20 @@
       "tickers": [
         "NRXP"
       ]
+    },
+    {
+      "id": "1ebc7d039628",
+      "time": "2026-12-18T19:11:00.000Z",
+      "source": "Yahoo Finance",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "BULL",
+      "impact": "LOW",
+      "title": "EPIK Biosciences to Hold Q1 2027 FDA Type B Pre-IND Meeting for Ketamine-Based Opioid Use Disorder Program as Safer Ibogaine Alternative",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdlBHMGpOMkgyenBGRUZoNElncFduMHQwY2VoRnQ3NUwxZUdoOTNsOGxDYV9wVngwcjJDSFd0Tm9XOGFzdDQxZEo3RUFJaDMyd0ViTVRrbnJQUmphU0UxalNOY0JleXVINFNMTmgzRUR2LWJWOVZLbGNkT1dmeTJhWDlBODdFZXRXTWpLTkhQS0FCcVdw?oc=5",
+      "tickers": []
     },
     {
       "id": "b6bc8d90219d",
@@ -1244,9 +1304,9 @@
       ]
     },
     {
-      "id": "9ba805ea3ff2",
+      "id": "f30e2f1be542",
       "time": "2026-12-18T13:59:00.000Z",
-      "source": "Nasdaq",
+      "source": "Yahoo Finance",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "sector",
@@ -1254,7 +1314,7 @@
       "direction": "BULL",
       "impact": "LOW",
       "title": "COMPASS Pathways Expands VA Partnership With COMP360 Donation Plan",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR05OMTJSdmdpaVZxa3ZNdEkzOUpMLUJCYXhVQ1ZsaXhqRDk4d1MwTTlsQTUxRzhIdDlkeDNJaFk1STBpNDZyTGVJM0RZUDhQSU9iTm0xUjhqUWE2NlMtTXNrd1ExLThRb1BoTXBGWDJyMUtGT3Z0c1ZmT0ZoZW1FR1Jfei1oSTRUanlzU0kxOFFidzI4ZllrNQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWk5jRlFiNDNjcGhlNG1lSGxsNG96dTlrekdKZFFMMVkwNlExZk90b1BpOU5xXzBjcXNTcF9PS2gyNU5rTHRSelk0OU80SC16T1ZFSWlZa01zd1pQZDRWYWlmZFAydThUT3gwS2JXM19YNWdqR2dRanZRNllXLWltUXJGbk5lMjNjZUw5UVIya2xuUF9tZ212SmxxLURjY1hGbEE?oc=5",
       "tickers": []
     },
     {
@@ -1352,23 +1412,6 @@
       ]
     },
     {
-      "id": "33eec904aa7d",
-      "time": "2026-12-18T08:00:00.000Z",
-      "source": "MarketBeat",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Top Definium Therapeutics (DFTX) Competitors 2026",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOei1hblhLV0daTTVDX3p4QlhfOWphZWdsTGVLdTAxcTYyLXVfNUgtQlJzcEZFLVZZOTlzSHM4YjhHOTVpMTFKRkxGOW9ScUVLOVpvMm9hOE9tZ0llQnRfVlZaRTNNSlBjOUEtcEZad0d4UnFjLWxQT2hJa2NzWUxOcw?oc=5",
-      "tickers": [
-        "DFTX",
-        "DRUG"
-      ]
-    },
-    {
       "id": "20de662a89ad",
       "time": "2026-12-18T07:34:08.000Z",
       "source": "Yahoo Finance UK",
@@ -1430,54 +1473,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON1lPUXNpSVdZRmZ3V1Y3b2xFTXBvQW9UTXVabjcyZ1pfSGdoczNkX1ZEY1F5c1pIdE5ONUlISU9rZEFWZUxiM3V0Yzd3R0JwWlZORTRnZGJTcnBKcmhzVkNIdkFYdDYzeTFMVTNPbFBrUURMVVJZZkc3ZGVmZlZOMWlVTGJhcFdRUThZTUZCYVBvRGJEbEo3aElMUXRiekpsdU5wRDNVSGZuZHpzTGQ2eW1NbTZTX2Z5QmloNDFOYw?oc=5",
       "tickers": [
         "CMPS"
-      ]
-    },
-    {
-      "id": "4b331fa72856",
-      "time": "2026-12-18T06:12:00.000Z",
-      "source": "Nasdaq",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "NRx Pharmaceuticals Outlines 2027 Trial Plan for Experimental ALS Antibody",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUVfdlF2c18ySUQyTFZSb3NNeE0tbnN1TEhDMV92VXpJWk12UzlCVkgwWUNsX1o3Y2lMQWVtZ2tfYUx2RDVHVGRGRzd1ck9jclJ2aHl5N09mcV9WOTFHcDRmNFB3VXZXeHlBdHdldHprcTAxX3NQZC1MZDhtSDFHSHVKV0t6aE52WFBNcjRxLW5GQTVrUW5vb2w0OThsSU5XcE85WA?oc=5",
-      "tickers": [
-        "NRXP"
-      ]
-    },
-    {
-      "id": "badd1cac7413",
-      "time": "2026-12-18T04:38:46.000Z",
-      "source": "scanx.trade",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Canaccord Genuity maintains Buy on Definium Therapeutics, lowers target to $58",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbUwxR1hGT1oxemwySEN0NzI5NlJGZ0gtNGVLUmRHXy1mWHZuY3VqdjVhWnBzQ20tUzFISjRGblNqNExkS1Q1dUd4NUplYlFxNVZYSGJzRkZBOGY5NFlSdGZobzI1QThxWDVqSndJRWo4QnFpOWljaE5zaXR0dml6SDdvb0R2RFRkaDhuMEpsS3h4bzRsZ2xzSWdNUUtkclNsNU1Bcno0NmhGRWRTeXMzNkRB?oc=5",
-      "tickers": [
-        "DRUG"
-      ]
-    },
-    {
-      "id": "a9e02165a3b0",
-      "time": "2026-12-17T21:29:40.000Z",
-      "source": "TradingView",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Gross margin % of Helus Pharma Inc. – HAM:R7E0",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlBwWHdkRHU5MVFNaHAtT09ZdHBEX3l0RVNjQTV5OFRMVDF3REZGUE5OUVo5djkzUmcxRkM5Zm8zWjhOS0NVTTZQbm05VGViMS12WGV0QjJxY2JFX0V6c1BUZGk4dHhtOUNhRHNwLWtpaGd1bnJUOTNPUWhzVm9kSl9xNVpjYmM2LTQzVFlmb1RoQWx2RVE?oc=5",
-      "tickers": [
-        "HELP"
       ]
     }
   ]
