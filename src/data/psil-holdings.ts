@@ -1,5 +1,5 @@
 // PSIL holdings reference data. Replaced by GH Action fetch in production.
-// Last manual update: 2026-12-22 (sparklines auto-refreshed daily)
+// Last manual update: 2026-12-23 (sparklines auto-refreshed daily)
 
 export type Holding = {
   ticker: string;
@@ -20,10 +20,10 @@ export const HOLDINGS: Holding[] = [
   { ticker: "CMPS", company: "COMPASS Pathways", weight: 7.49, price: 10.00, dayPct: 50.2, spark: [0.30, 0.00, 0.48, 0.54, 0.13, 1.00, 0.98, 0.99], shortInterestPct: 9.6, nextCatalyst: { label: "COMP006 Part B 26-wk", days: 72 }, category: "Pure-Play" },
   { ticker: "DRUG", company: "Bright Minds Biosciences", weight: 5.46, price: 24.10, dayPct: 14.5, spark: [0.16, 0.00, 0.19, 0.82, 0.74, 0.97, 1.00, 0.69], shortInterestPct: 6.4, nextCatalyst: { label: "Prader-Willi Ph2 init", days: 35 }, category: "Pure-Play" },
   { ticker: "GHRS", company: "GH Research", weight: 5.42, price: 17.85, dayPct: 22.7, spark: [0.53, 0.00, 1.00, 0.86, 0.14, 0.40, 0.48, 0.36], shortInterestPct: 11.3, nextCatalyst: { label: "GH001 Global Ph3 init", days: 90 }, category: "Pure-Play" },
-  { ticker: "ANRO", company: "Alto Neuroscience", weight: 5.23, price: 6.42, dayPct: 8.1, spark: [0.50, 0.00, 0.68, 0.88, 0.51, 0.97, 1.00, 0.96], shortInterestPct: 14.8, nextCatalyst: { label: "ALTO-100 MDD biomarker readout", days: 110 }, category: "Pure-Play" },
+  { ticker: "ANRO", company: "Alto Neuroscience", weight: 5.23, price: 6.42, dayPct: 8.1, spark: [0.50, 0.00, 0.68, 0.88, 0.51, 0.97, 1.00, 0.97], shortInterestPct: 14.8, nextCatalyst: { label: "ALTO-100 MDD biomarker readout", days: 110 }, category: "Pure-Play" },
   { ticker: "NRXP", company: "NRx Pharmaceuticals", weight: 5.04, price: 1.45, dayPct: 16.8, spark: [0.25, 0.16, 0.09, 0.02, 0.00, 0.20, 1.00, 0.89], shortInterestPct: 22.1, nextCatalyst: { label: "NRX-100 NDA progress", days: 60 }, category: "Adjacent" },
   { ticker: "HELP", company: "Helus Pharma (fka Cybin)", weight: 4.03, price: 5.02, dayPct: 0.0, spark: [0.91, 0.00, 1.00, 0.88, 0.58, 0.67, 0.54, 0.60], shortInterestPct: 15.2, nextCatalyst: { label: "HLP-003 Ph3 enrollment update", days: 250 }, category: "Pure-Play" },
-  { ticker: "ABBV", company: "AbbVie", weight: 4.44, price: 198.40, dayPct: 1.2, spark: [1.00, 0.10, 0.68, 0.44, 0.57, 0.00, 0.22, 0.31], shortInterestPct: 1.4, nextCatalyst: { label: "Q1 2026 earnings", days: 8 }, category: "Big Pharma" },
+  { ticker: "ABBV", company: "AbbVie", weight: 4.44, price: 198.40, dayPct: 1.2, spark: [1.00, 0.10, 0.68, 0.44, 0.57, 0.00, 0.22, 0.30], shortInterestPct: 1.4, nextCatalyst: { label: "Q1 2026 earnings", days: 8 }, category: "Big Pharma" },
   { ticker: "JNJ", company: "Johnson & Johnson", weight: 4.25, price: 165.80, dayPct: 0.8, spark: [1.00, 0.52, 0.68, 0.45, 0.14, 0.00, 0.01, 0.01], shortInterestPct: 0.9, nextCatalyst: { label: "Q1 2026 earnings", days: 2 }, category: "Big Pharma" },
   { ticker: "ALKS", company: "Alkermes", weight: 4.24, price: 32.15, dayPct: 3.4, spark: [0.08, 0.00, 0.25, 0.33, 0.35, 1.00, 0.88, 0.83], shortInterestPct: 4.2, nextCatalyst: { label: "Q1 earnings + ALKS 2680 readout", days: 22 }, category: "Adjacent" },
   { ticker: "NBIX", company: "Neurocrine Biosciences", weight: 4.20, price: 142.50, dayPct: 2.1, spark: [0.70, 0.00, 0.61, 1.00, 0.67, 0.45, 0.51, 0.47], shortInterestPct: 3.1, nextCatalyst: { label: "Q1 earnings", days: 18 }, category: "Adjacent" },
@@ -36,7 +36,7 @@ export const HOLDINGS: Holding[] = [
   { ticker: "SILO", company: "Silo Pharma", weight: 1.61, price: 1.84, dayPct: 14.8, spark: [0.32, 0.02, 0.92, 0.82, 1.00, 0.07, 0.05, 0.00], shortInterestPct: 12.4, nextCatalyst: { label: "SPC-15 PTSD Ph1", days: 120 }, category: "Pure-Play" },
   { ticker: "VTGN", company: "Vistagen Therapeutics", weight: 0.76, price: 1.35, dayPct: 7.9, spark: [1.00, 0.44, 0.72, 0.72, 0.44, 0.16, 0.16, 0.00], shortInterestPct: 13.2, nextCatalyst: { label: "Fasedienol PALISADE-3 readout", days: 55 }, category: "Adjacent" },
   { ticker: "IXHL", company: "Incannex Healthcare", weight: 0.40, price: 0.34, dayPct: 6.2, spark: [0.11, 0.00, 0.71, 1.00, 0.82, 0.79, 0.77, 0.65], shortInterestPct: null, nextCatalyst: { label: "PSX-001 GAD Ph2 readout", days: 100 }, category: "Pure-Play" },
-  { ticker: "NUMI", company: "Numinus Wellness", weight: 0.24, price: 0.18, dayPct: 8.5, spark: [0.79, 0.79, 1.00, 0.77, 0.48, 0.21, 0.12, 0.00], shortInterestPct: null, nextCatalyst: { label: "Ketamine clinic Q4 update", days: 75 }, category: "Pure-Play" },
+  { ticker: "NUMI", company: "Numinus Wellness", weight: 0.24, price: 0.18, dayPct: 8.5, spark: [0.81, 0.81, 1.00, 0.78, 0.51, 0.26, 0.18, 0.00], shortInterestPct: null, nextCatalyst: { label: "Ketamine clinic Q4 update", days: 75 }, category: "Pure-Play" },
   { ticker: "ENVB", company: "Enveric Biosciences", weight: 0.18, price: 1.62, dayPct: 11.7, spark: [1.00, 0.82, 0.86, 0.71, 0.25, 0.12, 0.05, 0.00], shortInterestPct: 16.8, nextCatalyst: { label: "EB-003 Ph1 init", days: 130 }, category: "Pure-Play" },
   { ticker: "CMND", company: "Clearmind Medicine", weight: 0.03, price: 0.52, dayPct: 5.4, spark: [1.00, 0.02, 0.00, 0.29, 0.13, 0.52, 0.24, 0.16], shortInterestPct: null, nextCatalyst: { label: "CMND-100 Ph1/2a update", days: 110 }, category: "Pure-Play" },
 ];
