@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-22T19:14:01.415Z",
+  "updated": "2026-12-22T23:55:34.623Z",
   "latest": {
     "date": "2026-12-22",
-    "wti": 83.97,
+    "wti": 84.32,
     "wti_prev": 81.94,
-    "wti_delta": 2.03,
-    "brent": 91.04,
+    "wti_delta": 2.38,
+    "brent": 91.35,
     "brent_prev": 90.61,
-    "brent_delta": 0.43,
-    "spread": 7.07,
+    "brent_delta": 0.74,
+    "spread": 7.03,
     "crisis_score": 78,
     "score_method": "v2-2026-06-11"
   },
@@ -160,223 +160,190 @@
   },
   "intel": [
     {
-      "time": "19:04",
+      "time": "23:20",
       "severity": "MKT",
       "direction": "NEUTRAL",
-      "text": "Diesel Drops Under $5: What It Means For Carriers",
+      "text": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
       "outlet": null,
-      "source": "Freight",
-      "date": "2026-12-22T19:04:04.000Z",
-      "link": "https://www.freightwaves.com/news/diesel-drops-under-5-what-it-means-for-carriers"
+      "source": "Bloomberg",
+      "date": "2026-12-22T23:20:13.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project"
     },
     {
-      "time": "19:01",
+      "time": "23:02",
+      "severity": "CRIT",
+      "direction": "BULL",
+      "text": "Latest Oil Market News and Analysis for Dec. 23",
+      "outlet": null,
+      "source": "Bloomberg",
+      "date": "2026-12-22T23:02:40.000Z",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+      "cluster_size": 2,
+      "cluster_id": "latest-oil-market-analysis-dec",
+      "first": {
+        "outlet": "Bloomberg",
+        "date": "2026-12-21T23:02:32.000Z"
+      },
+      "also": [
+        {
+          "outlet": "Bloomberg",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+          "date": "2026-12-21T23:02:32.000Z"
+        }
+      ]
+    },
+    {
+      "time": "22:19",
+      "severity": "MKT",
+      "direction": "NEUTRAL",
+      "text": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
+      "outlet": null,
+      "source": "Maritime",
+      "date": "2026-12-22T22:19:27.000Z",
+      "link": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning/"
+    },
+    {
+      "time": "22:05",
+      "severity": "MKT",
+      "direction": "NEUTRAL",
+      "text": "\"One disruption away\": Oil is plentiful, but the refined market could tighten again",
+      "outlet": "Marketplace.org",
+      "source": "Oil",
+      "date": "2026-12-22T22:05:46.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVkwR3QtUF9VZkxSU2lmdV90UHJSaHUxMS00TUVmQ2pibEwzVzI1b3dXSlQwcEZFTkozOU1ZUzhBSjBwd0RlbXI2WFNXMDJZRzZpbEhCUTdGUWJ1OUZhWm44ZGdtYWpUU29Pa1NWb3c4YnhaM2FHMkFhVk5uYVJrS1lFUzI2UFRXbm5KUWpkazQwUjlOU3N5bUNnQ0E3VEVUNFNEY21Ba2NzUQ?oc=5"
+    },
+    {
+      "time": "22:00",
+      "severity": "MKT",
+      "direction": "NEUTRAL",
+      "text": "Asian LNG bunkering poised to expand as regional capacity grows",
+      "outlet": null,
+      "source": "Maritime",
+      "date": "2026-12-22T22:00:59.000Z",
+      "link": "https://www.hellenicshippingnews.com/asian-lng-bunkering-poised-to-expand-as-regional-capacity-grows/"
+    },
+    {
+      "time": "22:00",
+      "severity": "MKT",
+      "direction": "NEUTRAL",
+      "text": "IMO Discussions On Ship Structural Rules And Wave Data Prompt Industry Action",
+      "outlet": null,
+      "source": "Maritime",
+      "date": "2026-12-22T22:00:58.000Z",
+      "link": "https://www.hellenicshippingnews.com/imo-discussions-on-ship-structural-rules-and-wave-data-prompt-industry-action/"
+    },
+    {
+      "time": "21:55",
+      "severity": "CRIT",
+      "direction": "BULL",
+      "text": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
+      "outlet": "Reuters",
+      "source": "Oil",
+      "date": "2026-12-22T21:55:07.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+      "cluster_size": 4,
+      "cluster_id": "oil-prices-more-than-escalating-middle",
+      "first": {
+        "outlet": "Reuters",
+        "date": "2026-12-22T20:54:20.000Z"
+      },
+      "also": [
+        {
+          "outlet": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+          "date": "2026-12-22T20:54:20.000Z"
+        },
+        {
+          "outlet": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+          "date": "2026-12-22T20:54:20.000Z"
+        },
+        {
+          "outlet": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+          "date": "2026-12-22T21:55:07.000Z"
+        }
+      ]
+    },
+    {
+      "time": "21:17",
       "severity": "CRIT",
       "direction": "BULL",
       "text": "Iran says attack that killed Iranians in Iraq will not go unanswered",
       "outlet": "Reuters",
       "source": "Reuters",
-      "date": "2026-12-22T19:01:37.000Z",
+      "date": "2026-12-22T21:17:10.000Z",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5"
     },
     {
-      "time": "18:38",
-      "severity": "CRIT",
-      "direction": "BULL",
-      "text": "Oil Prices Jump 3% on Escalating Middle East Attacks",
-      "outlet": "GV Wire",
-      "source": "Oil",
-      "date": "2026-12-22T18:38:04.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRmpqYWxkMjZ4b0ZfZzV1NWVVemJRd0ttSXhZU1ZEQURBUENMMEhMRFdfamo1Q0p4b2doZ2xCakVKTXhja2dYOFczLVpDNTg1dlFEaFpFU19VLS1ueWVibXZQSk1KRmJqUTVtMDdSMGRMejZPZ2UyWHpmd0stem9LSzJrUG9VUFpiX0E?oc=5",
-      "cluster_size": 7,
-      "cluster_id": "oil-prices-choppy-market-assesses-middle",
-      "first": {
-        "outlet": "GV Wire",
-        "date": "2026-12-21T18:57:03.000Z"
-      },
-      "also": [
-        {
-          "outlet": "GV Wire",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkJHbmU4T1dhbVVXdmU3U2hxTUdJNDkyYTdDbUVWanowOGJnMktlN203MWh2NHhkZWY3cjFmX05vWGRzSkhkZlhOR2pnX1huamJQQkhjTlN1dlhlbkdVT2E4NDN4c0NPMjF1bFVpNUhkaFByM1lWN2NPeE1YSkVLRWU3aXdVVUFlckIxVnEyd1k0RWJWb3hmVVc4YkdubkZyckUyUkp3b1JDM2ljdC1ncQ?oc=5",
-          "date": "2026-12-21T18:57:03.000Z"
-        },
-        {
-          "outlet": "Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWoyR2VFTWJyNU5mQ1ctUEtZRGNSemJLTlFsUnhjOGs3T1JZOW51UDBhQmU1TkZyNGs5YjUxb0w2Sjk4OTV3WFZZTklaWml6SjBScDFIZXR5WDdlSGs3bUN4bWFhWnIwczVvLV80WXBJV3p6V2FXOGhybW92ZkNHcVFQQWhaTHlsRXA1Z3JBVWZpSkh0RVlRNw?oc=5",
-          "date": "2026-12-21T22:39:00.000Z"
-        },
-        {
-          "outlet": "EnergyNow.com",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaWhrdjlvWDB5WmhLem94c0hyMEhPZnRtN085eGkzdXo1OFRKMExTY2ZhUG5WMUZ4ajhZTUgzR0txaG95OWp6OWhFeWRJMGhXM1loQVBTN2N4ZUx0djdub295azdCbnJ4ek5wYTdkckdjTGhXNFh2V2s2djdJTFZ5dDdLNUhJaUxGNXpBQW4zVS1GZkUtZENEcF96NVZIaFpBamluNS1yd1dsbVIxNWc?oc=5",
-          "date": "2026-12-22T11:30:00.000Z"
-        },
-        {
-          "outlet": "Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeE01Z1RUZzNCemJJeUcxQzlTTER2QjFkSU1UZkp3MEVYN1FHTjRoMGlFZ0NRNmVHcFV5R2NTcVBsYjNTSUZaM1Q4VmM4NHV1ak56ZFZmcDVxbnVfd3NMcUxPeS1QMUpiQXZYYW85TVRfVlhfUVlCbGRwRzNPNUpqaWp3MDVfWlEtdVhMeTk4b1RuUl96LWlNM2kyRkgxaVNSLVhv?oc=5",
-          "date": "2026-12-22T13:56:47.000Z"
-        },
-        {
-          "outlet": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-          "date": "2026-12-22T14:43:54.000Z"
-        },
-        {
-          "outlet": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-          "date": "2026-12-22T14:43:54.000Z"
-        }
-      ]
-    },
-    {
-      "time": "18:22",
+      "time": "21:09",
       "severity": "MKT",
       "direction": "NEUTRAL",
-      "text": "High Oil Prices Persist: Will BP's Energy Business Gain?",
-      "outlet": "Zacks Investment Research",
-      "source": "Oil",
-      "date": "2026-12-22T18:22:30.000Z",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcnZLaVp1eXFzZERwVGljWFM0NU5Ta3VhN0JjalBaUHNTUHg3RGJhd2Q4NXFmMXJIaTFfSU1uWXY4TGRsN2FLX04ycHMzSXFPaFExVm1tZnZSQ1pER2VRbEZXVTVGSXZ2VU5XYUlNWTNQbW5UeGNxTFk2T3EweEpSbThhUlpKOXZ1d2R3SWFLejlxRzB5OHZGbVd3?oc=5",
-      "cluster_size": 2,
-      "cluster_id": "high-oil-prices-persist-will-energy",
-      "first": {
-        "outlet": "TradingView",
-        "date": "2026-12-22T14:34:00.000Z"
-      },
-      "also": [
-        {
-          "outlet": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcTVuMzE4ZmdWVnk0QnNZOWcyMWsyQzZITHIzRnhvT3Ffd3NaMUtJZUxOeUNkLTZHdkxUTVg3bk82Q0doQWdQTkpZcElwcEhEWEk0TVJGZEl2R1d0N2p3Y1Yta3pqMTZjY1dxUDBjWDhNaGlTcXpUdG1YbHk2VmpqaDN0Vk53bGpTbFFUWHNsSmExVE1OdGJyU3FKQldRQWpXT0MxTk5nWVhPc3RwLXJV?oc=5",
-          "date": "2026-12-22T14:34:00.000Z"
-        }
-      ]
+      "text": "Eight weeks of diesel price declines may be coming to an end",
+      "outlet": null,
+      "source": "Freight",
+      "date": "2026-12-22T21:09:52.000Z",
+      "link": "https://www.freightwaves.com/news/eight-weeks-of-diesel-price-declines-may-be-coming-to-an-end"
     },
     {
-      "time": "18:08",
+      "time": "21:06",
+      "severity": "MKT",
+      "direction": "NEUTRAL",
+      "text": "UN reports productive talks with Iran on Strait of Hormuz",
+      "outlet": "The Times of Israel",
+      "source": "Hormuz",
+      "date": "2026-12-22T21:06:43.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkstS3hfR0xZWE5rM2xnNGhxWEdzMkdYUDBoWDRmWjY5V0dWYVdjMDRPSnNfM0tDQlhWQmZsb3lQYjZ1cnlkU2E2WnY2NXNPdTJsS0pydURmbXBpRktISGRqbEtHSUU2c3k2M3JfRG43dUZUOW5kUFIyN2x1a0FQbmpnSHVJZUNhRkFHU0M4ZzZPVklaaklJbDVXOWlla2RrdXMwX0lR?oc=5"
+    },
+    {
+      "time": "20:45",
+      "severity": "CRIT",
+      "direction": "BULL",
+      "text": "Oil Surges as Tanker Attacks Intensify",
+      "outlet": null,
+      "source": "Rigzone",
+      "date": "2026-12-22T20:45:50.000Z",
+      "link": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/?rss=true"
+    },
+    {
+      "time": "20:36",
+      "severity": "CRIT",
+      "direction": "NEUTRAL",
+      "text": "Iran Claims A Tanker Struck A Mine In The Eastern Strait Of Hormuz Late On Tuesday, Mizan News Reports",
+      "outlet": "Forex Factory",
+      "source": "Hormuz",
+      "date": "2026-12-22T20:36:58.000Z",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNlpFaU1QaW5CS2pIZXNVaUt6ZmRybHpFZjdPRU0xZWdiNTZuc2R2a3dPdkYwNDd2eVJMa2staG1xWmxxNXp2S2RDaUVIRUZVM0JnNWZOUFNQUm1GOWFGTUNXV1ZKRVVJUjQzVVBsOGlhcE4tVjJsTWdaWTg1TVZINzdvUy1KZ9IBiwFBVV95cUxQV2VpTDcwTnFPRFNDYWhSOGVYNXpWYmRRSW4xU3FXTHpWY2dOSThxaUhWb3ZnVVVGX2Y5ZXNCRjdhY2pWSFFKYzRCZGF0aUFfT0JQV2FuSkNNNDhXTVlVSDAweGR5U21kYmxBQ0wzMG45WHp0Q2p3V3pja2htb2hFeGdfdTBDNEUxMVRj?oc=5"
+    },
+    {
+      "time": "20:30",
+      "severity": "CRIT",
+      "direction": "BULL",
+      "text": "Brent Crude Price: $93.90 Close as Tanker Attacks Spread",
+      "outlet": "globaloilshock.com",
+      "source": "Oil",
+      "date": "2026-12-22T20:30:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0t5TDV5V2lucDVhV2J6ckdQRV9vVFFzYWk1SVBqQldUWmVtUzJCMHZZMUJ3OXlVZWFJeTc1R25DMk1uZnJoZWRMVlVSNXRRdlM3Ty1CZm5XQWZnYm9CR3dLMzFLcE5CbjNIdFROeWtWM0ZLZFVNNEpOWF9uNDJrckpPZE5xNzVkOGEwbm1wZTh5ZFMtcUE?oc=5"
+    },
+    {
+      "time": "20:19",
+      "severity": "MKT",
+      "direction": "NEUTRAL",
+      "text": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+      "outlet": null,
+      "source": "Maritime",
+      "date": "2026-12-22T20:19:08.000Z",
+      "link": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/"
+    },
+    {
+      "time": "20:17",
       "severity": "CRIT",
       "direction": "BULL",
       "text": "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus",
       "outlet": "Bloomberg.com",
       "source": "Hormuz",
-      "date": "2026-12-22T18:08:15.000Z",
+      "date": "2026-12-22T20:17:36.000Z",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1EtZ1dmRjRzeWZ0aFdPSk1JT1Q2REY1c3FjdWlWYWVHbXozck5iMENtb1ItdHlCZHBTeTA4ZnpISjFwdWZyZWh3OTVjajFFWF9EdEswZll3bDJtMGhnY2JFQkFzOWV6clpZSXpNQnlvclR6MmNsYXVQNTdHbU9pM2pucVh3NE13MkZENUQtaG9Mam41Q0VhNm0zQV9hQQ?oc=5"
-    },
-    {
-      "time": "18:04",
-      "severity": "MKT",
-      "direction": "NEUTRAL",
-      "text": "Palm Oil Prices Diverge in Indonesia and Malaysia, 22 Dec 2026",
-      "outlet": "CMB News",
-      "source": "Oil",
-      "date": "2026-12-22T18:04:52.000Z",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM2pIRUNKeXY2U18wdS1DUmwyYUNMTmJFelRqN2RidUZDeXFfSFF1REFIZVE3S1dsTWtMblN4Ry1JRnJCVGpjdDl4VGkzbERHYlJBb25BSEh1aG1McnExR29sU1pSMHRScG5BQ1VJellCU0E2Ymg1VTFmRUN2MTJxUkxKaGl4V3hBM09FQV9YSGE2LWpRakpWOEZNcnA?oc=5",
-      "cluster_size": 3,
-      "cluster_id": "palm-oil-prices-steady-india-dec",
-      "first": {
-        "outlet": "CMB News",
-        "date": "2026-12-22T06:09:12.000Z"
-      },
-      "also": [
-        {
-          "outlet": "CMB News",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmpyenRvUm44X0NiN0ZMNWhCZnZ0TkVrd2QwMl9jUEc2cW4xV2xHLVJ3eU11Zl9fbkFsQWJIRmx4dVVsN2VhY2FqNFQ4T2kxd1ppYndUOHlVSXRNY0JLcExURFByU1V5MDVORzJMRVBGWkdWQzQwek53emtGRk5CV1pNWmR4bUNCNWc5SndwTDNwX0EtSmFV?oc=5",
-          "date": "2026-12-22T06:09:12.000Z"
-        },
-        {
-          "outlet": "CMB News",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVNzVm9tbjJwX1hFX1JsVDhPcTdkeXo2NE5DSEdMQngxMTJFLU1VcnN5M3pidDFpcXMzem5TSXpacXVTbHdaWGJXeU9FVktaQ2Nra0ZCbmdnYkFmem5Fekh2YXY3blFSSnpGNm55YndTbUozcmJwalhGMFRxRzN2OWo4WmhUUzBTQkNsR1NtZWNVYVEwRHdoUWszbUU?oc=5",
-          "date": "2026-12-22T09:02:18.000Z"
-        }
-      ]
-    },
-    {
-      "time": "18:00",
-      "severity": "MKT",
-      "direction": "NEUTRAL",
-      "text": "GTT Energy receives an order from HD Hyundai Heavy Industries (HD HHI) for the tank design of two new LNG Carriers",
-      "outlet": null,
-      "source": "Maritime",
-      "date": "2026-12-22T18:00:51.000Z",
-      "link": "https://www.hellenicshippingnews.com/gtt-energy-receives-an-order-from-hd-hyundai-heavy-industries-hd-hhi-for-the-tank-design-of-two-new-lng-carriers/"
-    },
-    {
-      "time": "17:35",
-      "severity": "CRIT",
-      "direction": "BULL",
-      "text": "Iran targets ship-to-ship as attack tempo increases",
-      "outlet": null,
-      "source": "Maritime",
-      "date": "2026-12-22T17:35:29.000Z",
-      "link": "https://www.tradewindsnews.com/tankers/iran-targets-ship-to-ship-as-attack-tempo-increases/2-1-2092877"
-    },
-    {
-      "time": "16:41",
-      "severity": "MKT",
-      "direction": "NEUTRAL",
-      "text": "Why Gold Could Rebound in 2027",
-      "outlet": null,
-      "source": "Bloomberg",
-      "date": "2026-12-22T16:41:44.000Z",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-22/why-gold-could-rebound-in-2027-video"
-    },
-    {
-      "time": "16:40",
-      "severity": "MKT",
-      "direction": "NEUTRAL",
-      "text": "Four Unprecedented Gaps in Oil Markets - Anas Alhajji | Substack",
-      "outlet": null,
-      "source": "Oil",
-      "date": "2026-12-22T16:40:33.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcjc4R2tpZklUYk4wb1J4aHdyNVFuTlZKdVhSeTZrS0xUcHplLXVJdjkxdUxzWWdJemxnSzcyQ0RvVnlJVnpIanY1enpNTTlpYkpLdzgwTFB6Mkh6eURwa0Y3Q1VNcW9pQm4tSWhHc0FaZ1NsMXlxcDhpa0E2N0JHUGpn?oc=5"
-    },
-    {
-      "time": "16:34",
-      "severity": "CRIT",
-      "direction": "BULL",
-      "text": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping",
-      "outlet": null,
-      "source": "Maritime",
-      "date": "2026-12-22T16:34:23.000Z",
-      "link": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/"
-    },
-    {
-      "time": "16:15",
-      "severity": "CRIT",
-      "direction": "BULL",
-      "text": "US-Iran War Live Updates: Tehran blames Washington for Iraq drone strike that killed 3 Iranians, Iraqi",
-      "outlet": "The Indian Express",
-      "source": "Hormuz",
-      "date": "2026-12-22T16:15:21.000Z",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPWHJSSDM3NEItX25vNXdybmJiV3JuZS1KRW9CbUdVdFFFV0tpSFNqR2ZMSjdoU1dUZ1pEbmNlTnlhTGFMRXFQZld0aXBTTElVZmstcTBkLTIxR1BhMTBmdkdrOGFjZ2pURnZxbk9VRDhYZ0JoWk9GUFpSUy05NThQNWhoeV85VVVKV0pZRlNBNU9ua2lsWFk4Ny10cDBkUnNOUkFlU1VpVUVDNWJwVVJrYjhmemYwTmtkc2ZhV1F1aDdvWjZJV0ZYekw0T1JWaFNLekVPNTRyUjhjUUtvVlhFaF9oeWo2UUlYeGJ6bDh2QXJKd3BwXzM3a3dibGE1RmRkTE9GVmJaaFBONzhBQUc3aFg5WXpVUdIBnAJBVV95cUxOWExSblNVdjdEVGp2QUt5WFJPUDNEMEF3NnNLX0QxRGtaaFpadzNaRmhIemNZMUpaOTd2aFhsZF80S1VYeno4WFBhRDJNai1IWGdUQi1BSjF5bW1ZVUIyd0tKam9lc1BHUlBrVDlILXZ3QTVTdXZ5eGlBR1NBX0RHcFhxSGE5MFplMmQ2dEtrTU00SmIySWlWUVlTem91QUpBQ1N6X044a3RNRkM1NWRPR0llX3J2Q081MlhyV3N5YW44TVluRHVlRVdGUW15VFBBQjJQRE5ka1BtR0hyNjYwbnhPOE5jY3VHck1Pc2hFY0lSa21YNGVMRS1MT3JQR3NkWWtTamhEZHRYQ3U5VTlPQWVYTjVFNWNzUE1ucA?oc=5"
-    },
-    {
-      "time": "16:02",
-      "severity": "MKT",
-      "direction": "BULL",
-      "text": "US lifts sanctions on UAE-based tanker manager Babylon Navigation after 15-month probe",
-      "outlet": null,
-      "source": "Maritime",
-      "date": "2026-12-22T16:02:48.000Z",
-      "link": "https://www.tradewindsnews.com/tankers/us-lifts-sanctions-on-uae-based-tanker-manager-babylon-navigation-after-15-month-probe/2-1-2092815"
-    },
-    {
-      "time": "15:45",
-      "severity": "WARN",
-      "direction": "NEUTRAL",
-      "text": "Gold Price Forecast: Gold Falls Below $3,600 as Oil Prices Surge",
-      "outlet": "Coinpaper",
-      "source": "Oil",
-      "date": "2026-12-22T15:45:41.000Z",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVWpPc1RGcExuYTBncllFUm1lU0c5UzY3dDlyZDNUOWtPRk5qYXNDUGFWaVBTVmp1RWZNVG51ZGNnVFNhaFZBd3RJYUhUV2hCOC1tLVZXVzA5NVpsSTRmQXNmaE9CMXBqVmFGalg3Z28zaWJRZkZBN0pQSU9Fb25jcTQ4djZ1RUY0aGlvZTYzek9QTVpO?oc=5"
-    },
-    {
-      "time": "15:35",
-      "severity": "MKT",
-      "direction": "NEUTRAL",
-      "text": "Oil Price Forecast: Brent and WTI Hit Nearly Three-Week Highs",
-      "outlet": "Coinpaper",
-      "source": "Oil",
-      "date": "2026-12-22T15:35:40.000Z",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2xmRWh2MHhMUl9RT2MxWHA5N1M1dExhSGFRM3JHQmJvdUw3RzVTNWR0TnloMnVCVDVybERhWGVHY2Q0X1hHTG0xbWZCWFlQc0M3cUxvMG1pVGxuMVJiRFI2M284d05VV25Xc1dvUHJIb2Zfc0ZBaThDLU02b0xQaGxjQ0dUMnBrWm5Yb2MxZll6Zw?oc=5"
     }
   ],
   "snapshots": [
@@ -1476,8 +1443,53 @@
     "copper": null,
     "dxy": null
   },
-  "intel_updated": "2026-12-22T19:14:01.415Z",
+  "intel_updated": "2026-12-22T23:55:34.623Z",
   "event_log": [
+    {
+      "date": "DEC 22",
+      "date_iso": "2026-12-22T21:55:07.000Z",
+      "severity": "CRIT",
+      "text": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
+      "source": "Oil",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+      "auto": true
+    },
+    {
+      "date": "DEC 22",
+      "date_iso": "2026-12-22T20:45:50.000Z",
+      "severity": "CRIT",
+      "text": "Oil Surges as Tanker Attacks Intensify",
+      "source": "Rigzone",
+      "link": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/?rss=true",
+      "auto": true
+    },
+    {
+      "date": "DEC 22",
+      "date_iso": "2026-12-22T20:30:00.000Z",
+      "severity": "CRIT",
+      "text": "Brent Crude Price: $93.90 Close as Tanker Attacks Spread",
+      "source": "Oil",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0t5TDV5V2lucDVhV2J6ckdQRV9vVFFzYWk1SVBqQldUWmVtUzJCMHZZMUJ3OXlVZWFJeTc1R25DMk1uZnJoZWRMVlVSNXRRdlM3Ty1CZm5XQWZnYm9CR3dLMzFLcE5CbjNIdFROeWtWM0ZLZFVNNEpOWF9uNDJrckpPZE5xNzVkOGEwbm1wZTh5ZFMtcUE?oc=5",
+      "auto": true
+    },
+    {
+      "date": "DEC 22",
+      "date_iso": "2026-12-22T19:28:21.000Z",
+      "severity": "CRIT",
+      "text": "US-listed tanker shares surge as Iran steps up attacks",
+      "source": "Maritime",
+      "link": "https://www.tradewindsnews.com/finance/us-listed-tanker-shares-surge-as-iran-steps-up-attacks/2-1-2092885",
+      "auto": true
+    },
+    {
+      "date": "DEC 22",
+      "date_iso": "2026-12-22T19:15:40.000Z",
+      "severity": "CRIT",
+      "text": "Oil Prices Continue Upward As Blacked-Out Iran's Transit Attacks Spook Traders",
+      "source": "Oil",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdEhSMVZzRnlZWGU4VHJPempyNWxGeG10UTdtdUNRdDlzTVhCSnpJT29jZkdMUFRuWUdnUXA4ZzRfVlpUVVZrSWxuWGo1TW1qMW5Od3M5ZTFaaWhoWXVuZDJmckdlWklpZWtmc0JjSlJUVXpGSVI0SFU0RkVzVzU4bFFGNUZqU25aemk3eFBJVmJKQWxSaW1faDNVOVVjdmpwWWh5UWg1ZjJjQWxScE5IRXJQR2w4OHA2cG1iN0pn?oc=5",
+      "auto": true
+    },
     {
       "date": "DEC 22",
       "date_iso": "2026-12-22T19:01:37.000Z",
@@ -1882,57 +1894,12 @@
       "source": "Bloomberg",
       "link": "https://www.bloomberg.com/news/videos/2026-12-21/horizons-middle-east-africa-12-21-2026-video",
       "auto": true
-    },
-    {
-      "date": "DEC 21",
-      "date_iso": "2026-12-21T06:00:48.000Z",
-      "severity": "CRIT",
-      "text": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
-      "source": "Hormuz",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FR3lpS09rUFh5OWx6T0xMR2FkNHplUGt4YUxtd0dWSzMtX3cwcVFBZVJpOURwUk5MMkFkMnVndXNFTkFlQnpQYTZtNWRrZGZVTGFLdm1vWXlBaDdZS2ZuMUdIemhXYnBHZUxLckp3alp6UVk?oc=5",
-      "auto": true
-    },
-    {
-      "date": "DEC 21",
-      "date_iso": "2026-12-21T05:04:04.000Z",
-      "severity": "CRIT",
-      "text": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-      "source": "Hormuz",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0Wm9JaUlEaF9MbktoSm1MRjB5elIzenV0MnBKeFhEMnhIYlRKVGFZZThibDhRVWxYUFhtNS1JSFV5bXFGazZ0eW1ZbUk5TmplSVNWc1RDUU1lREl3UktqcmVlVkptZFVHaHE5cVdOb25IelVsVUHSAXtBVV95cUxOT1JsZmZOQ3RpNVFUNFNPaWN1bW9VXzh5UHliNVVfMXMtcFk0bzRpeGJhZ2ZmUm13OGpIdjZWYXlyZjJOOHI4cmpEVERNYmprdGxkXzI5cHFpUnNTelU5N29PaW41ZHoxdXlfS1NONldELWFFcjBib252Ulk?oc=5",
-      "auto": true
-    },
-    {
-      "date": "DEC 21",
-      "date_iso": "2026-12-21T04:16:00.000Z",
-      "severity": "CRIT",
-      "text": "Fires Break Out On Two Ships After Separate Strikes In Strait Of Hormuz | LIVE BLOG",
-      "source": "Hormuz",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbHpxSEczTWtoUlRfS3ByNGZfNlpBbGpsZTk3Z0p3dVIxUXJ0M1l3YW03cFlsVl9HZmRoT2NuRHdQQUJ6a3JKeEtXQzZMY1djcC1SY2M0TGxCSGFPcmRvOXhsdERQRkVlS0tUcFdNRVRiSVctWjFDSmNMMmxLWUFUUGdUQ3I1TnE5cW9CeVNFWFRBYURxV2xOdDlTNVZaUWRiV2dzTHA0bFJYWnZSdklUWEhBOHRBOHBjUWxqN2NBazl1WGNadlVfUA?oc=5",
-      "auto": true
-    },
-    {
-      "date": "DEC 21",
-      "date_iso": "2026-12-21T02:55:39.000Z",
-      "severity": "CRIT",
-      "text": "Middle East War: Houthis attack Saudi port as two ships hit in Strait of Hormuz",
-      "source": "Hormuz",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjZmS3ozWUltMVV1cVVRaWg3VjhULW52WjFYSGhQSEo4QzJYTnBTSG52cGh5NVRFanlqY1VqT09YSlAwSFFPd09UNUFxVnBObVJabTBJZ0lTbkZaLXpfYWh3YVpyTXJXWUNLMUkyZzZKWUNvSkZZR2JGYlc0bGh1LUxUSVl3d2pLcXd6akFhR2ZZZG5yV1ZQWHlfS2NsSGd1T3VjeGNqbjliLUZWdDhKbWRGVFd5d9IBxgFBVV95cUxNTnI3VHV4WlpOWW9tUWJPdm9JRW1NeEpVc0tKczdBNTJnZnlMQ180VnBGdFZ3NGJYV0E4Vk80MU1HZ1BGeVNnbDZwRGJMcnUzUk9XVWx6UDVIVzlOakczLWRrVTByTzVNdDVhcFdSakJJSUoxZER5cUJMMlhwTVp6bFFETG9fX19LZURVQl9lSGZtbS1aRGVnTDNFajBKMjF0czRheXM3a2s3S1ZQNjYwd2tmWW9GWnU2QlZobWFBSFZ5SWJPeVE?oc=5",
-      "auto": true
-    },
-    {
-      "date": "DEC 20",
-      "date_iso": "2026-12-20T23:46:20.000Z",
-      "severity": "CRIT",
-      "text": "UKMTO reports projectile strike on bulk carrier in Strait of Hormuz, fire breaks out",
-      "source": "Hormuz",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYzFOZVlTSnNNMG9kYV9oWHEzakhyczNLdzhIbjhFZnRGVDFrTmcwRkhFU3NCUUlpdHMyd1EzVE1yUjZ0N2VwUEhyRFhTZzFLRnc1NWNJYWhZVW81RkR4aGJTdFpWTWJoa3Q0cHp1UUtSSGtvdFdpWUpkdnRibUoydllRS01OZEpPVWxJdnRYMG1HWUNGZGhYaWNJeWMxRldmc2lGNUhSblZQbFNYTVRpd3BIVlRvRUJTUTVOem9xbE0xYV82ZXfSAdgBQVVfeXFMUHhqa0hGUExjOTREdTF3VXROME5uaVdxVjV2UndpbzBxSDFrMmNkYkdlclpmOS15Z2k1dThTUVROa2w4bGxaMXZWcWNQN25Pa3F6ZFpyYVdpNGw0bFJ4a3g2aVhXeXhnV2tUMDEwd0dPZVZyWVM2YW9CcHh1VkxIVlZ5cGs1UUtkMHBqNnpyMmpwV25NVkhlWHA1SjZ2WFRnM0ZIQWZKczJwdERXV240OS1nMTRDRkUwTmtnRFNYRTNpX3JGZ005R19zN0gtcXFlNnV5WGxSX1Z4?oc=5",
-      "auto": true
     }
   ],
   "sentiment": {
-    "bull": 7,
+    "bull": 6,
     "bear": 0,
-    "neutral": 8,
+    "neutral": 9,
     "net": "BULLISH"
   },
   "vessels_attacked": {
@@ -2949,7 +2916,7 @@
     },
     {
       "t": 1797915600000,
-      "p": 91.04
+      "p": 91.35
     }
   ],
   "chart_wti": [
@@ -3959,19 +3926,19 @@
     },
     {
       "t": 1797915600000,
-      "p": 83.97
+      "p": 84.32
     }
   ],
   "signal_outlook": [
     {
       "name": "Reserve Runway",
       "severity": "CRIT",
-      "val": null
+      "val": "Brent Crude Price: $93.90 Close as Tanker Attacks Spread"
     },
     {
       "name": "War Risk Premium",
       "severity": "CRIT",
-      "val": null
+      "val": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insura..."
     },
     {
       "name": "IRGC Activity",
@@ -3981,12 +3948,12 @@
     {
       "name": "Iran Sanctions",
       "severity": "WARN",
-      "val": "US lifts sanctions on UAE-based tanker manager Babylon Navig..."
+      "val": null
     },
     {
       "name": "Diplomacy",
       "severity": "WARN",
-      "val": null
+      "val": "UN reports productive talks with Iran on Strait of Hormuz"
     }
   ],
   "chart_spread": [
@@ -4996,14 +4963,10 @@
     },
     {
       "t": 1797915600000,
-      "p": 7.07
+      "p": 7.03
     }
   ],
   "chart_sp500": [
-    {
-      "t": 1766413800000,
-      "p": 6878.49
-    },
     {
       "t": 1766500200000,
       "p": 6909.79
@@ -6006,10 +5969,10 @@
     },
     {
       "t": 1797949800000,
-      "p": 7307.76
+      "p": 7318.07
     }
   ],
-  "latest_sp500": 7307.76,
+  "latest_sp500": 7318.07,
   "vesselCache": {},
   "synthesis": {
     "updated": "2026-07-30T19:46:28.788Z",
