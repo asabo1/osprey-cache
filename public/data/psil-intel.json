@@ -1,11 +1,14 @@
 {
-  "updated": "2026-12-25T07:12:15.421Z",
+  "updated": "2026-12-25T14:46:25.473Z",
   "counts": {
     "total": 90,
-    "crit": 8,
-    "warn": 4,
+    "crit": 9,
+    "warn": 2,
     "bySource": {
-      "Inquisitr": 1,
+      "Zacks Investment Research": 1,
+      "Yahoo! Finance Canada": 2,
+      "StockStory": 1,
+      "NewsBreak: Local News & Alerts": 1,
       "Newsweek": 1,
       "findarticles.com": 1,
       "NewsNation": 1,
@@ -16,15 +19,15 @@
       "Pluang": 4,
       "gadget.qoo10.co.id": 1,
       "cwibc.co.id": 1,
-      "TradingView": 6,
+      "TradingView": 5,
       "Proactive financial news": 2,
-      "TipRanks": 3,
+      "TipRanks": 2,
       "Mena FN": 1,
       "StreetInsider": 1,
       "GuruFocus": 3,
       "Seeking Alpha": 2,
       "Investing.com": 3,
-      "Pharmaphorum": 1,
+      "pharmaphorum": 1,
       "Psychedelic Alpha": 2,
       "www.suaralandak.co.id": 2,
       "Times Now": 1,
@@ -38,33 +41,34 @@
       "Drug Discovery & Development": 1,
       "Psychiatric Times": 3,
       "upi": 1,
+      "Nacionale": 1,
       "POLITICO Pro": 1,
       "FirstWord Pharma": 1,
       "MLQ.ai": 1,
-      "NewsBreak: Local News & Alerts": 1,
       "Law360": 1,
       "Digg": 1,
+      "HuffPost": 1,
       "PharmTech.com": 1,
       "BioPharma Dive": 1,
       "AP News": 1,
       "Peradaban.id": 1,
       "Reuters": 1,
       "HCP Live": 1,
-      "Moomoo": 2,
+      "Moomoo": 1,
+      "Limapagi": 1,
       "BigGo Finance": 1,
       "Investing.com India": 1,
       "Quantisnow": 1,
       "TOKENPOST": 2,
       "Benzinga": 1,
-      "StockTitan": 2,
-      "marketscreener.com": 2,
+      "StockTitan": 1,
+      "GlobeNewswire": 2,
       "BioSpace": 1,
       "Mugglehead Investment Magazine": 1,
       "Yahoo Finance UK": 1,
+      "marketscreener.com": 1,
       "grafa.com": 1,
-      "NPR": 1,
-      "GlobeNewswire": 1,
-      "Yahoo! Finance Canada": 2
+      "NPR": 1
     },
     "byTier": {
       "T2": 90
@@ -72,9 +76,55 @@
   },
   "items": [
     {
-      "id": "eb688cd182b6",
-      "time": "2026-12-25T02:20:56.000Z",
-      "source": "Inquisitr",
+      "id": "11470493de05",
+      "time": "2026-12-25T14:31:52.000Z",
+      "source": "Zacks Investment Research",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "BULL",
+      "impact": "LOW",
+      "title": "Does GH Research (GHRS) Have the Potential to Rally 123.11% as Wall Street Analysts Expect?",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcmI1bFRybzRqWHBQMnB6OUM3am52eF9GNFA4aFYzdnA0NXpnZ3pxak00UlBkcWJtcG9ZNVhhd1BwYTV4SXZSQi1MTlR0c2VWNm1nNzVpaEJhRkJqS1p2ZjBITXNHUkFWZUp4LVBHcjlhZDVLMzdPaXVvb21weFdmREt3eVZNRmJHSldlZk82VE96cUJfU1RqMFZGdDVDMlFSWVFPell2U05kYy1WbXNzYlB5UEwyalVoX3RxZFNkMXNCN01hdEE?oc=5",
+      "tickers": [
+        "GHRS"
+      ]
+    },
+    {
+      "id": "0d68dfcb8a6c",
+      "time": "2026-12-25T10:30:25.000Z",
+      "source": "Yahoo! Finance Canada",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "COMPASS Pathways plc (CMPS) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BbkNZdDZDOXV5eFlfWGFlTjhGTWd0QV9pZHJoVEVXYzUtbm5sNTRON2ZZMGlsSDdrTkpRX1BGeVJaVmIyZkpmS3BwMENTSGplX0E?oc=5",
+      "tickers": [
+        "CMPS"
+      ]
+    },
+    {
+      "id": "57aa23de594e",
+      "time": "2026-12-25T10:18:45.000Z",
+      "source": "StockStory",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "BULL",
+      "impact": "LOW",
+      "title": "COMPASS Pathways shares skyrocket, what you need to know",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSkhaQ0VyVV82OXljQ1JRVkM3UFQtTzE5WktWRVI4RlBiLWFqNFRBUDB3S1kyWWF6eTYwZDJTcXlRcVJPdUI3SW9Vd08yczdxbVliV05MR2ZxTDQ5cTZYbmkxcG40SFJXLXlaMUdaX0FZdm9HeTBERFRLTG1Lck5XYnRIQ2F5SDJDYUtYeG1ELWRsSnp3VzJIT3pwaW4tNVRpa0NoR05kMWZZMktZcW5WNnQzTnBuaXlT?oc=5",
+      "tickers": []
+    },
+    {
+      "id": "aa64e5f31f57",
+      "time": "2026-12-25T02:51:04.000Z",
+      "source": "NewsBreak: Local News & Alerts",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "regulatory",
@@ -82,7 +132,7 @@
       "direction": "NEUTRAL",
       "impact": "MED",
       "title": "FDA sets 6-month psilocybin review despite Trump push for speed",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNa3pmUVZUeklQQm50cHBJWEtXUXh6RzQta0I5dDVfZTBMOHZqY3E4YWtjRDBiOXNDeDRnd1czWjJpZ0xrUFpNZjZObVBTMGNxX1hyQWVBbmNhLUQ3bHRTaVlLMXhfblgwMk9UOVh4M1dieHEtYjJEQ05tQkN2dw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVEcyNkJGMFhEdTdELXMtbmZZUGRLZHVvaDdvYXJDTEhyUER4Q3FNcGZiclBRa1lIdjgyZUdycGo4ZVJldTVaQU1MWVBieklTcUlqOG9SUXNjeS1WQUNIOUZsX1VjczNwWWdkTFBiUGJxdWlTaVEzWnV6ekxJYWtXT21PaFRCaEtnelMwNEJpSzE2ak1iT2pLVEt1WGlHLTVyZXhCSVVfYlg4QjE0d3dsVDl4MmVOR2FKSFVnNi1tT1lEVm8?oc=5",
       "tickers": []
     },
     {
@@ -118,8 +168,8 @@
       ]
     },
     {
-      "id": "a939fbce92e0",
-      "time": "2026-12-24T22:14:01.000Z",
+      "id": "34cdf4028e7b",
+      "time": "2026-12-24T20:47:49.000Z",
       "source": "NewsNation",
       "sourceKind": "gnews",
       "sourceTier": 2,
@@ -128,7 +178,7 @@
       "direction": "BULL",
       "impact": "HIGH",
       "title": "Psilocybin depression drug could become first FDA-approved psychedelic",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVlJ4RmFiNFExVUlWdWRyZXhwNVBFMlUwNzdtQUpIZE85Z1RBSGxveXY0QU5YalpGdXJ0ei10c2Y0MUFjU0tQaUN3NmJlQU55dnFpM21zWlNVck5fQmplNUYwcngtMnZYMkVMSlN5Q1JDVGVjRzFNOXN0SlVFQzNXRENPNkFQVkk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVlJ4RmFiNFExVUlWdWRyZXhwNVBFMlUwNzdtQUpIZE85Z1RBSGxveXY0QU5YalpGdXJ0ei10c2Y0MUFjU0tQaUN3NmJlQU55dnFpM21zWlNVck5fQmplNUYwcngtMnZYMkVMSlN5Q1JDVGVjRzFNOXN0SlVFQzNXRENPNkFQVknSAYwBQVVfeXFMTjB2Y3N2MHJEeGFsRTFBMmdrT1lCVV9vdUEyNmpCM3ExcVNTUExMcXNIMmJhOENaMERJRTNIU0lOWUtmWXpTRDFzZkRpRVllLXJqWk5zVmREaEpJd2FtYVNWUUF4N2I3Y042RVpCOHdiTVJycjhhbUtOSkVzbUtfV0pBVVhpeV9YWUNGOWw?oc=5",
       "tickers": [
         "DRUG"
       ]
@@ -320,7 +370,7 @@
       ]
     },
     {
-      "id": "cfc28ee22aac",
+      "id": "c07baf9a2c73",
       "time": "2026-12-24T13:17:24.000Z",
       "source": "StreetInsider",
       "sourceKind": "gnews",
@@ -330,7 +380,7 @@
       "direction": "BULL",
       "impact": "LOW",
       "title": "Canaccord Reiterates Buy Rating on Compass Pathways (CMPS)",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZkJFazlDOFRqSmFNWjVVVU9iUVBCZ0hFNGNXbnZNVmxLYlh6T0lMdlBIcWtKM0ZMSnFmU0VXVS0zTWNsdXNnRlN0d0luSFJuYUpwTmV0SEV6X3ZocS1nSlE4ajNreVRZajNkWkVQc2lfbnVtU2lLSXpzNW9JeG1lMFNTaXVqX2FrVVpGS2xJcEdoSUpDT1RVbzUtM295U2taM1Z2NFFkT0RKVEZRVWk0RFl5Xzk4aVBiQlNNcmZhYmU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVUxXZUw4WWpSVFlpTWJ0bl9EUGQ1QlVFcGxyS3VLc1JjSTBTMUdrRHc3ajNDSTgtb0tpTWdhMEI3Ui03d1JlUDRJZGUzS2ZETjNwWnpKY1RTemExRGZNdUp0M1haZGM5dzJDQzk5dGRnajdBRW10ZU9sdWZpUDI3bjQyTjhCUENDRWJKYnY1aURRRlBpLWcxbGtlbGNnQ0liTEZsNEpobkhuVlFZLW5TdTNPV2p3UEJhaTdF?oc=5",
       "tickers": [
         "CMPS"
       ]
@@ -398,7 +448,7 @@
     {
       "id": "75bbaa5e69aa",
       "time": "2026-12-24T10:38:49.000Z",
-      "source": "Pharmaphorum",
+      "source": "pharmaphorum",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "regulatory",
@@ -646,6 +696,22 @@
       "tickers": []
     },
     {
+      "id": "050ec8d2da04",
+      "time": "2026-12-23T19:51:32.000Z",
+      "source": "Nacionale",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "CRIT",
+      "direction": "BULL",
+      "impact": "HIGH",
+      "title": "Is psilocybin FDA approved for depression? Not yet: the FDA set a July 4, 2027 deadline for Compass's drug",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3dCd1JWbzNvUmpKQ3M5dE9QZTA4LXZUc2VnNzV4MHQ1N1Y5b1g2V0x0a0hOb29XNzJNU3FiZWc2dzc5M0RKUjcyYnVfdTJiOWk5dUIwd0NwLUZSWHc4aHFPM0F4bE4yUmg3a1JqLVkwU0Z6U1JhUzVJbzB2REdwV1N2UGRWRUY5cTR2S0JiTFBrZU9fNjZtRVdzRUtsaWFnMlVKU0pxWk5iLTBPTTNF?oc=5",
+      "tickers": [
+        "DRUG"
+      ]
+    },
+    {
       "id": "2aad0fe7c3e1",
       "time": "2026-12-23T19:50:06.000Z",
       "source": "POLITICO Pro",
@@ -706,20 +772,6 @@
       ]
     },
     {
-      "id": "0b9ad1658997",
-      "time": "2026-12-23T18:30:38.000Z",
-      "source": "NewsBreak: Local News & Alerts",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "FDA to decide next year whether to approve first psychedelic medicine for depression",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEdwV19wcEw0VnpKVUVQR0V2cnlUTmMwcEhqcGVVcVJ4bmxsMVNnbGtabkF1YmZ2RERvaUdlOXJIaHpJaktZTWZUZ1lYN2t6TDNyNnRZLXJ0V08wamI2eHJwRmptSlJ2UUNwUXh2cEVOUllyQkVMQ0JEb3JoOWdIc2NYaUo2cGJ2dDBVcVkxY2E2a043R21FM0pzYmhJZkxEd3dzRnlKYWMzelIwT2dkb0RJZkdQQ0pSdHhrbHlHdnFZRVFDWkE5TA?oc=5",
-      "tickers": []
-    },
-    {
       "id": "157defb729cb",
       "time": "2026-12-23T18:21:53.000Z",
       "source": "Law360",
@@ -752,6 +804,20 @@
       ]
     },
     {
+      "id": "943ea184fb7f",
+      "time": "2026-12-23T17:36:31.000Z",
+      "source": "HuffPost",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "FDA To Decide Next Year If Approves First Psychedelic Medicine For Depression",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHVvV1QyNTczYUhRN0VVRnR3N3psR2dEUk5ZTTc5bDhIX3FHOEpjaXU5VXY3Y1k1YWJYel9RbEw0SWQ2SlFtM2tQX3FlMDIwaHBRb2duRXJIOXJ6NUFkTGI5M3YzSG5WaWNnemJIRTdTZ09SdVlPdFdleVE3dFBKNjlxTXZiaEVWZmhCblpqVVdra1NiSnc2VGNQUEJXbU1vRzBJcUpzYzUxc3lZVmVPWVFYb3lGS0tsX2fSAboBQVVfeXFMTWx1b1dUMjU3M2FIUTdFVUZ0dzd6bEdnRFJOWU03OWw4SF9xRzhKY2l1OVV2N2NZNWFiWHpfUWxMNElkNkpRbTNrUF9xZTAyMGhwUW9nbkVySDlyejVBZExiOTN2M0huVmljZ3piSEU3U2dPUnVZT3RXZXlRN3RQSjY5cU12YmhFVmZoQm5aalVXa2tTYkp3NlRjUFBCV21Nb0cwSXFKc2M1MXN5WVZlT1lRWG95RktLbF9n?oc=5",
+      "tickers": []
+    },
+    {
       "id": "6b88797a9bb8",
       "time": "2026-12-23T17:03:01.000Z",
       "source": "PharmTech.com",
@@ -781,7 +847,7 @@
     },
     {
       "id": "d62b58df6d2a",
-      "time": "2026-12-23T16:25:16.000Z",
+      "time": "2026-12-23T16:20:00.000Z",
       "source": "AP News",
       "sourceKind": "gnews",
       "sourceTier": 2,
@@ -900,6 +966,22 @@
       "title": "Breaking: FDA Accepts Compass’ Psilocybin NDA, Says It Plans to Act Early",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWC1KenVEb3VzNWVBUTZfU0lyZEhPeVpPdmo0NXRiUHFjdURtZ3MwWThlTENUejAxaGRPdmd3NDZHX2NqaVhmODJyM2I3bWhGQktRX19wbHoxZ2liTlRoRXVxeWVzaDhtdjc0UmxDMkxVYl9oNDRNak12VTgtNnNvQThjY1QtOUFBSmhEOFdtWTUzd0NoejhScko4ZTBtdC0yREZRNFpiLWc?oc=5",
       "tickers": []
+    },
+    {
+      "id": "5c44df400f8d",
+      "time": "2026-12-23T14:47:06.000Z",
+      "source": "Limapagi",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "BULL",
+      "impact": "LOW",
+      "title": "FDA Psychedelic Approvals Put DEA Drug Rules Under Pressure",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PWWhhaVBpTUYxMmxlYlB3TWtScjlHdGFITEp2dGRsNFBHcFJBNkJHZXlOMkRxYUt5RUJCbDlkanIwNmxnVzBURmR2S0o3VzRfdzZNWklNeXUtTXNjOHRGVV9hUVF0NDNvQ0E?oc=5",
+      "tickers": [
+        "DRUG"
+      ]
     },
     {
       "id": "06c6191d9ea0",
@@ -1126,22 +1208,6 @@
       ]
     },
     {
-      "id": "78f679097dd7",
-      "time": "2026-12-23T13:30:00.000Z",
-      "source": "Moomoo",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Vistagen Announces Reverse Stock Split",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSjdJc0Q5d3FUVUNGc1htbS1fWW92Vmd6Vkdtc0xrczhtRV9Vc29vbmFqdDBVZU5ESUVneDg2U2pCRjhZenBQQnJJa0VjQXhPR2lGdWhBTkpPWC1VUnBCMVFiU2ZFeElUeTdwdEZjUkJDZklvYjY4bGdCNlhxR1NOQjlfWkRTRVhwOFE?oc=5",
-      "tickers": [
-        "VTGN"
-      ]
-    },
-    {
       "id": "02d9ceb58622",
       "time": "2026-12-23T13:30:00.000Z",
       "source": "TradingView",
@@ -1158,35 +1224,19 @@
       ]
     },
     {
-      "id": "5b57b7bd2a6e",
+      "id": "f7b7cb209a2a",
       "time": "2026-12-23T13:30:00.000Z",
-      "source": "StockTitan",
+      "source": "GlobeNewswire",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "sector",
       "severity": "INFO",
       "direction": "NEUTRAL",
       "impact": "LOW",
-      "title": "Vistagen Sets 1-for-30 Reverse Stock Split for Dec. 28",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU05fTi0zbXFsVU1HcUdDU3pxWlpZaVM2ZjlQY2RZU2E1cHhGdHJ2MUppdVE2SzN2UzM0QzVtS1dadEVFdDc0UU9OdkljUTF6VlZHYW1ySm1sRnctQUFIV0ZRT2c5aWJOcTJPRmZFZ0JnV3Z0dTB1U2hIVVlrQjNkc3ZqT2NUUkk3UGdnTEpncnM?oc=5",
+      "title": "Vistagen Announces Reverse Stock Split",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWm9HMy1GNkZBSFZJZnNQWlBTMHUzOXBvQnNVM0g3dWU4UF8tU1NYaUJ4aGFIc2xSV09UQUZNMFJnUVdlcXN4ekJjVUNHcmJOejVtUnlITEEteFlOUUdVM1NDM01jbkJlS1ZRaHlmdU94U2Z3RWk5ZmwyNVdzdFdSWUx6Y3gzV1hlU1ZDTDdyMUxYOVN6dzl3dUdnVHFpbWRQOTNXcFNZdkpPVWZ6UWkw?oc=5",
       "tickers": [
         "VTGN"
-      ]
-    },
-    {
-      "id": "584f24d713a0",
-      "time": "2026-12-23T13:06:03.000Z",
-      "source": "marketscreener.com",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "WARN",
-      "direction": "NEUTRAL",
-      "impact": "MED",
-      "title": "Neurocrine Biosciences Inc. Doses First Patient in Phase 2 Trial of NBI-1117567 for Cognitive Impairment in Alzheimer?s Disease",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ1dkdl8zbXBad1c2aXpBNjVTUHhFSHZFa0FuVm4zRGNWSE9GQnRUdUZ5d3lDdW96SnVjNU15dzBMa1dma2hDTkdXRFl2STVBNXA1dXZmMm91MjFRZWRhbW5POWJIdGlIMGRieEhlYzd2R3ZtU1hVU1MyMGdSNmdLbUVfMFU2YzItNXhiWUc4S2JiMXNFVGJNaU1OTzNta3IzVzJjUW5oeTBrR091NnpfMTJ2OWN3WWFYWGs2WU5CbXBzWXZLV2ZqeTA4LUdsdWJGRkx5TlNXY2Vld2xzZHlmMV9iUHd6VTQ?oc=5",
-      "tickers": [
-        "NBIX"
       ]
     },
     {
@@ -1349,22 +1399,6 @@
       ]
     },
     {
-      "id": "1766d2d295ee",
-      "time": "2026-12-23T10:35:54.000Z",
-      "source": "TipRanks",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "WARN",
-      "direction": "BULL",
-      "impact": "MED",
-      "title": "Nxera Partner Neurocrine Doses First Patient in Phase 2 Alzheimer’s Trial, Triggering US$12.5 Million Milestone",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQandFN1N1bEJlMmptc2ZPM3g2dXIyVTNMdEdsZ3hEalE2aVJlUFgtdnRHaGRLY0syX0JvN0pxeTNJMi01cTNMLS1LTmlwd01HQ0VZYjR1ZGJZaDhvZ3VQOXA3TXJtaFExMlA0U2dWUWZrMlN0TkQ3MHJPbzN5VmczM0Z1ckRxTWhqcnhHRTFFdGZfOUNCN0lYdVZBU245dGdWQVg3UW1EYzF0bkplX3RmdFBic2lic2ljRm5DRFVjRnJUMV9pT24zdU1JTnhMVGhWcXdJR3ZZeXJLbUdIRzFXWnBhRzJvY2ZPYXRndFNkWjJVUQ?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
-    },
-    {
       "id": "04bf921d43e7",
       "time": "2026-12-23T10:00:00.000Z",
       "source": "NPR",
@@ -1424,38 +1458,6 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IXzVsY2xPQk0wR3Rqb0NjNFJNcVduU0Qzd0VkdU9Mb0tjU0piT2FybEZSaDhxQTZMbG9VbGI1Qk5nX1NBSTh5OFhhNnFLSF9FajRFT2lyZGNtQk9yU2JabA?oc=5",
       "tickers": [
         "DRUG"
-      ]
-    },
-    {
-      "id": "70c7e9162d46",
-      "time": "2026-12-23T08:00:06.000Z",
-      "source": "Yahoo! Finance Canada",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Definium Therapeutics Inc (MMQ0.HA) Balance Sheet",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPdlpjT0Y3UkFxdlcyQjVRZERxeGZRMmhlU1lxekRPck5RWHJkRnhRbUw2MWVUTFRMLUhQb3JETV80cDZVNXBnZnRReEFZSm84OElNN08wb0Rxak5WcWhiU1AteUN2NVRE?oc=5",
-      "tickers": [
-        "DRUG"
-      ]
-    },
-    {
-      "id": "5ba431eff16e",
-      "time": "2026-12-23T00:41:58.000Z",
-      "source": "TradingView",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "VistaGen Therapeutics, Inc. Market Cap – BOATS:VTGN",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83UFlUUVV6ZWFiMXBTMUpEc2RBN2k3Y19EZ0JuVG9JV2gtMlBtdVExVmRXTE9YVktvaFl0LTFMUGE4NTJJRHQ1S2hWeERISzZCLUU1QzR3M3ltX1dwZDJDLUk5QjZRQ044clZoeWIyRW5zcDYwQ2VHNQ?oc=5",
-      "tickers": [
-        "VTGN"
       ]
     }
   ]
