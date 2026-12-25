@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:39:27.887Z",
+ "generated_at": "2026-12-25T19:26:47.294Z",
  "verdict": {
   "word": "Holding steady",
   "score": 0.26,
@@ -81,8 +81,8 @@
    "id": "K1",
    "group": "SPEND",
    "label": "Cloud capital spending",
-   "age_days": 24,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "age_days": 25,
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "USD B",
@@ -108,8 +108,8 @@
    "id": "K2",
    "group": "CHIPS",
    "label": "Nvidia data center revenue",
-   "age_days": 37,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "age_days": 38,
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "NT$ B",
@@ -140,8 +140,8 @@
    "group": "CHIPS",
    "label": "TSMC monthly revenue",
    "attribution": "TWSE",
-   "age_days": 26,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "age_days": 27,
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "USD B",
@@ -259,8 +259,8 @@
    "id": "K4",
    "group": "CHIPS",
    "label": "Korea exports",
-   "age_days": 84,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "age_days": 85,
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "USD B",
@@ -286,7 +286,7 @@
    "id": "K5",
    "group": "CHIPS",
    "label": "Global chip sales",
-   "age_days": 51,
+   "age_days": 52,
    "fetched_at": "2026-12-03T16:03:20.521Z"
   },
   {
@@ -295,19 +295,15 @@
    "value_prev": null,
    "change": {
     "kind": "4wk",
-    "pct": -19.1,
+    "pct": -18.5,
     "prev_pct": null,
     "delta_pp": null
    },
    "signal": null,
    "state": "building",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "note": "Change over the last four weeks.",
    "spark": [
-    {
-     "t": "2026-11-29",
-     "v": 99.3
-    },
     {
      "t": "2026-12-01",
      "v": 98.5
@@ -399,6 +395,10 @@
     {
      "t": "2026-12-24",
      "v": 80.9
+    },
+    {
+     "t": "2026-12-25",
+     "v": 80.9
     }
    ],
    "partial": false,
@@ -406,7 +406,7 @@
    "group": "MEMORY",
    "label": "DDR5 spot price index",
    "age_days": 0,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "index",
@@ -420,13 +420,9 @@
    },
    "signal": null,
    "state": "building",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "note": "Server module spot, four-week change.",
    "spark": [
-    {
-     "t": "2026-11-29",
-     "v": 100
-    },
     {
      "t": "2026-12-01",
      "v": 88.2
@@ -518,6 +514,10 @@
     {
      "t": "2026-12-24",
      "v": 70.8
+    },
+    {
+     "t": "2026-12-25",
+     "v": 70.8
     }
    ],
    "partial": false,
@@ -525,7 +525,7 @@
    "group": "MEMORY",
    "label": "Server memory price index",
    "age_days": 0,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "%",
@@ -555,8 +555,8 @@
    "id": "K8",
    "group": "MEMORY",
    "label": "DRAM contract price outlook",
-   "age_days": 85,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "age_days": 86,
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "USD B",
@@ -611,8 +611,8 @@
    "id": "K9",
    "group": "MEMORY",
    "label": "Micron revenue",
-   "age_days": 21,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "age_days": 22,
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "USD B",
@@ -667,8 +667,8 @@
    "id": "K10",
    "group": "SPEND",
    "label": "Memory maker capex",
-   "age_days": 21,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "age_days": 22,
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "pp",
@@ -787,7 +787,7 @@
    "group": "MEMORY",
    "label": "Memory stocks vs Nvidia",
    "confirm": 0,
-   "age_days": 0,
+   "age_days": 1,
    "fetched_at": "2026-12-24T19:39:27.887Z"
   },
   {
@@ -796,19 +796,15 @@
    "value_prev": null,
    "change": {
     "kind": "4wk",
-    "pct": 3.6,
+    "pct": -24.9,
     "prev_pct": null,
     "delta_pp": null
    },
    "signal": null,
    "state": "building",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "note": "B200 at $8.99 per GPU-hour.",
    "spark": [
-    {
-     "t": "2026-11-29",
-     "v": 3.09
-    },
     {
      "t": "2026-12-01",
      "v": 3.33
@@ -900,6 +896,10 @@
     {
      "t": "2026-12-24",
      "v": 3.2
+    },
+    {
+     "t": "2026-12-25",
+     "v": 3.2
     }
    ],
    "partial": false,
@@ -907,7 +907,7 @@
    "group": "CHIPS",
    "label": "GPU rental price, H100",
    "age_days": 0,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "GW",
@@ -937,8 +937,8 @@
    "id": "K13",
    "group": "POWER",
    "label": "Gas turbine backlog",
-   "age_days": 57,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "age_days": 58,
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "USD/MW-day",
@@ -968,8 +968,8 @@
    "id": "K14",
    "group": "POWER",
    "label": "Grid capacity price",
-   "age_days": 388,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "age_days": 389,
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "USD B",
@@ -1087,8 +1087,8 @@
    "id": "K15",
    "group": "SPEND",
    "label": "US power plant construction",
-   "age_days": 84,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "age_days": 85,
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   },
   {
    "unit": "pp",
@@ -1207,7 +1207,7 @@
    "group": "MARKET",
    "label": "Chip index vs Nasdaq-100",
    "confirm": -1,
-   "age_days": 0,
+   "age_days": 1,
    "fetched_at": "2026-12-24T19:39:27.887Z"
   },
   {
@@ -1326,8 +1326,8 @@
    "id": "K17",
    "group": "SPEND",
    "label": "US data center construction",
-   "age_days": 84,
-   "fetched_at": "2026-12-24T19:39:27.887Z"
+   "age_days": 85,
+   "fetched_at": "2026-12-25T19:26:47.294Z"
   }
  ],
  "sources": {
@@ -1392,12 +1392,12 @@
    "error": null
   },
   "K11": {
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "HTTP 429 https://query1.finance.yahoo.com/v8/finance/chart/MU?range=6mo&interval=1d"
   },
   "K16": {
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "HTTP 429 https://query1.finance.yahoo.com/v8/finance/chart/MU?range=6mo&interval=1d"
   }
  }
 }
