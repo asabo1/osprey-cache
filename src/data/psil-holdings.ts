@@ -1,5 +1,5 @@
 // PSIL holdings reference data. Replaced by GH Action fetch in production.
-// Last manual update: 2026-12-26 (sparklines auto-refreshed daily)
+// Last manual update: 2026-12-27 (sparklines auto-refreshed daily)
 
 export type Holding = {
   ticker: string;
@@ -31,7 +31,7 @@ export const HOLDINGS: Holding[] = [
   { ticker: "SUPN", company: "Supernus Pharmaceuticals", weight: 3.91, price: 35.20, dayPct: 1.8, spark: [0.24, 0.04, 0.43, 0.53, 0.00, 0.63, 1.00, 1.00], shortInterestPct: 4.8, nextCatalyst: { label: "Q1 earnings", days: 16 }, category: "Adjacent" },
   { ticker: "NEUP", company: "Neuphoria Therapeutics", weight: 3.34, price: 4.65, dayPct: 11.2, spark: [0.36, 0.00, 0.32, 0.80, 0.84, 1.00, 0.91, 0.91], shortInterestPct: 9.8, nextCatalyst: { label: "BNC210 anxiety readout", days: 65 }, category: "Pure-Play" },
   { ticker: "KTTA", company: "Pasithea Therapeutics", weight: 1.87, price: 0.62, dayPct: 13.4, spark: [1.00, 0.74, 0.71, 0.18, 0.00, 0.09, 0.05, 0.05], shortInterestPct: 18.5, nextCatalyst: { label: "PAS-004 Ph1 update", days: 95 }, category: "Pure-Play" },
-  { ticker: "QNTM", company: "Quantum BioPharma", weight: 1.86, price: 1.10, dayPct: 9.5, spark: [0.80, 0.33, 0.61, 1.00, 0.07, 0.41, 0.00, 0.00], shortInterestPct: null, nextCatalyst: { label: "unbuzzd Lucid trial update", days: 80 }, category: "Pure-Play" },
+  { ticker: "QNTM", company: "Quantum BioPharma", weight: 1.86, price: 1.10, dayPct: 9.5, spark: [0.80, 0.34, 0.61, 1.00, 0.08, 0.41, 0.01, 0.00], shortInterestPct: null, nextCatalyst: { label: "unbuzzd Lucid trial update", days: 80 }, category: "Pure-Play" },
   { ticker: "BTRT", company: "BlackRock Treasury Trust", weight: 1.65, price: 1.00, dayPct: 0.0, spark: [0.50, 0.50, 0.50, 0.50, 0.50, 0.50, 0.50, 0.50], shortInterestPct: null, nextCatalyst: null, category: "Cash" },
   { ticker: "SILO", company: "Silo Pharma", weight: 1.61, price: 1.84, dayPct: 14.8, spark: [0.42, 0.17, 0.93, 0.85, 1.00, 0.21, 0.00, 0.00], shortInterestPct: 12.4, nextCatalyst: { label: "SPC-15 PTSD Ph1", days: 120 }, category: "Pure-Play" },
   { ticker: "VTGN", company: "Vistagen Therapeutics", weight: 0.76, price: 1.35, dayPct: 7.9, spark: [1.00, 0.72, 0.86, 0.86, 0.72, 0.57, 0.01, 0.00], shortInterestPct: 13.2, nextCatalyst: { label: "Fasedienol PALISADE-3 readout", days: 55 }, category: "Adjacent" },
