@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:20:04.152Z",
+ "generated_at": "2026-12-27T18:34:42.188Z",
  "verdict": {
   "word": "Holding steady",
   "score": 0.26,
@@ -81,8 +81,8 @@
    "id": "K1",
    "group": "SPEND",
    "label": "Cloud capital spending",
-   "age_days": 26,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 27,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "USD B",
@@ -108,8 +108,8 @@
    "id": "K2",
    "group": "CHIPS",
    "label": "Nvidia data center revenue",
-   "age_days": 39,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 40,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "NT$ B",
@@ -140,8 +140,8 @@
    "group": "CHIPS",
    "label": "TSMC monthly revenue",
    "attribution": "TWSE",
-   "age_days": 28,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 29,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "USD B",
@@ -259,8 +259,8 @@
    "id": "K4",
    "group": "CHIPS",
    "label": "Korea exports",
-   "age_days": 86,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 87,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "USD B",
@@ -286,7 +286,7 @@
    "id": "K5",
    "group": "CHIPS",
    "label": "Global chip sales",
-   "age_days": 53,
+   "age_days": 54,
    "fetched_at": "2026-12-03T16:03:20.521Z"
   },
   {
@@ -301,13 +301,9 @@
    },
    "signal": null,
    "state": "building",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-27",
    "note": "Change over the last four weeks.",
    "spark": [
-    {
-     "t": "2026-12-02",
-     "v": 97.1
-    },
     {
      "t": "2026-12-03",
      "v": 95.9
@@ -399,6 +395,10 @@
     {
      "t": "2026-12-26",
      "v": 80.9
+    },
+    {
+     "t": "2026-12-27",
+     "v": 80.9
     }
    ],
    "partial": false,
@@ -406,7 +406,7 @@
    "group": "MEMORY",
    "label": "DDR5 spot price index",
    "age_days": 0,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "index",
@@ -420,13 +420,9 @@
    },
    "signal": null,
    "state": "building",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-27",
    "note": "Server module spot, four-week change.",
    "spark": [
-    {
-     "t": "2026-12-02",
-     "v": 88.2
-    },
     {
      "t": "2026-12-03",
      "v": 88.2
@@ -518,6 +514,10 @@
     {
      "t": "2026-12-26",
      "v": 70.8
+    },
+    {
+     "t": "2026-12-27",
+     "v": 70.8
     }
    ],
    "partial": false,
@@ -525,7 +525,7 @@
    "group": "MEMORY",
    "label": "Server memory price index",
    "age_days": 0,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "%",
@@ -555,8 +555,8 @@
    "id": "K8",
    "group": "MEMORY",
    "label": "DRAM contract price outlook",
-   "age_days": 87,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 88,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "USD B",
@@ -611,8 +611,8 @@
    "id": "K9",
    "group": "MEMORY",
    "label": "Micron revenue",
-   "age_days": 23,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 24,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "USD B",
@@ -667,8 +667,8 @@
    "id": "K10",
    "group": "SPEND",
    "label": "Memory maker capex",
-   "age_days": 23,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 24,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "pp",
@@ -787,28 +787,24 @@
    "group": "MEMORY",
    "label": "Memory stocks vs Nvidia",
    "confirm": 0,
-   "age_days": 2,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 3,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "USD/GPU-hr",
-   "value": 3.36,
+   "value": 3.35,
    "value_prev": null,
    "change": {
     "kind": "4wk",
-    "pct": -25.2,
+    "pct": 8.4,
     "prev_pct": null,
     "delta_pp": null
    },
    "signal": null,
    "state": "building",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-27",
    "note": "B200 at $8.99 per GPU-hour.",
    "spark": [
-    {
-     "t": "2026-12-02",
-     "v": 4.43
-    },
     {
      "t": "2026-12-03",
      "v": 4.03
@@ -900,6 +896,10 @@
     {
      "t": "2026-12-26",
      "v": 3.36
+    },
+    {
+     "t": "2026-12-27",
+     "v": 3.35
     }
    ],
    "partial": false,
@@ -907,7 +907,7 @@
    "group": "CHIPS",
    "label": "GPU rental price, H100",
    "age_days": 0,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "GW",
@@ -937,8 +937,8 @@
    "id": "K13",
    "group": "POWER",
    "label": "Gas turbine backlog",
-   "age_days": 59,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 60,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "USD/MW-day",
@@ -968,8 +968,8 @@
    "id": "K14",
    "group": "POWER",
    "label": "Grid capacity price",
-   "age_days": 390,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 391,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "USD B",
@@ -1087,8 +1087,8 @@
    "id": "K15",
    "group": "SPEND",
    "label": "US power plant construction",
-   "age_days": 86,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 87,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "pp",
@@ -1207,8 +1207,8 @@
    "group": "MARKET",
    "label": "Chip index vs Nasdaq-100",
    "confirm": -1,
-   "age_days": 2,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 3,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   },
   {
    "unit": "USD B",
@@ -1326,8 +1326,8 @@
    "id": "K17",
    "group": "SPEND",
    "label": "US data center construction",
-   "age_days": 86,
-   "fetched_at": "2026-12-26T18:20:04.152Z"
+   "age_days": 87,
+   "fetched_at": "2026-12-27T18:34:42.188Z"
   }
  ],
  "sources": {
