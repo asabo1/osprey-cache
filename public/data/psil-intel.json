@@ -1,15 +1,19 @@
 {
-  "updated": "2026-12-28T02:49:52.400Z",
+  "updated": "2026-12-28T10:28:08.262Z",
   "counts": {
     "total": 90,
-    "crit": 7,
+    "crit": 8,
     "warn": 3,
     "bySource": {
+      "ChartMill": 1,
+      "New Scientist": 1,
+      "Bushwick Daily": 1,
       "Simply Wall St": 6,
       "Japan Today": 1,
       "더파마뉴스": 1,
       "Sedona.Biz": 1,
       "PsyPost": 1,
+      "Drug Discovery News": 1,
       "Stock Traders Daily": 1,
       "The Rundown AI": 1,
       "Medical Daily": 1,
@@ -17,8 +21,7 @@
       "富途牛牛": 1,
       "Fox News": 1,
       "POLITIS - To the point": 1,
-      "CoinCodex": 1,
-      "TradingView": 4,
+      "TradingView": 5,
       "Stocktwits": 1,
       "Yahoo Finance": 4,
       "Franklin County Free Press": 1,
@@ -29,13 +32,12 @@
       "Newsweek": 1,
       "findarticles.com": 1,
       "StockInvest.us": 4,
-      "NewsNation": 1,
+      "Yahoo": 1,
       "Kalkine Media": 1,
       "Barron's": 1,
       "Yahoo! Finance Canada": 4,
       "Yahoo Finance UK": 1,
       "BeritaJejaring.co.id": 3,
-      "gadget.qoo10.co.id": 2,
       "Demokratis.co.id": 2,
       "Pluang": 1,
       "cwibc.co.id": 1,
@@ -50,30 +52,74 @@
       "www.suaralandak.co.id": 2,
       "MarketBeat": 2,
       "Times Now": 1,
-      "The San Joaquin Valley Sun": 1,
       "AD HOC NEWS": 1,
       "UA.NEWS": 1,
       "LiveNOW from FOX": 1,
       "Drug Discovery & Development": 1,
       "Psychiatric Times": 3,
-      "NewsBreak: Local News & Alerts": 1,
       "upi": 1,
       "Nacionale": 1,
       "FirstWord Pharma": 1,
       "MLQ.ai": 1,
+      "The San Joaquin Valley Sun": 1,
       "Law360": 1,
       "PharmTech.com": 1,
       "BioPharma Dive": 1,
       "AP News": 1,
       "Peradaban.id": 1,
-      "Reuters": 1,
-      "HCP Live": 1
+      "Reuters": 1
     },
     "byTier": {
       "T2": 90
     }
   },
   "items": [
+    {
+      "id": "c82e34a0c82f",
+      "time": "2026-12-28T09:41:12.000Z",
+      "source": "ChartMill",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Neurocrine Biosciences (NASDAQ:NBIX): Strong Growth Meets High-Quality Technical Setup",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdVdacmsxVjVqUEdjeGlFdmxwVjhLbnNHNGdSV211VHJqZ2hZeG9TbzR5V3RsTk8wNV9NWVRyajIxUFR3M0ZsZnpYM3JtdFl0T2tnWlhPenpocWxpbXVwZGpiSFhrdy1BWGxrcnB4cXNiMVhYanRJdlptUjNqU1VHa3VoM2d6bkFVRnZYSXdobmNQaDQ5dDdGdWNRaDZ4WlUyWVlwWWx0cXJHcGcweUVFR21lOXZTZnN3a05TNGZvRVB1SkE1Vm5wWUxnc3Fsd1k?oc=5",
+      "tickers": [
+        "NBIX"
+      ]
+    },
+    {
+      "id": "6783651b7af7",
+      "time": "2026-12-28T08:02:14.000Z",
+      "source": "New Scientist",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "BULL",
+      "impact": "LOW",
+      "title": "Landmark approvals of psychedelic drugs expected in 2027",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOazNld19LWWcydXZVT0Y1SDR4aW5FUkhfc0FhQnFuazFzcUdPajF5WjJpUDh2VkUydFdUTzRzbTlVR2ZCaWtuMDRiMGxzb3NfQ3ZISTVwaTR2dElrUkRKaFBTOEk3RndkcjUycjVSbHBnVFpGSzY3Q3JMeDUtanpUTWhOODY4MFFlY2hDaUFBWWd0aXVVOFpuam9KV3RodnI3LV96NA?oc=5",
+      "tickers": []
+    },
+    {
+      "id": "bc17b1e12a50",
+      "time": "2026-12-28T07:29:31.000Z",
+      "source": "Bushwick Daily",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "FDA sets early July target date for decision on Compass psilocybin depression drug",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYjBHS2JpLXdCZDg2SWRZdE5IZjFGYWt4VlhfTFBNdWQtMF9zLXN1cW5ERHcyRlN3MjFRRHVjTlJNNWY3Z2R1WWhPMGRhQ0R2cVdoTnZBbm83VnBIOFk2ODh5UUN5Z3NDZy1BVmFhUVo5NjZhWEN5VWhQV2N2SURlaHgySlZCOV9DRGhGV2JtX1RSakM0cEk4UnlPYzE3aFBBUWRGTU84anNGclpRNENGY01LMWU?oc=5",
+      "tickers": [
+        "DRUG"
+      ]
+    },
     {
       "id": "c0b725697778",
       "time": "2026-12-28T00:20:07.000Z",
@@ -91,7 +137,7 @@
       ]
     },
     {
-      "id": "ac77a6e7b14f",
+      "id": "0fb3164d6382",
       "time": "2026-12-27T20:59:01.000Z",
       "source": "Japan Today",
       "sourceKind": "gnews",
@@ -101,7 +147,7 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "Australia's world-first MDMA therapy opens up 'way forward' after trauma",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZGtNOWtfVlphS0xKUV9tS1ZrT2hpTmJiSVR6QXcyYWpHcUkxdlRpbUo5N0hTdHM2TXc4LUZRRFBrdEhRU0d3b0hDMDJuTktMeF9iZURfYm9kbFhDVGppNVlHcnZUX1ExV3FHU3A1ZXFkeXZMQ1NLXzhjMG1PMUpLZkg1YUZiLWJKX3hDdnE0REtlMzhtN3cyVnBJSHo5ZTd5LVA4aml3UERTekZ4UG1TTUIzcHdBTFBzU1I4VnpjVnR5cmxC?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSkdMWTRhbTBZTXZCVVRqVFdvcjhuNlNfUXhnc2RCT0s5TXB2TTFMaFB1ME1TQk1Hak84NURYUmIwaS1vOXNtbmI4RDdJXzZBdXdjcWtZMF9Xd2E0QmhfMFN1dGJVbEszZjROeWROeHMtNnAwYzhuOXlkUzVsSmtjcEljMmhMWVZEcElYN3RCTHRlVXFPTzZwcUNZMWpmYVJ4aWJEWDQ2UmM4c1NTc2c1anhQaHVaYmFaT3RoUQ?oc=5",
       "tickers": []
     },
     {
@@ -147,6 +193,22 @@
       "title": "Lower inflammation lingered for a month after psilocybin therapy in people with Parkinson's, new study finds",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMDV1Y1g0WTIxUFktdUtucGRfNklZS0tXN1lQYm1tV0cwVVZEQV9vYjdNZ2ZnQk1hYlItOW1hZmt5N2VtLWQtclNTNWhEb21NbWNET1NrNXV4dHhiMjJBQzhNUFlKcTQxUlZIbmNKVUk4NElleUFweUZTWkRQNDBlUmlDQXRieGVoWklhY0l0Ty0tQm1MSHRpcnVYRW44VGlOVnR2RzBGYW56TTlBWm1kZHR5dEJwR1NBNFc3OGJRMkpXVnJaTWNpRjlOUQ?oc=5",
       "tickers": []
+    },
+    {
+      "id": "6cd0a75855fd",
+      "time": "2026-12-27T11:37:13.000Z",
+      "source": "Drug Discovery News",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "CRIT",
+      "direction": "BULL",
+      "impact": "HIGH",
+      "title": "Psychedelic medicines face another challenge beyond FDA approval",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW55M1IzQkJKN0JqRjFoTHFvM280TG9aYUViV0lobVJNUldvY00zNzhfeEc1ZWkzWURQd2t3Vm9aMzhyZXhYdERwakhMZ1kwcUlVMV84SFZwUUczLWMtNkU4T3NSTjlMU01OVC1RemZ6SU85SWJMS18yaTlqbU5VOEIwamJMdEMzSzVURmowVHdaSjNhUXN3bGR3RHdOeGY5MThhOWdKNA?oc=5",
+      "tickers": [
+        "DRUG"
+      ]
     },
     {
       "id": "1a76e6860160",
@@ -319,23 +381,6 @@
       "impact": "LOW",
       "title": "Definium Therapeutics (DFTX) Heads Toward Its LSD NDA As FDA Reviews A Psychedelic Drug",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUVZKd2VPbEFFTTJnS3ZscFVHTlNvZk5pLWR2VUZ5WU1oX05waXNsMTdZbXZlcUFBV2NuYld6UXFJRUJ3bDZMZE1WZG4yMkNfSmhLMlRFQ180Ql9sNlRneUUwSDQxTkFoSmR4TzlNQTI2UVJSNnQzNDBJWEFHTWkzVExPNFlEdXBrR0RGa19lVzloZjh0dkh1QkxLTzdIdTEta0hiYkNkUDB0Wk9Tem1NUnJBU2Q4V3Q2TGZJRjVwMUZZVmhta1RNeUxNVm9TYmh6cVNDaWhNMXhwLWUtRGtHRHhMMnFJNGNDb2x30gHwAUFVX3lxTE9wMGJ6Q3MzOHpjbVBleHVKNW5DbTdXY2VSc2J6ODFlZWhscnNzRzYtb1VyaU1xc1R1Uy1sVGREVnh2LWdDYlBKbXpQeVM4XzlsZnRhN3FDR2l6VVMtLTRaM0FSOG1RSU43QVNYUXVzZHFrdmUyV05iRW1FWmhqRTBWNDcwbGJLQmwwYWhwVXM5NkpjVFVDOTI4czNNYnZEbFdLVG5pY2RydXFIeUVYN1R4ZDh0eGw3RHVQN19Wc19mT0dHY2d0MktvN1MwekVycE5zZXRIN0Z6TTdfWW5tX0E2dDczR2JoOENUT0NFd2h4dg?oc=5",
-      "tickers": [
-        "DFTX",
-        "DRUG"
-      ]
-    },
-    {
-      "id": "715c6bf9e66b",
-      "time": "2026-12-25T19:51:00.000Z",
-      "source": "CoinCodex",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Definium Therapeutics (DFTX) Stock Forecast & Price Prediction 2026–2030",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wWGIwU2p0dEdiZlBsTVFoR01Kby0zVmJZNUdmSEtCMEZyYld4MFo3S19KZVBWUl9IbklBTHdOb21IdlJYblpnUl9iSG4wX3Z5eWV2QWJGSEVVWFg1clc0?oc=5",
       "tickers": [
         "DFTX",
         "DRUG"
@@ -610,9 +655,9 @@
       ]
     },
     {
-      "id": "34cdf4028e7b",
-      "time": "2026-12-24T20:47:49.000Z",
-      "source": "NewsNation",
+      "id": "f053f999d846",
+      "time": "2026-12-24T20:47:42.000Z",
+      "source": "Yahoo",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "regulatory",
@@ -620,7 +665,7 @@
       "direction": "BULL",
       "impact": "HIGH",
       "title": "Psilocybin depression drug could become first FDA-approved psychedelic",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVlJ4RmFiNFExVUlWdWRyZXhwNVBFMlUwNzdtQUpIZE85Z1RBSGxveXY0QU5YalpGdXJ0ei10c2Y0MUFjU0tQaUN3NmJlQU55dnFpM21zWlNVck5fQmplNUYwcngtMnZYMkVMSlN5Q1JDVGVjRzFNOXN0SlVFQzNXRENPNkFQVknSAYwBQVVfeXFMTjB2Y3N2MHJEeGFsRTFBMmdrT1lCVV9vdUEyNmpCM3ExcVNTUExMcXNIMmJhOENaMERJRTNIU0lOWUtmWXpTRDFzZkRpRVllLXJqWk5zVmREaEpJd2FtYVNWUUF4N2I3Y042RVpCOHdiTVJycjhhbUtOSkVzbUtfV0pBVVhpeV9YWUNGOWw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM1YzdnBVclhmQmhKdGY5RUROWWEybk5zcnlDT19QMmlfUV8ycEtMZGhhRTlwQjNiZjQ1UHdZZlQ4bmx2NlhRMFNvREd3cUtfRnhtLUVLbmVOZUtETEwzemw1T1ZZX3FtWS1adERpMzFuRmdvM01UZVJYNlpILXZsd3NQYWVzTE9xTUlxbFpmWUZkRzgzbTU4ZTBwUm1VN1k?oc=5",
       "tickers": [
         "DRUG"
       ]
@@ -654,22 +699,6 @@
       "title": "What Compass Pathways’ FDA Fast Track Means for Psychedelic Stocks",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUThsOUhHLU1ZbUZLZkJndmdmU1dPRHBRNFVNVkNFTHJLNVVubURQRnFlSnVuVWRuUGZfQ0EtMjc3SDhrQWVMQ01kdVZVWFVlMHA5NnpfMEI5aGVTampjQ2R2QzdtRmJudndFRTllVE5LQm5XZEZYcEpyZFFrT0N4OGdlN1RXUTZvMWc?oc=5",
       "tickers": []
-    },
-    {
-      "id": "9aa5332aabef",
-      "time": "2026-12-24T18:00:01.000Z",
-      "source": "Yahoo! Finance Canada",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "GH Research PLC (GHRS) Stock Price, News, Quote & History",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zM216RXV4ZnlfTEQ5NTRZeGswUmZvVWRsNmh4NXJ5WFM4VWFIT1ZDaDVDZUhwU1J6UUVBMUg4dW5VMUoxdWROSVp0N1dlY1FYSnc?oc=5",
-      "tickers": [
-        "GHRS"
-      ]
     },
     {
       "id": "93a339b1ffb3",
@@ -720,6 +749,22 @@
       ]
     },
     {
+      "id": "d812c9e0ebf5",
+      "time": "2026-12-24T18:00:00.000Z",
+      "source": "Yahoo! Finance Canada",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "NRx Pharmaceuticals, Inc. (NRXP) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vcV92OW1CeHY3b1BCNHhGSTZkbVh1X0pfeFE1YjJaWHJqYlVvUFBRSFprQ2xNRkZwV3lRb3R1ZlVQMTRsc0dRRFlXMHFvVkF4Rnc?oc=5",
+      "tickers": [
+        "NRXP"
+      ]
+    },
+    {
       "id": "151f11a1f4e1",
       "time": "2026-12-24T17:00:00.000Z",
       "source": "BeritaJejaring.co.id",
@@ -731,23 +776,6 @@
       "impact": "LOW",
       "title": "Compass Pathways Targets Early 2027 Depression Drug Approval",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tT1ZSNHJOZ2pVMTFBM0psaHBYTjAtdTZWQzhyRjZvdUVlYWFiMVVYWXZvT0JLZDN6bm5sMEh3VnNJVDBTeS1MYndKY3ZweXBqOHZlYVc2b0FVWU9TdUVlT2NidEJ0VE12TFQyc1dJaW5QRXF4YWpheU52dlFMUQ?oc=5",
-      "tickers": [
-        "DRUG",
-        "CMPS"
-      ]
-    },
-    {
-      "id": "01c33ab22da0",
-      "time": "2026-12-24T16:35:48.000Z",
-      "source": "gadget.qoo10.co.id",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "FDA Accelerates Review of Compass Psychedelic Depression Drug COMP360",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY3FLeHZiMzJZUm4zU3ZQZ0tINnd5Zi1ScDZsUHgxT0stODlRdFd5TFBYTkl1RDkzWWJHSlphbVVZS29BdTd1bGtBclVWZGZUOWNMWU9hUkFaWUxDVjg1REY2enJ5ZzR1UkRId3lTcUtRYUo1NXpkVklldGRCWEhBMkhLUWRoWHJhMkI0RlduZjVWVzhjMEJCTTRoYkFSSW9CekdDdQ?oc=5",
       "tickers": [
         "DRUG"
       ]
@@ -781,22 +809,6 @@
       "title": "Jefferies says Compass Pathways could secure ea...",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdDZ5QjFnNzRKTGtMS0lSeHlaU2pvV0tfeC1jb195U3JPSmdrZm92bmZpYkhGcEdiSUhsM2hKdnpDV3ZzbXVpWGU4R2ktUmJlZVJlbEZvTVNWaC1fVHk2cjJoaHJQcm5YWWVzQkpWRHFLcDZFWk5wRDJoa1prdDFySEJSVFU5Umo0VzNTVE82NWRBWFU?oc=5",
       "tickers": []
-    },
-    {
-      "id": "d4de74e80162",
-      "time": "2026-12-24T16:27:38.000Z",
-      "source": "gadget.qoo10.co.id",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "Compass Pathways’ Depression Therapy Gets Accelerated FDA Review",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjhMa2hSaklXSDQxUXM1ZjB1eHJ3UFNKZ182Z2NDektOSmVUTUxpNkpOWWFQb3lxWG54UTBDZlBNTHhCanlEZWw5S3I3czhGTC1DdDFmMnlNbE0zX0NVWUlXRVZ6bDFFbjk4d1pld3dSYnp6aGNSWTZhNVQtOUZPYkhiZ0VFem5URDBCZUJ2bFpEdEk1ZHdaZVZR?oc=5",
-      "tickers": [
-        "CMPS"
-      ]
     },
     {
       "id": "78732aaea4e9",
@@ -857,6 +869,22 @@
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVDUzai1HOFRQUVdtbk1VMmM1bGpfdm0wWlhIemYwV01tU0wzSFdyOFJlWERQajFON2RodUE1V3Rjc0JkaDNwUERVaFYyakd1akNiZUxXc212eUNZQkZaNXRRMk1NbnpWOUFZcjNkRmJjaFBLZjREa2hIMElFaXBqNnRnSjMtclpxb1o0RDRJMUR4bVVCd19ZTjUyVkRoQ1NGS2tPNno5QmJjTkFaWEhpamJaRVF1dmpwQUd2Q2RndFpOazR4ZGc?oc=5",
       "tickers": [
         "DRUG"
+      ]
+    },
+    {
+      "id": "fd85a06fdc7c",
+      "time": "2026-12-24T14:22:09.000Z",
+      "source": "TradingView",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Vistagen Therapeutics, Inc. Market Cap – BMV:VTGN",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fQ0Z1ZHdUY2ZYaGw0WEdYRzY2UmdZYWFmR2UwaFlHcTNrNHpfdER1VzZyUG5ydm9VOFo4VmlmRFJSVFF0ZEFSRWFleE92a2pfN3JULVhfYmJ6TVBkLVIyVmxJQTVTU3JER3djdExhSC1UU3ZCVEE?oc=5",
+      "tickers": [
+        "VTGN"
       ]
     },
     {
@@ -1090,7 +1118,7 @@
       ]
     },
     {
-      "id": "9afa761b4d6a",
+      "id": "3ac1ff8e6b6d",
       "time": "2026-12-24T04:06:50.000Z",
       "source": "Yahoo Finance",
       "sourceKind": "gnews",
@@ -1100,24 +1128,10 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "Neurocrine Biosciences, Inc. (NBIX) Stock Forecasts",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS3RfRWZoNGk5QkxtNGhGU1o0dnc1VFNwWW82bUtaSWJwSlQ3ZUdjbTd6aUlLNDRJXzRKOUQ5NDd6R1ZCUFVpWUxtRGpfRFNORWNvcWtQRDJHdWM1ekItRVdjMDBwN2UzMnRqc09Qc1FlaVFpQVVfRjFzLUxxdmtxLXlZZ2xHNWRSWlZOamlPbw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS0duNmRZbFh3UEljN0J2X2NXZ1hLWDlISUEwMG5jUk9GZXFLOFdjemVXanhhRmhPLWpINVBtd1dRaU85ek5TZjNYMHFJYWhGNW5tS0lQbEU2Vkl0UGRjSzNKOFRRZ2xYa2l6MTNFLWszaXVOdzlmVWpkNG1KdUFPZ2JyT1N5alRsbzF0RklwZ2I?oc=5",
       "tickers": [
         "NBIX"
       ]
-    },
-    {
-      "id": "fa964b361790",
-      "time": "2026-12-24T02:36:00.000Z",
-      "source": "The San Joaquin Valley Sun",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "FDA sets July target for landmark psilocybin decision",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcmNPcFc0b1E1LTRKNjl1cWtPc19jMGxzZUJkMjROaVo2d1QyOFoydUF4aVg1Yl9EU0dZcGw3c3pNREszVEJIckxXeE1vSWdpWWZFVUpKYnh0LXFuVmVWQW9xWEhSWUVTT2dJSjBmdlpQQkZ0OHNQMmpNZGxJR3dxZi1xZw?oc=5",
-      "tickers": []
     },
     {
       "id": "20996dbbffbb",
@@ -1131,9 +1145,7 @@
       "impact": "LOW",
       "title": "Compass Pathways stock wins FDA priority review for COMP360",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQmFjRWFQUnpFaXBfR3RGa2dQUnVCVGtFaEFTaU41NkFKQk5EMWZjYktzTWVZeE9fZHNqdGJjdUNpNWNEdGlVcml3NHF0MVdXWi1CbFM0dDVBSEo3bG9nNV9CRThuR05ZRS1EZXVqa3B3aHRVWGlGS3JqWVEySlBoZ0ZhcVlxa1NsUDl0VFF5cjAzSU1YNktHVzBnZlRrZ20xMGMxWmlDU3h5UkNEWmllbnVFRUV3cmg1cEE?oc=5",
-      "tickers": [
-        "CMPS"
-      ]
+      "tickers": []
     },
     {
       "id": "9b484169959a",
@@ -1193,20 +1205,6 @@
       "impact": "HIGH",
       "title": "What Do Phase 3 COMP360 Data Mean for Treatment-Resistant Depression?",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0tsaVAzb29kTTBkTlM2TWxvTmFDT3Nqb2pRaEdSU0ZnbmlKZ2JzY3VVV2sxQjgxLTlzenRhN3ZlQkJnUWxObFk2cWVKVWtUUTJGWTQySFlUZF9OYWZSWEJCZEMwZFVxVTJhU1dVUWVSMXdGNHF5YXhaUWt3UHp2bHBpZzlwT0RrZzRxTldMV29MdVdVNy02dmoxdHY5QlpSMlp2RGZoQzhsZw?oc=5",
-      "tickers": []
-    },
-    {
-      "id": "a98448f4fe53",
-      "time": "2026-12-23T21:06:55.000Z",
-      "source": "NewsBreak: Local News & Alerts",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "Compass Pathways Stock Jumps as FDA Flags No Review Issues in Psilocybin Filing",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOE54QkJBSW1jamdpLXRVMmd1NU9lT1pZVmwzQ2ZmWWdzaXRWaHdneldPMFhKdktqeUZ4Mk5WTW5DdUxxVTJqaWJVTkNya21yQlhxOTBqd3FMZjRHbW9nR2d4a0hHalhlZHBKSU56X0dMSzNPcVJzUXZWaktGTW5Va2c0QTZSLUMtLW05WVA2TXZ6S3MxQkF2WmM3Q0NKanFESy1URnVGNjkzNldVRTlsd2wxQnc5SGduN191QjI2S1JsSE9qR0gyeXIzZS1KcFho?oc=5",
       "tickers": []
     },
     {
@@ -1296,6 +1294,20 @@
       "tickers": [
         "DRUG"
       ]
+    },
+    {
+      "id": "fa964b361790",
+      "time": "2026-12-23T19:06:11.000Z",
+      "source": "The San Joaquin Valley Sun",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "FDA sets July target for landmark psilocybin decision",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcmNPcFc0b1E1LTRKNjl1cWtPc19jMGxzZUJkMjROaVo2d1QyOFoydUF4aVg1Yl9EU0dZcGw3c3pNREszVEJIckxXeE1vSWdpWWZFVUpKYnh0LXFuVmVWQW9xWEhSWUVTT2dJSjBmdlpQQkZ0OHNQMmpNZGxJR3dxZi1xZw?oc=5",
+      "tickers": []
     },
     {
       "id": "7156f0d138d1",
@@ -1448,20 +1460,6 @@
       "tickers": [
         "DRUG"
       ]
-    },
-    {
-      "id": "e422f3529c3e",
-      "time": "2026-12-23T15:35:18.000Z",
-      "source": "HCP Live",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "FDA Accepts COMP360 Psilocybin NDA for Treatment-Resistant Depression",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSTBIRFFOZHJWUHprNlNHZm9QRWhnUlF3bkZlR3hTRzF4a2puWWI4elZ1UFZ3ZG5WOXczNURFcDEwVmtWdXF2MUlTYjJGMVdIYzBoTTVTb1BCb0x5WV9lOVp2UnU5bnJZX29MVFBiWkU4Umd2OENzMldVNFdoclRvZk5KWDE1U3JDMFVpejZvdlJzNER3REF1NXhR?oc=5",
-      "tickers": []
     }
   ]
 }
