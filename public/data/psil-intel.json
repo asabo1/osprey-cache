@@ -1,27 +1,30 @@
 {
-  "updated": "2026-12-30T00:56:08.512Z",
+  "updated": "2026-12-30T07:51:35.676Z",
   "counts": {
     "total": 90,
-    "crit": 4,
+    "crit": 3,
     "warn": 4,
     "bySource": {
-      "Investing.com": 4,
-      "Investing.com UK": 2,
-      "kalkine.com": 7,
+      "Investing.com Australia": 1,
+      "Investing.com Nigeria": 3,
+      "Investing.com": 3,
+      "Investing.com South Africa": 2,
+      "kalkine.com": 6,
       "StockTitan": 10,
       "Dallas Express": 1,
-      "kalkine.ca": 1,
+      "kalkine.ca": 2,
       "Kalkine": 1,
+      "TradingView": 3,
       "JD Supra": 1,
-      "Investing.com South Africa": 1,
+      "Investing.com India": 1,
       "Indian Pharma Post": 1,
+      "Yahoo! Finance Canada": 2,
       "Medical Daily": 2,
       "Nasdaq": 5,
       "Stocktwits": 1,
-      "Investing.com Nigeria": 2,
-      "scanx.trade": 3,
       "TipRanks": 2,
-      "Yahoo Finance": 3,
+      "scanx.trade": 2,
+      "Business Wire": 1,
       "www.debelegger.nl": 1,
       "WKEF": 1,
       "Simply Wall St": 6,
@@ -31,7 +34,6 @@
       "GeneOnline": 1,
       "StreetInsider": 1,
       "CBS News": 1,
-      "TradingView": 2,
       "ChartMill": 2,
       "New Scientist": 1,
       "Bushwick Daily": 1,
@@ -39,30 +41,61 @@
       "더파마뉴스": 1,
       "Sedona.Biz": 1,
       "PsyPost": 1,
-      "Drug Discovery News": 1,
       "Stock Traders Daily": 1,
       "The Rundown AI": 1,
       "Law Commentary": 1,
       "富途牛牛": 1,
-      "Fox News": 1,
       "POLITIS - To the point": 1,
+      "Yahoo Finance": 2,
       "Franklin County Free Press": 1,
       "Dr. Axe": 1,
       "StockStory": 1,
       "MarketBeat": 1,
       "Business Insider": 1,
       "Newsweek": 1,
-      "Yahoo! Finance Canada": 1,
-      "StockInvest.us": 2,
+      "StockInvest.us": 1,
       "NewsNation": 1,
       "Kalkine Media": 1,
-      "Barron's": 1
+      "Barron's": 1,
+      "BeritaJejaring.co.id": 1
     },
     "byTier": {
       "T2": 90
     }
   },
   "items": [
+    {
+      "id": "950cb72d3aa9",
+      "time": "2026-12-29T23:56:29.000Z",
+      "source": "Investing.com Australia",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Definium Therapeutics officer sells $493,032 in common stock By Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVkwand0ZlVPYnV5cXVRb3pEM1hkcUQ5ZlN4WEVHVUt5VS1HQXowcDRrTklhTEhyWXd3Z1g3N3dZZUlyWW1pSTlSWWhmUTc0NHJzYVlRRmhnZy01cmtrbS1WV01JLXg5X2dkai1kT2tDWjdVU3pRbmZRTjY5RDV4aDdrcU9XelNzaWZxQkJGaUphWmo4VlE5WmhKOWcxRkdNSGc1STZONklKaGNNdnlXVDlaZ2tsZ0RxeUxB?oc=5",
+      "tickers": [
+        "DRUG"
+      ]
+    },
+    {
+      "id": "900e0ff59e3b",
+      "time": "2026-12-29T23:42:20.000Z",
+      "source": "Investing.com Nigeria",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Definium Therapeutics CFO sells $118,481 in common stock By Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNktUQjk1N2Q4bnhKQWhyNFhvcG9ZLXE5ZHpOU2ZzNlZneEF2Z2Foa3lpQTlaWUF5ck93VnlMdklZdGZTMUpOWDFtbGxzSFJ3TW1qYnpLcW9jdXVsWnVVbHliVXAzdEJ0TFFGT3ZhRDVoUmJIcGVGa19YU0pSNnRKSHRmUEFOcncyMF9ScTM4LW1oQy05eTAzcVVHdEk2MFIwLVJNV3R5eWdqY1Vub2I3N0NyQV9Odw?oc=5",
+      "tickers": [
+        "DRUG"
+      ]
+    },
     {
       "id": "8802ee3e16b1",
       "time": "2026-12-29T23:15:49.000Z",
@@ -75,22 +108,6 @@
       "impact": "LOW",
       "title": "Definium Therapeutics CEO sells $1.1M in common stock",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdlJyRnZtVzM4WEhLUUdnZFBkM082a2draF9VWElTMHMtclR4dndmZXBoMGJwaTJ6dDZzYmFpVUpISlZOQXU0d29WUHlwcVExOGZCLS1fQW9YLXFXc0ltRWxBTDRDclhVa2lVR01yMk1FcUZqamxSZUQyUTZrZUZsTldUNTFuZTFQTW9rUkNoSjMxU3NhdW1hbHVtMk5CQW9kVHkxSENiS2o4MllnZWJURW9zVVBvdWM?oc=5",
-      "tickers": [
-        "DRUG"
-      ]
-    },
-    {
-      "id": "184636db952f",
-      "time": "2026-12-29T23:13:31.000Z",
-      "source": "Investing.com",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Definium Therapeutics CFO sells $118,481 in common stock",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQzByRGluQW9kakdWczZTY1V6Q3I1Mm5QR3hjanFnSkt2T3VSMlN6MjFneGhrTzNQZEF4WnA2OVdBcHpjNk13Ym8yWWN5ejhDZjBIWUpETDRocWlta3NvWHNRMFpVblo3dEwzM3ZyUGpQdDcyN1RNV1B2MVlySnlibm9lMkszcmJzc2lzcGVlRHRpb0U4SVpvdXhwSVVGX2dfUGZEOFNpTkhqdTNrZzhKdjQ4S1RhQy1XcHRF?oc=5",
       "tickers": [
         "DRUG"
       ]
@@ -128,33 +145,33 @@
       ]
     },
     {
-      "id": "083a2b07b34b",
-      "time": "2026-12-29T22:50:00.000Z",
-      "source": "Investing.com UK",
+      "id": "e673d3fd5d47",
+      "time": "2026-12-29T23:05:42.000Z",
+      "source": "Investing.com South Africa",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "sector",
       "severity": "INFO",
       "direction": "NEUTRAL",
       "impact": "LOW",
-      "title": "Form 4 Definium Therapeutics Inc: Mark Sullivan (CLO) For: 28 December",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYnNibjVqNGtyX3JtTENIZWZkSzByNWJOTncwdmlKRVA0eWlWcmdUdkkxQWRwNVNJWFYwSVhMQ0pqenJFWEpYMmVBd0pOR25pMzU2VG9XTDhGOHZLcHE3cG1mTl9HMElBWU1vNWlrUmxiQUFOdEhSSElXdUVpUXoxSThhSzVZYmd3Y2RxQ0wzVjVTUExoelhBNE4tUHRoOXlaTmI3X0hzTUJTZTRWTDJLX21XMVZHbjlJSF9SRmhnUEl1N1ltVkE?oc=5",
+      "title": "Form 4 Definium Therapeutics Inc: Mark Sullivan (CLO) For: 28 December By Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSWl4cVVWemFabnNRR1hKM0tIbWdjODMxenhHZDFDUExkbXB5b0pnQU41MVZPRktvOEVyWjdCZHNsRnNHUWpvMDh3QUJEM1FzbFd1NDZTbllDVHl3SjQ5Ynl2U0lUOFM4ZkdpSy1nSXQ0NGFNTTNfakFZTFgwR0JIYXJRZkJJUFZFUmRzQUdqY1hmYUNUd3dvcTFCX0U4UTI4eThoNFo5Z3RwX3g4NjQtSlA1NzJiRnhaM3J6ZURqb3RWZmtyX0E?oc=5",
       "tickers": [
         "DRUG"
       ]
     },
     {
-      "id": "e3f38b0481dc",
-      "time": "2026-12-29T22:46:00.000Z",
-      "source": "Investing.com UK",
+      "id": "5e9223ab0bc6",
+      "time": "2026-12-29T23:04:02.000Z",
+      "source": "Investing.com South Africa",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "sector",
       "severity": "INFO",
       "direction": "NEUTRAL",
       "impact": "LOW",
-      "title": "Definium Therapeutics officer sells $493,032 in common stock By Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQektLakFvM0pMbFItTENvaHNyb1JtajZ5Y2tJLXZpS3dHdDlOdGYzX2RGNEJRc0NUZzBpUFFCWWFyOEcyMGFxaDhITGpzZHZoU0pVLUgzVmZSamJzSlA0dnVnX0JkLXowUEVXZ3Z4X0xRUGlGYUQwT3V5V1F6X1FrbFdabG9nZkZ3SDdRQ29Rck54eF96dlN1T2JBOWdCakpTVndiNGZINkc3SEo0TnhjbzBqVE96YnV0RnNr?oc=5",
+      "title": "Form 4 Definium Therapeutics Inc: Matthew T. Wiley (Chief Commercial Officer) For: 28 December By Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLWhMdnZjYlYzOWNmUzhIbzZNOXgwTHlGSnRoNHAyWTM3bEFxR19QTE1GZ0NSZjBJVjJzaTFFUUtrZkJCV0hXMTF0UzlFMkN2RFctVnh0RlVVa3JfTERKSGtMMnJWQVRUQk9lTERSV0JjWFBOQ0pNd2dsNHlFbTFPQXMtU3dzOWtzQXR1UWFhbnlsSDBfUzlibWwxMDREcFZVQXd2QnZvaGIxYVowdlFvV2lrdzkyX1gwY200NnlNUkxBRmZ6SjA0SnM3cWRWY2l1MzRYWUhhTzQ5MVA0ZzBTMHJfS1Q?oc=5",
       "tickers": [
         "DRUG"
       ]
@@ -321,23 +338,6 @@
       ]
     },
     {
-      "id": "7d1c3a7bd58c",
-      "time": "2026-12-29T16:52:00.000Z",
-      "source": "kalkine.com",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "BEAR",
-      "impact": "LOW",
-      "title": "Which Falling Stocks Still Show Progress: Sea (NYSE:SE), Figure (NASDAQ:FIGR), Forgent (NYSE:FPS), Coeur (NYSE:CDE) or Definium (NASDAQ:DFTX)?",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSzRybTBMZVRzSjVyd2pBbXZteUN5QnJ1YWFYTjVtSFNnNWNhYVNSdXNYWmV1N2FQNEI0SUVzVXpOekJXcV93d0xkbXozZlVhWkNSd3ZXaUdlLUI0YkFIVlJseW0xOV90SWFnTGtNVDFLSnBPSjl1aUlfbkNGNzRUazEzSUctdFdMWC1XdnhCTm5CQlV3bUR1NUFpQ3I0LTg0T1RMdkoxMWl4VDAyMG1Vck5fVW5ySVk4MXpRdjhISHVVZVQ5VEtvWEhid2gtU0NpYXBpa1NuNkNkOFVodVRlR29BT0dHdWUzOXlTQW9yZVh3Zw?oc=5",
-      "tickers": [
-        "DFTX",
-        "DRUG"
-      ]
-    },
-    {
       "id": "75a8cc48fab6",
       "time": "2026-12-29T16:50:57.000Z",
       "source": "kalkine.com",
@@ -367,6 +367,22 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTi1WVXdrMVpjUE52NXM2ZWZBbWstaVdrMlRnWWpoclF0ZFBleDJsbklnVldCUWZXYzI4Tk43YkhHUlR0d0V1OU1fWjBrWVJWWl9zLXZuc2t0cHBaNHBWcjZ3bDJENVVDTUJsUU1XdEwzSk5HNWkyQ3lxUkJkYVBOLTlGN3YwZFVwblpvYi0yT0ppRm95aE1VbTdUbXFDRTFzVS1NRWN6RVFRR054WWNMNFhyQ2hjYm5icFp1Z2lTdFZNRkU2aS1yRlZ0WQ?oc=5",
       "tickers": [
         "VTGN"
+      ]
+    },
+    {
+      "id": "0f8b1b6791c1",
+      "time": "2026-12-29T16:43:02.000Z",
+      "source": "TradingView",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Neurocrine Biosciences, Inc. (GEM) Statistics – EURONEXT:1NBIX",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1NNSTlmZThlYlZkeEdINGk0TzZrMmR0SFFkTHVYQUUxTXU2bDdERTdrN1hPVXRZU0ZnaGdUcFg3cXNTRmNVTW9ESlZDeWZWZ1VhSjZCckdxaUZHaURwY08yVFFWWWtMVl9wd2ZubUI4TGpIMkN2ZnBNZlFoSDV4a2dTc1lVX1hYSG5GQQ?oc=5",
+      "tickers": [
+        "NBIX"
       ]
     },
     {
@@ -400,17 +416,17 @@
       ]
     },
     {
-      "id": "2dd318aa161d",
-      "time": "2026-12-29T10:35:09.000Z",
-      "source": "Investing.com South Africa",
+      "id": "ee758c5796cf",
+      "time": "2026-12-29T10:28:21.000Z",
+      "source": "Investing.com India",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "regulatory",
       "severity": "INFO",
       "direction": "NEUTRAL",
       "impact": "LOW",
-      "title": "Oppenheimer reiterates Compass Pathways stock Outperform on FDA NDA acceptance By Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ0VTdzgwWGtfMEVpMjYxWjJYNjJONjNkTkFfdlM2dWpFaFNqNUpqZV81akk1c01fLXdGd0ZsSlh4ay1wOWNLWWtDWkNxa016YUhOM0ZDYXhFTXphNWJqRXk3WVRCaTUwcF9kX0d6N2pBTjhWcjJrTlhxUEg0ZEJ5N2RHb0FZekNSUnh0Wkh4N3lOeDdFU2JYUGdRa2RUNlNZVW40bUpyZW5vZ3F1QWpzbHV2T3EzaVhXSzNXTUIxNmlZSFB5eFpUMWh3elJQOWw1N0JRcjln?oc=5",
+      "title": "Oppenheimer reiterates Compass Pathways stock Outperform on FDA NDA acceptance",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZXByS1lxSkE1VTZDR21VV1czMENHZk9IMEFlS3ZIVDhSOUxpY2tYNjA0UERrUTlpMlAyeFhDbGhjblJIR3NOY1llUlpENGNwSVFVVDhVRXlJTWo4eFEwSVZYTWNYZHhBZTFkdHVfaFpoRFZxaG5nMURZR2hTVXJxYUVWZVY3eG9oaDF1TnVWeW14RGVWcGNFM29jT0tyZWhQWjZhNjF1Wi0wYlVmQ1JPS21QOVdadjQ4T25lZVBMSmZuaXllNTZ3TXdFTmZKLS1TemFabEhn?oc=5",
       "tickers": [
         "CMPS"
       ]
@@ -429,6 +445,22 @@
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRkRuS25UR0lGdjhhRzBvT2FtTmZKbmxrRElsUklHMHRLNDlTdEltUFZuUnZRWnJYQm9GZy1LaHdZV05ic3F3dTljdFYxVlFjanFIZ0VZdDNoLWtNa2FCZFY0VjVFTGU1WnY4Q09sN1BIQ0VSZ1Y0ZHNtcmtaaTF3SnUxOERNOW5MMzZZVlZ2NVg5enJlSXlLUDZBM2hKVS12ZDVIdXoyM1RRUFI0ZmR2cGpjbmU3akJxRnNrcEtFM3pXbHdvUm5ud05IWGFtZEtGMlJIT19XZmNiXzJhazFv0gHmAUFVX3lxTE9DMEJYRWowRGdSd3ZrZV9ZMVZKbTdvbWNPSFR3bFB1OUlOQ05YVEhMRUdOT09aMmctWkExTGF5RENjSDNPOEdfV2oweVBRQmh0dXh1SDRTODRvaXZJZDdTT0M4eU10ZVFidzV1RW94WlFKbDl6MnBGZHJic2c0NGZibGxobzRyWFBsVGZQYUY1UWVtb080ZTBPS2NmV1ZrWVlfRjg5aVpTdHY5RTB1dUJPSjZLXzd6MTZKR1NpbThwN05wczJfb05oOHNTVmRHSTJlcExxUHhLMEJpRDZfNEU2OUlzMmVB?oc=5",
       "tickers": [
         "DRUG"
+      ]
+    },
+    {
+      "id": "d812c9e0ebf5",
+      "time": "2026-12-29T05:53:09.000Z",
+      "source": "Yahoo! Finance Canada",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "NRx Pharmaceuticals, Inc. (NRXP) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vcV92OW1CeHY3b1BCNHhGSTZkbVh1X0pfeFE1YjJaWHJqYlVvUFBRSFprQ2xNRkZwV3lRb3R1ZlVQMTRsc0dRRFlXMHFvVkF4Rnc?oc=5",
+      "tickers": [
+        "NRXP"
       ]
     },
     {
@@ -491,22 +523,6 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOFFTMWhEZjRBNXI5c0pTUGJ6alRjR19rcnNPdlRCcDExMmNrWGZuRzB2dC1hQVFGRjNRS0pwSFpoRjhJWXB3eURuS3YxTjVfRkNQai1GRGJrX29PcFNjbUVsOHZvQzZJM1l1QU5obXpYWmtvaUdpYUd6TGFzelZOMlpIcE1CODBjVjVleU5aM19WQV9oUmdQTU1QXzFGV010bDhEMUhwVUtyZWV4?oc=5",
       "tickers": [
         "NRXP"
-      ]
-    },
-    {
-      "id": "6bc8e2472287",
-      "time": "2026-12-28T23:14:23.000Z",
-      "source": "scanx.trade",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Morgan Stanley lifts Neurocrine Biosciences price target to $185",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM0Z2eGFJQkswbWVfNkdaTHlmc3A5cTJGQks1NWFGMjFlc2U0eGwzd0Qya0d6OVlSWWo4eEtkX2cyOW1jb2tQNUN5RktIUkpUTms1bUw2Y0M4YTJFdHRRT1lVNjdSeE15ODlwbEdqd1ZNNnZHaWxIRy1QWmpRVkdGdHNyaUItWWVuMzBSWkVjd2d0NmRKazgyUjFtVi1CYVN0cDRya2NaZ0x2UEM3ak96OTkwSjVXbGhjSkxWRUh6X3pJdw?oc=5",
-      "tickers": [
-        "NBIX"
       ]
     },
     {
@@ -657,9 +673,9 @@
       ]
     },
     {
-      "id": "c52a026fe4e0",
+      "id": "96fddfd2866c",
       "time": "2026-12-28T21:00:00.000Z",
-      "source": "Yahoo Finance",
+      "source": "Business Wire",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "sector",
@@ -667,7 +683,7 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "Alkermes to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkNmYU8wN1MxNVp6ZGVJX0xKbUhUYmNfa2RMTFdOQVZjR1lvVHdJSHRDUG1MOTczbzNTS016UmxGTDZxUEhvQ0hyMzRFcEJCZ01MaTVndzdXVFRkZ1k5ZjZXRFZXUEU0VGV4NENLY1VjWGZzbDAzRHFycU5KWEVjLTBkeWxYTk1nTWViWnpuUXlPNEtpekE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2ZlLXZJVDJsSmtwNVNPYy11TElad2U5N1c5SDNhdXNuOW5Ec2FORkxMNmtaUzEzWWtNUlRxelFaWUNRM0s1LUl4ekN3U1M0NU1TRWtsN0xIVThVX1JNZ1ZyeVB2RjdsRW8zYmhDT3Ytb2t0UkN0WHJSUk9KQzYxanJZaGlRdmtCQmFFVFVIdHJKb3NYRG9LTUM1cjJqdXctX3N2SzliWDNPTlVpMXI4S1NDOXVYQ1ZsYllMcnJGWG4tcmdwR01DSw?oc=5",
       "tickers": [
         "ALKS"
       ]
@@ -1007,22 +1023,6 @@
       "tickers": []
     },
     {
-      "id": "6cd0a75855fd",
-      "time": "2026-12-27T11:37:13.000Z",
-      "source": "Drug Discovery News",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "CRIT",
-      "direction": "BULL",
-      "impact": "HIGH",
-      "title": "Psychedelic medicines face another challenge beyond FDA approval",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW55M1IzQkJKN0JqRjFoTHFvM280TG9aYUViV0lobVJNUldvY00zNzhfeEc1ZWkzWURQd2t3Vm9aMzhyZXhYdERwakhMZ1kwcUlVMV84SFZwUUczLWMtNkU4T3NSTjlMU01OVC1RemZ6SU85SWJMS18yaTlqbU5VOEIwamJMdEMzSzVURmowVHdaSjNhUXN3bGR3RHdOeGY5MThhOWdKNA?oc=5",
-      "tickers": [
-        "DRUG"
-      ]
-    },
-    {
       "id": "1a76e6860160",
       "time": "2026-12-27T11:10:02.000Z",
       "source": "Simply Wall St",
@@ -1115,22 +1115,6 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSEFlTmpqMnMzeDRrMmxxdGVfR1FTZS1OSzk1NDhyY0E2dFluTHFVdVc2SW9NeV94RWJEZE1nZEJrcGY1ZnRfSEZiRmlZaDRNXzVIa1RQcjdPd1ZFOW8xZVViSUlpbXdvcGd5aXEzckpxQUYtcGZNUVIzVlV6ZU9yYVpVX1pJOWVqbkJHN3VQODhab3k3a0ttbDJPRUVjVmtpRW1CUlBvbVJLWG9aVjlxS0xqYXExclh3OHc?oc=5",
       "tickers": [
         "CMPS"
-      ]
-    },
-    {
-      "id": "147e481d6cb9",
-      "time": "2026-12-26T16:09:56.000Z",
-      "source": "Fox News",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "FDA may endorse first psychedelic depression drug",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MWDdUbW5DLUFTRERMSEgwM0FUWjlFS2J2aXZXeTN3Sm5pdTg2SjlGMzNIWlM0VjRYb1c4dUdUZkZoRjZ2Qi1ubEI1aTUtd2VycU04THB3?oc=5",
-      "tickers": [
-        "DRUG"
       ]
     },
     {
@@ -1322,7 +1306,9 @@
       "impact": "LOW",
       "title": "COMPASS Pathways shares skyrocket, what you need to know",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSkhaQ0VyVV82OXljQ1JRVkM3UFQtTzE5WktWRVI4RlBiLWFqNFRBUDB3S1kyWWF6eTYwZDJTcXlRcVJPdUI3SW9Vd08yczdxbVliV05MR2ZxTDQ5cTZYbmkxcG40SFJXLXlaMUdaX0FZdm9HeTBERFRLTG1Lck5XYnRIQ2F5SDJDYUtYeG1ELWRsSnp3VzJIT3pwaW4tNVRpa0NoR05kMWZZMktZcW5WNnQzTnBuaXlT?oc=5",
-      "tickers": []
+      "tickers": [
+        "CMPS"
+      ]
     },
     {
       "id": "834eddf91180",
@@ -1387,22 +1373,6 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSDFNU3llVjRSRGoyN0haXzZpb2F5aUtvVUd1Y3NSZ0paRkZEeEkzNmdJb054TU1aaXBQX2tqNmQ1XzBhV1BfeGhNY0dlb283M0NYYUJFYlJfQnhvdjFkU3JNdG9CVWk5SUhkRS1FMHUtbTJ2M01JVUZ4RUh0VDR6OGx0ZFhVVFBlcEI1YWlLbFVWNHM?oc=5",
       "tickers": [
         "NBIX"
-      ]
-    },
-    {
-      "id": "d4d21b6a7f93",
-      "time": "2026-12-24T22:25:47.000Z",
-      "source": "StockInvest.us",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Gh Research Stock Price Forecast. Should You Buy GHRS?",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12R3ZpRjVNYm9sZEdqX3ZGbUxtWTMwdDlXdzE1UUctOG9RaWN1cmpiajJNZ3JGYTFjS3VkT2JnQm9MenJOeVVNSA?oc=5",
-      "tickers": [
-        "GHRS"
       ]
     },
     {
@@ -1482,6 +1452,40 @@
       "title": "What Compass Pathways’ FDA Fast Track Means for Psychedelic Stocks",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUThsOUhHLU1ZbUZLZkJndmdmU1dPRHBRNFVNVkNFTHJLNVVubURQRnFlSnVuVWRuUGZfQ0EtMjc3SDhrQWVMQ01kdVZVWFVlMHA5NnpfMEI5aGVTampjQ2R2QzdtRmJudndFRTllVE5LQm5XZEZYcEpyZFFrT0N4OGdlN1RXUTZvMWc?oc=5",
       "tickers": []
+    },
+    {
+      "id": "5d840c88d3ce",
+      "time": "2026-12-24T18:00:00.000Z",
+      "source": "kalkine.ca",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Definium Therapeutics, Inc. (NASDAQ: DFTX) Stock Price, News & Analysis",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mMGlkNVNFRHUtbGxWaVYtU1J6U0NIbU9QYV9EVkJySFJmQkxvUUtCUmhwdVpWQl9TN0lDZDUyaFF3N0hEcVYwZ0tQbWNIbFBl?oc=5",
+      "tickers": [
+        "DFTX",
+        "DRUG"
+      ]
+    },
+    {
+      "id": "151f11a1f4e1",
+      "time": "2026-12-24T17:00:00.000Z",
+      "source": "BeritaJejaring.co.id",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "BULL",
+      "impact": "LOW",
+      "title": "Compass Pathways Targets Early 2027 Depression Drug Approval",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tT1ZSNHJOZ2pVMTFBM0psaHBYTjAtdTZWQzhyRjZvdUVlYWFiMVVYWXZvT0JLZDN6bm5sMEh3VnNJVDBTeS1MYndKY3ZweXBqOHZlYVc2b0FVWU9TdUVlT2NidEJ0VE12TFQyc1dJaW5QRXF4YWpheU52dlFMUQ?oc=5",
+      "tickers": [
+        "DRUG",
+        "CMPS"
+      ]
     }
   ]
 }
