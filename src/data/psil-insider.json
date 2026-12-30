@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T19:16:28.398Z",
+ "updated": "2026-12-30T00:56:53.928Z",
  "window_days": 90,
  "source": "SEC Form 4 XML, transaction codes parsed; only open-market P counts as buying, only S as selling (awards/exercises/gifts/withholding ignored)",
- "totalClusterBuyers": 2,
+ "totalClusterBuyers": 1,
  "tickers": {
   "CMPS": {
    "buyFilings": 0,
@@ -30,70 +30,62 @@
   },
   "DFTX": {
    "buyFilings": 0,
-   "sellFilings": 4,
+   "sellFilings": 9,
    "clusterBuyers": 0,
    "buyShares": 0,
-   "sellShares": 236183,
+   "sellShares": 299505,
    "latest": [
+    {
+     "date": "2026-12-28",
+     "owner": "Karlin Daniel",
+     "code": "S",
+     "shares": 10920,
+     "price": 34.8679
+    },
+    {
+     "date": "2026-12-28",
+     "owner": "Roberts Brandi",
+     "code": "S",
+     "shares": 3398,
+     "price": 34.8679
+    },
+    {
+     "date": "2026-12-28",
+     "owner": "Sullivan Mark",
+     "code": "S",
+     "shares": 14140,
+     "price": 34.8679
+    },
+    {
+     "date": "2026-12-28",
+     "owner": "Wiley Matthew T.",
+     "code": "S",
+     "shares": 3116,
+     "price": 34.8679
+    },
+    {
+     "date": "2026-12-28",
+     "owner": "Barrow Robert",
+     "code": "S",
+     "shares": 31748,
+     "price": 34.8679
+    },
     {
      "date": "2026-12-15",
      "owner": "Barrow Robert",
      "code": "S",
      "shares": 10000,
      "price": 32.1514
-    },
-    {
-     "date": "2026-12-10",
-     "owner": "Karlin Daniel",
-     "code": "S",
-     "shares": 33346,
-     "price": 31.9284
-    },
-    {
-     "date": "2026-12-10",
-     "owner": "Barrow Robert",
-     "code": "S",
-     "shares": 63494,
-     "price": 31.6343
-    },
-    {
-     "date": "2026-12-10",
-     "owner": "Barrow Robert",
-     "code": "S",
-     "shares": 59081,
-     "price": 30.5116
-    },
-    {
-     "date": "2026-12-09",
-     "owner": "Karlin Daniel",
-     "code": "S",
-     "shares": 33449,
-     "price": 32.8906
-    },
-    {
-     "date": "2026-12-09",
-     "owner": "Barrow Robert",
-     "code": "S",
-     "shares": 31813,
-     "price": 32.709
     }
    ]
   },
   "HELP": {
-   "buyFilings": 1,
+   "buyFilings": 0,
    "sellFilings": 0,
-   "clusterBuyers": 1,
-   "buyShares": 3000,
+   "clusterBuyers": 0,
+   "buyShares": 0,
    "sellShares": 0,
-   "latest": [
-    {
-     "date": "2026-09-29",
-     "owner": "Cavers Greg",
-     "code": "P",
-     "shares": 3000,
-     "price": 12.91
-    }
-   ]
+   "latest": []
   },
   "ALKS": {
    "buyFilings": 0,
@@ -223,31 +215,6 @@
   }
  },
  "parsed": {
-  "0000912282-26-001334": {
-   "ticker": "HELP",
-   "owner": "Cavers Greg",
-   "txns": [
-    {
-     "code": "P",
-     "shares": 3000,
-     "price": 12.91,
-     "date": "2026-09-29"
-    }
-   ],
-   "filingDate": "2026-10-01"
-  },
-  "0000912282-26-001332": {
-   "ticker": "HELP",
-   "owner": "Glavine Paul",
-   "txns": [],
-   "filingDate": "2026-10-01"
-  },
-  "0000912282-26-001335": {
-   "ticker": "HELP",
-   "owner": "So Eric H. L.",
-   "txns": [],
-   "filingDate": "2026-10-01"
-  },
   "0001520262-26-000127": {
    "ticker": "ALKS",
    "owner": "Gaffin David Joseph",
@@ -712,6 +679,71 @@
    "owner": "So Eric H. L.",
    "txns": [],
    "filingDate": "2026-12-22"
+  },
+  "0001193125-26-513669": {
+   "ticker": "DFTX",
+   "owner": "Karlin Daniel",
+   "txns": [
+    {
+     "code": "S",
+     "shares": 10920,
+     "price": 34.8679,
+     "date": "2026-12-28"
+    }
+   ],
+   "filingDate": "2026-12-29"
+  },
+  "0001193125-26-513668": {
+   "ticker": "DFTX",
+   "owner": "Roberts Brandi",
+   "txns": [
+    {
+     "code": "S",
+     "shares": 3398,
+     "price": 34.8679,
+     "date": "2026-12-28"
+    }
+   ],
+   "filingDate": "2026-12-29"
+  },
+  "0001193125-26-513667": {
+   "ticker": "DFTX",
+   "owner": "Sullivan Mark",
+   "txns": [
+    {
+     "code": "S",
+     "shares": 14140,
+     "price": 34.8679,
+     "date": "2026-12-28"
+    }
+   ],
+   "filingDate": "2026-12-29"
+  },
+  "0001193125-26-513665": {
+   "ticker": "DFTX",
+   "owner": "Wiley Matthew T.",
+   "txns": [
+    {
+     "code": "S",
+     "shares": 3116,
+     "price": 34.8679,
+     "date": "2026-12-28"
+    }
+   ],
+   "filingDate": "2026-12-29"
+  },
+  "0001193125-26-513666": {
+   "ticker": "DFTX",
+   "owner": "Barrow Robert",
+   "txns": [
+    {
+     "code": "S",
+     "shares": 31748,
+     "price": 34.8679,
+     "date": "2026-12-28"
+    }
+   ],
+   "filingDate": "2026-12-29"
   }
  }
 }
