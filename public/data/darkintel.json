@@ -1,9 +1,197 @@
 {
-  "updated": "2026-12-29T13:23:46.080Z",
+  "updated": "2026-12-30T12:38:40.562Z",
   "sources": {
     "portwatch": {
-      "ok": false,
-      "error": "HTTP 503"
+      "ok": true,
+      "latest": {
+        "date": "2026-12-27",
+        "total": 3,
+        "tanker": 0,
+        "cargo": 3
+      },
+      "series": [
+        {
+          "date": "2026-11-28",
+          "total": 2,
+          "tanker": 0,
+          "cargo": 2
+        },
+        {
+          "date": "2026-11-29",
+          "total": 3,
+          "tanker": 0,
+          "cargo": 3
+        },
+        {
+          "date": "2026-11-30",
+          "total": 7,
+          "tanker": 1,
+          "cargo": 6
+        },
+        {
+          "date": "2026-12-01",
+          "total": 1,
+          "tanker": 0,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-02",
+          "total": 1,
+          "tanker": 0,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-03",
+          "total": 6,
+          "tanker": 1,
+          "cargo": 5
+        },
+        {
+          "date": "2026-12-04",
+          "total": 0,
+          "tanker": 0,
+          "cargo": 0
+        },
+        {
+          "date": "2026-12-05",
+          "total": 2,
+          "tanker": 0,
+          "cargo": 2
+        },
+        {
+          "date": "2026-12-06",
+          "total": 2,
+          "tanker": 1,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-07",
+          "total": 8,
+          "tanker": 5,
+          "cargo": 3
+        },
+        {
+          "date": "2026-12-08",
+          "total": 1,
+          "tanker": 0,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-09",
+          "total": 12,
+          "tanker": 6,
+          "cargo": 6
+        },
+        {
+          "date": "2026-12-10",
+          "total": 1,
+          "tanker": 0,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-11",
+          "total": 1,
+          "tanker": 0,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-12",
+          "total": 2,
+          "tanker": 1,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-13",
+          "total": 1,
+          "tanker": 0,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-14",
+          "total": 5,
+          "tanker": 1,
+          "cargo": 4
+        },
+        {
+          "date": "2026-12-15",
+          "total": 1,
+          "tanker": 0,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-16",
+          "total": 2,
+          "tanker": 0,
+          "cargo": 2
+        },
+        {
+          "date": "2026-12-17",
+          "total": 7,
+          "tanker": 1,
+          "cargo": 6
+        },
+        {
+          "date": "2026-12-18",
+          "total": 2,
+          "tanker": 0,
+          "cargo": 2
+        },
+        {
+          "date": "2026-12-19",
+          "total": 6,
+          "tanker": 2,
+          "cargo": 4
+        },
+        {
+          "date": "2026-12-20",
+          "total": 3,
+          "tanker": 0,
+          "cargo": 3
+        },
+        {
+          "date": "2026-12-21",
+          "total": 3,
+          "tanker": 2,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-22",
+          "total": 2,
+          "tanker": 0,
+          "cargo": 2
+        },
+        {
+          "date": "2026-12-23",
+          "total": 2,
+          "tanker": 1,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-24",
+          "total": 1,
+          "tanker": 0,
+          "cargo": 1
+        },
+        {
+          "date": "2026-12-25",
+          "total": 4,
+          "tanker": 1,
+          "cargo": 3
+        },
+        {
+          "date": "2026-12-26",
+          "total": 2,
+          "tanker": 0,
+          "cargo": 2
+        },
+        {
+          "date": "2026-12-27",
+          "total": 3,
+          "tanker": 0,
+          "cargo": 3
+        }
+      ],
+      "lag_days": 4
     },
     "nga": {
       "ok": false,
@@ -12,17 +200,17 @@
     "adsb": {
       "ok": true,
       "sample": {
-        "total": 93,
+        "total": 91,
         "military": 1,
         "mil_method": "dbFlags_bit1",
         "types": {
-          "A320": 16,
-          "B38M": 10,
+          "A320": 11,
+          "A20N": 9,
+          "B738": 9,
           "TWR": 9,
-          "B77W": 8,
-          "A20N": 7
+          "B38M": 8
         },
-        "observed": "2026-12-29T13:23:37.990Z"
+        "observed": "2026-12-30T12:38:38.882Z"
       }
     }
   }
