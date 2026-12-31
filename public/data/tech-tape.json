@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-30T20:25:31.201Z",
+ "updated": "2026-12-31T20:40:37.453Z",
  "weights": {
-  "asof": "2026-12-30",
+  "asof": "2026-12-31",
   "rows": [
    {
     "sym": "AAPL",
     "name": "Apple Inc.",
-    "w": 7.51
+    "w": 7.55
    },
    {
     "sym": "MSFT",
     "name": "Microsoft Corporation",
-    "w": 5.18
+    "w": 5.19
    },
    {
     "sym": "NVDA",
     "name": "NVIDIA Corporation",
-    "w": 5.14
+    "w": 5.11
    },
    {
     "sym": "AMZN",
     "name": "Amazon.com, Inc.",
-    "w": 4.46
+    "w": 4.48
    },
    {
     "sym": "AVGO",
     "name": "Broadcom Inc.",
-    "w": 4.34
+    "w": 4.3
    },
    {
     "sym": "META",
     "name": "Meta Platforms, Inc.",
-    "w": 3.63
+    "w": 3.61
    },
    {
     "sym": "SPCX",
     "name": "Space Exploration Technologies Corp.",
-    "w": 3.53
+    "w": 3.55
    },
    {
     "sym": "AMD",
     "name": "Advanced Micro Devices, Inc.",
-    "w": 3.48
+    "w": 3.45
    },
    {
     "sym": "TSLA",
@@ -51,52 +51,57 @@
    {
     "sym": "MU",
     "name": "Micron Technology, Inc.",
-    "w": 3.41
+    "w": 3.27
    },
    {
     "sym": "WMT",
     "name": "Walmart Inc.",
-    "w": 3.02
+    "w": 3.04
    },
    {
     "sym": "ANT",
     "name": "Anthropic, PBC",
-    "w": 2.9
+    "w": 2.84
    },
    {
     "sym": "GOOGL",
     "name": "Alphabet Inc.",
-    "w": 2.57
+    "w": 2.54
    },
    {
     "sym": "GOOG",
     "name": "Alphabet Inc.",
-    "w": 2.4
+    "w": 2.38
    },
    {
     "sym": "CSCO",
     "name": "Cisco Systems, Inc.",
-    "w": 2.26
+    "w": 2.33
    },
    {
     "sym": "PLTR",
     "name": "Palantir Technologies Inc.",
-    "w": 2.07
+    "w": 2.1
    },
    {
     "sym": "COST",
     "name": "Costco Wholesale Corporation",
-    "w": 2.03
+    "w": 2.05
    },
    {
     "sym": "PANW",
     "name": "Palo Alto Networks, Inc.",
-    "w": 1.78
+    "w": 1.82
    },
    {
     "sym": "INTC",
     "name": "Intel Corporation",
-    "w": 1.35
+    "w": 1.34
+   },
+   {
+    "sym": "CRWD",
+    "name": "CrowdStrike Holdings, Inc.",
+    "w": 1.19
    },
    {
     "sym": "TXN",
@@ -104,433 +109,428 @@
     "w": 1.17
    },
    {
-    "sym": "CRWD",
-    "name": "CrowdStrike Holdings, Inc.",
-    "w": 1.16
-   },
-   {
     "sym": "NFLX",
     "name": "Netflix, Inc.",
-    "w": 1.15
+    "w": 1.13
    },
    {
     "sym": "AMGN",
     "name": "Amgen Inc.",
-    "w": 1.12
+    "w": 1.13
    },
    {
     "sym": "AMAT",
     "name": "Applied Materials, Inc.",
-    "w": 1.05
+    "w": 1.03
    },
    {
     "sym": "LIN",
     "name": "Linde plc",
-    "w": 1.02
+    "w": 1.03
    }
   ]
  },
  "windows": {
   "1M": {
-   "qqq_pct": 1.8,
+   "qqq_pct": -0.9,
    "rows": [
+    {
+     "sym": "NVDA",
+     "bucket": "semis",
+     "ret_pct": -13.9,
+     "c": -0.82
+    },
     {
      "sym": "ANT",
      "bucket": "rest",
-     "ret_pct": 44,
-     "c": 0.9
-    },
-    {
-     "sym": "AVGO",
-     "bucket": "semis",
-     "ret_pct": 21.6,
-     "c": 0.78
+     "ret_pct": 29.3,
+     "c": 0.64
     },
     {
      "sym": "CSCO",
      "bucket": "rest",
-     "ret_pct": 39.5,
-     "c": 0.65
+     "ret_pct": 32.3,
+     "c": 0.56
     },
     {
-     "sym": "NVDA",
+     "sym": "AVGO",
      "bucket": "semis",
-     "ret_pct": -10.5,
-     "c": -0.61
-    },
-    {
-     "sym": "PLTR",
-     "bucket": "rest",
-     "ret_pct": 25.6,
-     "c": 0.43
+     "ret_pct": 13.7,
+     "c": 0.51
     },
     {
      "sym": "PANW",
      "bucket": "rest",
-     "ret_pct": 29.2,
+     "ret_pct": 29.8,
      "c": 0.41
     },
     {
-     "sym": "META",
-     "bucket": "spenders",
-     "ret_pct": 11,
-     "c": 0.37
-    },
-    {
-     "sym": "AMD",
-     "bucket": "semis",
-     "ret_pct": 10.6,
+     "sym": "SPCX",
+     "bucket": "rest",
+     "ret_pct": 10.8,
      "c": 0.34
     },
     {
      "sym": "AAPL",
      "bucket": "rest",
-     "ret_pct": -4.2,
-     "c": -0.33
-    },
-    {
-     "sym": "MSFT",
-     "bucket": "spenders",
-     "ret_pct": -5.5,
+     "ret_pct": -3.9,
      "c": -0.31
     },
     {
-     "sym": "SPCX",
+     "sym": "PLTR",
      "bucket": "rest",
-     "ret_pct": 8.9,
-     "c": 0.29
+     "ret_pct": 17,
+     "c": 0.3
     },
     {
      "sym": "TSLA",
      "bucket": "rest",
-     "ret_pct": -6.7,
-     "c": -0.25
+     "ret_pct": -7.8,
+     "c": -0.29
     },
     {
-     "sym": "AMZN",
+     "sym": "META",
      "bucket": "spenders",
-     "ret_pct": 4.9,
-     "c": 0.21
+     "ret_pct": 7.9,
+     "c": 0.26
     },
     {
-     "sym": "WMT",
-     "bucket": "rest",
-     "ret_pct": -4.8,
+     "sym": "MU",
+     "bucket": "semis",
+     "ret_pct": -6.8,
+     "c": -0.24
+    },
+    {
+     "sym": "AMAT",
+     "bucket": "semis",
+     "ret_pct": -17.3,
+     "c": -0.21
+    },
+    {
+     "sym": "MSFT",
+     "bucket": "spenders",
+     "ret_pct": -3.8,
+     "c": -0.2
+    },
+    {
+     "sym": "GOOGL",
+     "bucket": "spenders",
+     "ret_pct": -6.3,
+     "c": -0.17
+    },
+    {
+     "sym": "INTC",
+     "bucket": "semis",
+     "ret_pct": -11.6,
+     "c": -0.17
+    },
+    {
+     "sym": "GOOG",
+     "bucket": "spenders",
+     "ret_pct": -6.4,
      "c": -0.16
     },
     {
      "sym": "CRWD",
      "bucket": "rest",
-     "ret_pct": 15.8,
+     "ret_pct": 16.1,
      "c": 0.16
     },
     {
-     "sym": "AMAT",
-     "bucket": "semis",
-     "ret_pct": -12.4,
-     "c": -0.15
-    },
-    {
-     "sym": "GOOGL",
+     "sym": "AMZN",
      "bucket": "spenders",
-     "ret_pct": -4.5,
-     "c": -0.12
+     "ret_pct": 2.9,
+     "c": 0.12
     },
     {
-     "sym": "GOOG",
-     "bucket": "spenders",
-     "ret_pct": -4.6,
-     "c": -0.12
-    },
-    {
-     "sym": "INTC",
-     "bucket": "semis",
-     "ret_pct": -4.2,
-     "c": -0.06
+     "sym": "WMT",
+     "bucket": "rest",
+     "ret_pct": -3,
+     "c": -0.09
     },
     {
      "sym": "COST",
      "bucket": "rest",
-     "ret_pct": -2.5,
+     "ret_pct": -2.4,
+     "c": -0.05
+    },
+    {
+     "sym": "TXN",
+     "bucket": "semis",
+     "ret_pct": -4.1,
      "c": -0.05
     },
     {
      "sym": "LIN",
      "bucket": "rest",
-     "ret_pct": -4.3,
+     "ret_pct": -4.4,
      "c": -0.05
-    },
-    {
-     "sym": "MU",
-     "bucket": "semis",
-     "ret_pct": 1.2,
-     "c": 0.04
-    },
-    {
-     "sym": "AMGN",
-     "bucket": "rest",
-     "ret_pct": 1.4,
-     "c": 0.02
-    },
-    {
-     "sym": "TXN",
-     "bucket": "semis",
-     "ret_pct": 0.6,
-     "c": 0.01
     },
     {
      "sym": "NFLX",
      "bucket": "rest",
-     "ret_pct": 1.2,
+     "ret_pct": 2.2,
+     "c": 0.02
+    },
+    {
+     "sym": "AMGN",
+     "bucket": "rest",
+     "ret_pct": 0.7,
      "c": 0.01
+    },
+    {
+     "sym": "AMD",
+     "bucket": "semis",
+     "ret_pct": 0.1,
+     "c": 0
     }
    ],
-   "other": -0.63,
+   "other": -1.46,
    "buckets": {
-    "semis": 0.35,
-    "spenders": 0.03,
-    "rest": 1.4
+    "semis": -0.98,
+    "spenders": -0.15,
+    "rest": 0.19
    },
-   "share_pct": 21,
-   "from": "2026-11-30"
+   "share_pct": null,
+   "from": "2026-12-01"
   },
   "6M": {
-   "qqq_pct": -7.5,
+   "qqq_pct": -6.8,
    "rows": [
     {
      "sym": "NVDA",
      "bucket": "semis",
-     "ret_pct": -30.8,
-     "c": -2.12
+     "ret_pct": -30.7,
+     "c": -2.11
     },
     {
      "sym": "INTC",
      "bucket": "semis",
-     "ret_pct": -55.3,
-     "c": -1.55
+     "ret_pct": -54,
+     "c": -1.47
     },
     {
      "sym": "MU",
      "bucket": "semis",
-     "ret_pct": -32.3,
-     "c": -1.51
+     "ret_pct": -30.1,
+     "c": -1.31
     },
     {
      "sym": "AMAT",
      "bucket": "semis",
-     "ret_pct": -55.3,
-     "c": -1.2
+     "ret_pct": -52.5,
+     "c": -1.06
     },
     {
      "sym": "ANT",
      "bucket": "rest",
-     "ret_pct": 57.7,
-     "c": 0.98
-    },
-    {
-     "sym": "AAPL",
-     "bucket": "rest",
-     "ret_pct": 15.4,
-     "c": 0.93
-    },
-    {
-     "sym": "MSFT",
-     "bucket": "spenders",
-     "ret_pct": 20.2,
-     "c": 0.81
+     "ret_pct": 47.3,
+     "c": 0.85
     },
     {
      "sym": "PLTR",
      "bucket": "rest",
-     "ret_pct": 68.2,
-     "c": 0.78
+     "ret_pct": 63.4,
+     "c": 0.76
+    },
+    {
+     "sym": "MSFT",
+     "bucket": "spenders",
+     "ret_pct": 17.6,
+     "c": 0.72
     },
     {
      "sym": "GOOGL",
      "bucket": "spenders",
      "ret_pct": -21.9,
-     "c": -0.67
+     "c": -0.66
     },
     {
      "sym": "GOOG",
      "bucket": "spenders",
-     "ret_pct": -22.2,
+     "ret_pct": -22,
      "c": -0.63
-    },
-    {
-     "sym": "PANW",
-     "bucket": "rest",
-     "ret_pct": 48.3,
-     "c": 0.54
-    },
-    {
-     "sym": "AMD",
-     "bucket": "semis",
-     "ret_pct": -12.5,
-     "c": -0.46
-    },
-    {
-     "sym": "AMZN",
-     "bucket": "spenders",
-     "ret_pct": 12.3,
-     "c": 0.45
-    },
-    {
-     "sym": "META",
-     "bucket": "spenders",
-     "ret_pct": 14.9,
-     "c": 0.43
-    },
-    {
-     "sym": "WMT",
-     "bucket": "rest",
-     "ret_pct": 14,
-     "c": 0.34
-    },
-    {
-     "sym": "TSLA",
-     "bucket": "rest",
-     "ret_pct": -9.2,
-     "c": -0.32
-    },
-    {
-     "sym": "CSCO",
-     "bucket": "rest",
-     "ret_pct": 17.9,
-     "c": 0.32
-    },
-    {
-     "sym": "CRWD",
-     "bucket": "rest",
-     "ret_pct": 41.1,
-     "c": 0.31
-    },
-    {
-     "sym": "COST",
-     "bucket": "rest",
-     "ret_pct": 17.4,
-     "c": 0.28
-    },
-    {
-     "sym": "AVGO",
-     "bucket": "semis",
-     "ret_pct": 6.9,
-     "c": 0.26
-    },
-    {
-     "sym": "AMGN",
-     "bucket": "rest",
-     "ret_pct": 32.4,
-     "c": 0.25
-    },
-    {
-     "sym": "NFLX",
-     "bucket": "rest",
-     "ret_pct": -16,
-     "c": -0.2
-    },
-    {
-     "sym": "SPCX",
-     "bucket": "rest",
-     "ret_pct": -4.7,
-     "c": -0.16
-    },
-    {
-     "sym": "TXN",
-     "bucket": "semis",
-     "ret_pct": -3.2,
-     "c": -0.04
-    },
-    {
-     "sym": "LIN",
-     "bucket": "rest",
-     "ret_pct": -4.5,
-     "c": -0.04
-    }
-   ],
-   "other": -5.31,
-   "buckets": {
-    "semis": -6.62,
-    "spenders": 0.39,
-    "rest": -1.3
-   },
-   "share_pct": 83,
-   "from": "2026-07-01"
-  },
-  "1Y": {
-   "qqq_pct": 8.5,
-   "rows": [
-    {
-     "sym": "MU",
-     "bucket": "semis",
-     "ret_pct": 138.9,
-     "c": 2.15
-    },
-    {
-     "sym": "NVDA",
-     "bucket": "semis",
-     "ret_pct": -27,
-     "c": -2.06
-    },
-    {
-     "sym": "AMD",
-     "bucket": "semis",
-     "ret_pct": 119.8,
-     "c": 2.06
     },
     {
      "sym": "AAPL",
      "bucket": "rest",
-     "ret_pct": 24.7,
+     "ret_pct": 9.5,
+     "c": 0.61
+    },
+    {
+     "sym": "META",
+     "bucket": "spenders",
+     "ret_pct": 20,
+     "c": 0.56
+    },
+    {
+     "sym": "PANW",
+     "bucket": "rest",
+     "ret_pct": 48.2,
+     "c": 0.55
+    },
+    {
+     "sym": "AMZN",
+     "bucket": "spenders",
+     "ret_pct": 11.3,
+     "c": 0.42
+    },
+    {
+     "sym": "AMD",
+     "bucket": "semis",
+     "ret_pct": -10.4,
+     "c": -0.37
+    },
+    {
+     "sym": "CSCO",
+     "bucket": "rest",
+     "ret_pct": 20.2,
+     "c": 0.37
+    },
+    {
+     "sym": "CRWD",
+     "bucket": "rest",
+     "ret_pct": 39.4,
+     "c": 0.31
+    },
+    {
+     "sym": "AVGO",
+     "bucket": "semis",
+     "ret_pct": 8.1,
+     "c": 0.3
+    },
+    {
+     "sym": "WMT",
+     "bucket": "rest",
+     "ret_pct": 10.7,
+     "c": 0.27
+    },
+    {
+     "sym": "NFLX",
+     "bucket": "rest",
+     "ret_pct": -19.7,
+     "c": -0.26
+    },
+    {
+     "sym": "COST",
+     "bucket": "rest",
+     "ret_pct": 13.9,
+     "c": 0.23
+    },
+    {
+     "sym": "AMGN",
+     "bucket": "rest",
+     "ret_pct": 27.1,
+     "c": 0.22
+    },
+    {
+     "sym": "SPCX",
+     "bucket": "rest",
+     "ret_pct": -6,
+     "c": -0.21
+    },
+    {
+     "sym": "LIN",
+     "bucket": "rest",
+     "ret_pct": -8.1,
+     "c": -0.08
+    },
+    {
+     "sym": "TXN",
+     "bucket": "semis",
+     "ret_pct": -2.5,
+     "c": -0.03
+    },
+    {
+     "sym": "TSLA",
+     "bucket": "rest",
+     "ret_pct": -0.6,
+     "c": -0.02
+    }
+   ],
+   "other": -4.73,
+   "buckets": {
+    "semis": -6.05,
+    "spenders": 0.41,
+    "rest": -1.13
+   },
+   "share_pct": 83,
+   "from": "2026-07-02"
+  },
+  "1Y": {
+   "qqq_pct": 8.4,
+   "rows": [
+    {
+     "sym": "NVDA",
+     "bucket": "semis",
+     "ret_pct": -27.5,
+     "c": -2.1
+    },
+    {
+     "sym": "MU",
+     "bucket": "semis",
+     "ret_pct": 139,
+     "c": 2.06
+    },
+    {
+     "sym": "AMD",
+     "bucket": "semis",
+     "ret_pct": 116.6,
+     "c": 2.01
+    },
+    {
+     "sym": "AAPL",
+     "bucket": "rest",
+     "ret_pct": 24.5,
      "c": 1.61
     },
     {
      "sym": "PANW",
      "bucket": "rest",
-     "ret_pct": 179.3,
-     "c": 1.24
-    },
-    {
-     "sym": "ANT",
-     "bucket": "rest",
-     "ret_pct": 57.7,
-     "c": 1.15
+     "ret_pct": 180.1,
+     "c": 1.27
     },
     {
      "sym": "CSCO",
      "bucket": "rest",
-     "ret_pct": 80.1,
-     "c": 1.09
+     "ret_pct": 77.8,
+     "c": 1.11
+    },
+    {
+     "sym": "ANT",
+     "bucket": "rest",
+     "ret_pct": 47.3,
+     "c": 0.99
     },
     {
      "sym": "CRWD",
      "bucket": "rest",
-     "ret_pct": 129.2,
-     "c": 0.71
+     "ret_pct": 130.8,
+     "c": 0.73
     },
     {
      "sym": "AMZN",
      "bucket": "spenders",
-     "ret_pct": 16.8,
-     "c": 0.69
-    },
-    {
-     "sym": "TSLA",
-     "bucket": "rest",
-     "ret_pct": -15,
-     "c": -0.66
+     "ret_pct": 17,
+     "c": 0.7
     },
     {
      "sym": "NFLX",
      "bucket": "rest",
      "ret_pct": -33.5,
-     "c": -0.63
+     "c": -0.62
+    },
+    {
+     "sym": "TSLA",
+     "bucket": "rest",
+     "ret_pct": -13,
+     "c": -0.56
     },
     {
      "sym": "AVGO",
      "bucket": "semis",
-     "ret_pct": 13.3,
-     "c": 0.55
+     "ret_pct": 13,
+     "c": 0.54
     },
     {
      "sym": "TXN",
@@ -541,38 +541,38 @@
     {
      "sym": "INTC",
      "bucket": "semis",
-     "ret_pct": 52.1,
-     "c": 0.5
+     "ret_pct": 49.9,
+     "c": 0.48
     },
     {
      "sym": "COST",
      "bucket": "rest",
-     "ret_pct": 25.7,
-     "c": 0.45
+     "ret_pct": 26.1,
+     "c": 0.46
     },
     {
      "sym": "AMGN",
      "bucket": "rest",
-     "ret_pct": 47.7,
+     "ret_pct": 47.4,
      "c": 0.39
+    },
+    {
+     "sym": "PLTR",
+     "bucket": "rest",
+     "ret_pct": 18.9,
+     "c": 0.36
     },
     {
      "sym": "WMT",
      "bucket": "rest",
-     "ret_pct": 11.3,
-     "c": 0.33
+     "ret_pct": 11.6,
+     "c": 0.34
     },
     {
      "sym": "GOOG",
      "bucket": "spenders",
      "ret_pct": -11.4,
      "c": -0.33
-    },
-    {
-     "sym": "PLTR",
-     "bucket": "rest",
-     "ret_pct": 16.9,
-     "c": 0.33
     },
     {
      "sym": "GOOGL",
@@ -583,619 +583,591 @@
     {
      "sym": "MSFT",
      "bucket": "spenders",
-     "ret_pct": -4.8,
-     "c": -0.28
-    },
-    {
-     "sym": "SPCX",
-     "bucket": "rest",
-     "ret_pct": -6.7,
-     "c": -0.28
+     "ret_pct": -4.6,
+     "c": -0.27
     },
     {
      "sym": "META",
      "bucket": "spenders",
-     "ret_pct": 5.9,
-     "c": 0.22
+     "ret_pct": 6.2,
+     "c": 0.23
+    },
+    {
+     "sym": "SPCX",
+     "bucket": "rest",
+     "ret_pct": -5.4,
+     "c": -0.22
     },
     {
      "sym": "LIN",
      "bucket": "rest",
-     "ret_pct": 19.7,
+     "ret_pct": 18.6,
      "c": 0.18
     },
     {
      "sym": "AMAT",
      "bucket": "semis",
-     "ret_pct": 12.3,
+     "ret_pct": 11.7,
      "c": 0.12
     }
    ],
-   "other": -1.22,
+   "other": -1.27,
    "buckets": {
-    "semis": 3.83,
-    "spenders": -0.01,
-    "rest": 4.69
+    "semis": 3.62,
+    "spenders": 0.02,
+    "rest": 4.77
    },
-   "share_pct": 45,
-   "from": "2025-12-30"
+   "share_pct": 43,
+   "from": "2025-12-31"
   }
  },
  "rebased": {
   "qqq": [
    {
-    "t": "2026-07-01",
+    "t": "2026-07-02",
     "v": 100
    },
    {
-    "t": "2026-07-07",
-    "v": 97.8
-   },
-   {
-    "t": "2026-07-10",
-    "v": 100
-   },
-   {
-    "t": "2026-07-16",
-    "v": 97.3
-   },
-   {
-    "t": "2026-07-21",
-    "v": 97.8
-   },
-   {
-    "t": "2026-07-24",
-    "v": 94.4
-   },
-   {
-    "t": "2026-07-29",
-    "v": 91.3
-   },
-   {
-    "t": "2026-08-04",
+    "t": "2026-07-08",
     "v": 99.8
    },
    {
-    "t": "2026-08-07",
-    "v": 99.7
+    "t": "2026-07-13",
+    "v": 99.9
    },
    {
-    "t": "2026-08-12",
-    "v": 99.8
+    "t": "2026-07-17",
+    "v": 97.6
    },
    {
-    "t": "2026-08-17",
-    "v": 100.6
-   },
-   {
-    "t": "2026-08-21",
-    "v": 98.4
-   },
-   {
-    "t": "2026-08-26",
-    "v": 98.1
-   },
-   {
-    "t": "2026-08-31",
-    "v": 98.8
-   },
-   {
-    "t": "2026-09-03",
+    "t": "2026-07-22",
     "v": 99
    },
    {
-    "t": "2026-09-09",
-    "v": 98.8
+    "t": "2026-07-27",
+    "v": 95.7
    },
    {
-    "t": "2026-09-15",
-    "v": 97.2
+    "t": "2026-07-30",
+    "v": 95.9
    },
    {
-    "t": "2026-09-18",
+    "t": "2026-08-05",
+    "v": 100.7
+   },
+   {
+    "t": "2026-08-10",
+    "v": 101.2
+   },
+   {
+    "t": "2026-08-13",
+    "v": 102.7
+   },
+   {
+    "t": "2026-08-18",
+    "v": 100.7
+   },
+   {
+    "t": "2026-08-24",
+    "v": 99.1
+   },
+   {
+    "t": "2026-08-27",
+    "v": 101.2
+   },
+   {
+    "t": "2026-09-01",
+    "v": 99.3
+   },
+   {
+    "t": "2026-09-04",
+    "v": 100.9
+   },
+   {
+    "t": "2026-09-10",
     "v": 99.5
    },
    {
-    "t": "2026-09-23",
-    "v": 102.3
+    "t": "2026-09-16",
+    "v": 98.9
    },
    {
-    "t": "2026-09-28",
-    "v": 101.7
+    "t": "2026-09-21",
+    "v": 104.2
    },
    {
-    "t": "2026-10-02",
-    "v": 103.5
+    "t": "2026-09-24",
+    "v": 104.1
    },
    {
-    "t": "2026-10-07",
-    "v": 104.6
+    "t": "2026-09-29",
+    "v": 103.7
    },
    {
-    "t": "2026-10-12",
-    "v": 103
+    "t": "2026-10-05",
+    "v": 106.2
    },
    {
-    "t": "2026-10-15",
-    "v": 100.5
+    "t": "2026-10-08",
+    "v": 105
    },
    {
-    "t": "2026-10-21",
-    "v": 100.1
+    "t": "2026-10-13",
+    "v": 104.5
    },
    {
-    "t": "2026-10-26",
-    "v": 98.3
+    "t": "2026-10-16",
+    "v": 99.7
    },
    {
-    "t": "2026-10-29",
-    "v": 98.7
+    "t": "2026-10-22",
+    "v": 99
    },
    {
-    "t": "2026-11-03",
-    "v": 94.6
+    "t": "2026-10-27",
+    "v": 101.3
    },
    {
-    "t": "2026-11-06",
-    "v": 90.6
+    "t": "2026-10-30",
+    "v": 97
    },
    {
-    "t": "2026-11-12",
-    "v": 95
+    "t": "2026-11-04",
+    "v": 97.2
    },
    {
-    "t": "2026-11-17",
-    "v": 90.7
+    "t": "2026-11-09",
+    "v": 95.4
    },
    {
-    "t": "2026-11-20",
-    "v": 84
+    "t": "2026-11-13",
+    "v": 95.5
    },
    {
-    "t": "2026-11-25",
-    "v": 87.5
+    "t": "2026-11-18",
+    "v": 92.6
    },
    {
-    "t": "2026-12-02",
-    "v": 92
+    "t": "2026-11-23",
+    "v": 91.5
    },
    {
-    "t": "2026-12-07",
-    "v": 88.9
+    "t": "2026-11-27",
+    "v": 91.4
    },
    {
-    "t": "2026-12-10",
-    "v": 87.3
+    "t": "2026-12-03",
+    "v": 94.4
    },
    {
-    "t": "2026-12-15",
-    "v": 86.5
+    "t": "2026-12-08",
+    "v": 91.3
    },
    {
-    "t": "2026-12-21",
-    "v": 93.8
+    "t": "2026-12-11",
+    "v": 90
    },
    {
-    "t": "2026-12-24",
-    "v": 94.1
+    "t": "2026-12-16",
+    "v": 89.8
    },
    {
-    "t": "2026-12-30",
-    "v": 92.5
+    "t": "2026-12-22",
+    "v": 94.2
+   },
+   {
+    "t": "2026-12-28",
+    "v": 95.5
+   },
+   {
+    "t": "2026-12-31",
+    "v": 93.2
    }
   ],
   "sox": [
    {
-    "t": "2026-07-01",
+    "t": "2026-07-02",
     "v": 100
    },
    {
-    "t": "2026-07-07",
-    "v": 92.1
+    "t": "2026-07-08",
+    "v": 99.6
    },
    {
-    "t": "2026-07-10",
-    "v": 97.1
-   },
-   {
-    "t": "2026-07-16",
-    "v": 88.9
-   },
-   {
-    "t": "2026-07-21",
-    "v": 92.5
-   },
-   {
-    "t": "2026-07-24",
-    "v": 88.5
-   },
-   {
-    "t": "2026-07-29",
-    "v": 78.2
-   },
-   {
-    "t": "2026-08-04",
-    "v": 91.2
-   },
-   {
-    "t": "2026-08-07",
-    "v": 92.5
-   },
-   {
-    "t": "2026-08-12",
-    "v": 92.9
-   },
-   {
-    "t": "2026-08-17",
-    "v": 94.5
-   },
-   {
-    "t": "2026-08-21",
-    "v": 87.9
-   },
-   {
-    "t": "2026-08-26",
-    "v": 87
-   },
-   {
-    "t": "2026-08-31",
-    "v": 86.4
-   },
-   {
-    "t": "2026-09-03",
-    "v": 85
-   },
-   {
-    "t": "2026-09-09",
-    "v": 89.4
-   },
-   {
-    "t": "2026-09-15",
-    "v": 83.7
-   },
-   {
-    "t": "2026-09-18",
-    "v": 89.3
-   },
-   {
-    "t": "2026-09-23",
-    "v": 93.9
-   },
-   {
-    "t": "2026-09-28",
-    "v": 93.3
-   },
-   {
-    "t": "2026-10-02",
-    "v": 98.4
-   },
-   {
-    "t": "2026-10-07",
+    "t": "2026-07-13",
     "v": 97.8
    },
    {
-    "t": "2026-10-12",
-    "v": 91.6
+    "t": "2026-07-17",
+    "v": 92.5
    },
    {
-    "t": "2026-10-15",
-    "v": 86.7
+    "t": "2026-07-22",
+    "v": 98.3
    },
    {
-    "t": "2026-10-21",
-    "v": 86.2
+    "t": "2026-07-27",
+    "v": 91.5
    },
    {
-    "t": "2026-10-26",
-    "v": 83
+    "t": "2026-07-30",
+    "v": 89.5
    },
    {
-    "t": "2026-10-29",
-    "v": 86.3
+    "t": "2026-08-05",
+    "v": 95.1
    },
    {
-    "t": "2026-11-03",
-    "v": 79.4
+    "t": "2026-08-10",
+    "v": 95
    },
    {
-    "t": "2026-11-06",
-    "v": 70.3
+    "t": "2026-08-13",
+    "v": 98.7
    },
    {
-    "t": "2026-11-12",
-    "v": 78.7
+    "t": "2026-08-18",
+    "v": 95
    },
    {
-    "t": "2026-11-17",
-    "v": 72.2
+    "t": "2026-08-24",
+    "v": 90.5
    },
    {
-    "t": "2026-11-20",
-    "v": 63
+    "t": "2026-08-27",
+    "v": 94.1
    },
    {
-    "t": "2026-11-25",
-    "v": 65.7
+    "t": "2026-09-01",
+    "v": 89.4
    },
    {
-    "t": "2026-12-02",
-    "v": 72.1
+    "t": "2026-09-04",
+    "v": 92.9
    },
    {
-    "t": "2026-12-07",
-    "v": 67.3
+    "t": "2026-09-10",
+    "v": 92
    },
    {
-    "t": "2026-12-10",
-    "v": 65.9
+    "t": "2026-09-16",
+    "v": 89.1
    },
    {
-    "t": "2026-12-15",
-    "v": 66.2
+    "t": "2026-09-21",
+    "v": 98.5
    },
    {
-    "t": "2026-12-21",
-    "v": 75.8
+    "t": "2026-09-24",
+    "v": 98.9
    },
    {
-    "t": "2026-12-24",
-    "v": 73
+    "t": "2026-09-29",
+    "v": 100
    },
    {
-    "t": "2026-12-30",
-    "v": 71
+    "t": "2026-10-05",
+    "v": 104.3
+   },
+   {
+    "t": "2026-10-08",
+    "v": 100
+   },
+   {
+    "t": "2026-10-13",
+    "v": 96.7
+   },
+   {
+    "t": "2026-10-16",
+    "v": 88.2
+   },
+   {
+    "t": "2026-10-22",
+    "v": 85
+   },
+   {
+    "t": "2026-10-27",
+    "v": 90.9
+   },
+   {
+    "t": "2026-10-30",
+    "v": 84.7
+   },
+   {
+    "t": "2026-11-04",
+    "v": 81.3
+   },
+   {
+    "t": "2026-11-09",
+    "v": 79.5
+   },
+   {
+    "t": "2026-11-13",
+    "v": 80.4
+   },
+   {
+    "t": "2026-11-18",
+    "v": 76.5
+   },
+   {
+    "t": "2026-11-23",
+    "v": 75.9
+   },
+   {
+    "t": "2026-11-27",
+    "v": 72.8
+   },
+   {
+    "t": "2026-12-03",
+    "v": 79.2
+   },
+   {
+    "t": "2026-12-08",
+    "v": 70.8
+   },
+   {
+    "t": "2026-12-11",
+    "v": 72.6
+   },
+   {
+    "t": "2026-12-16",
+    "v": 74.2
+   },
+   {
+    "t": "2026-12-22",
+    "v": 76.5
+   },
+   {
+    "t": "2026-12-28",
+    "v": 77.8
+   },
+   {
+    "t": "2026-12-31",
+    "v": 73.9
    }
   ],
   "qqqe": [
    {
-    "t": "2026-07-01",
+    "t": "2026-07-02",
     "v": 100
    },
    {
-    "t": "2026-07-07",
-    "v": 98.6
+    "t": "2026-07-08",
+    "v": 99.1
    },
    {
-    "t": "2026-07-10",
-    "v": 99.6
-   },
-   {
-    "t": "2026-07-16",
-    "v": 97.8
-   },
-   {
-    "t": "2026-07-21",
-    "v": 97.5
-   },
-   {
-    "t": "2026-07-24",
-    "v": 95.3
-   },
-   {
-    "t": "2026-07-29",
-    "v": 95.4
-   },
-   {
-    "t": "2026-08-04",
-    "v": 100.7
-   },
-   {
-    "t": "2026-08-07",
-    "v": 100.7
-   },
-   {
-    "t": "2026-08-12",
-    "v": 101.7
-   },
-   {
-    "t": "2026-08-17",
-    "v": 102.4
-   },
-   {
-    "t": "2026-08-21",
-    "v": 101.4
-   },
-   {
-    "t": "2026-08-26",
-    "v": 101
-   },
-   {
-    "t": "2026-08-31",
-    "v": 100.7
-   },
-   {
-    "t": "2026-09-03",
-    "v": 99.9
-   },
-   {
-    "t": "2026-09-09",
-    "v": 98.1
-   },
-   {
-    "t": "2026-09-15",
-    "v": 96.4
-   },
-   {
-    "t": "2026-09-18",
-    "v": 97.3
-   },
-   {
-    "t": "2026-09-23",
-    "v": 100
-   },
-   {
-    "t": "2026-09-28",
+    "t": "2026-07-13",
     "v": 99.2
    },
    {
-    "t": "2026-10-02",
-    "v": 100.4
+    "t": "2026-07-17",
+    "v": 97.2
    },
    {
-    "t": "2026-10-07",
-    "v": 100.8
-   },
-   {
-    "t": "2026-10-12",
-    "v": 100
-   },
-   {
-    "t": "2026-10-15",
-    "v": 98.9
-   },
-   {
-    "t": "2026-10-21",
-    "v": 98.7
-   },
-   {
-    "t": "2026-10-26",
+    "t": "2026-07-22",
     "v": 97.6
    },
    {
-    "t": "2026-10-29",
-    "v": 98.6
+    "t": "2026-07-27",
+    "v": 96.8
    },
    {
-    "t": "2026-11-03",
-    "v": 95.9
+    "t": "2026-07-30",
+    "v": 97.2
    },
    {
-    "t": "2026-11-06",
-    "v": 92.6
+    "t": "2026-08-05",
+    "v": 100.8
    },
    {
-    "t": "2026-11-12",
+    "t": "2026-08-10",
+    "v": 101.7
+   },
+   {
+    "t": "2026-08-13",
+    "v": 103.8
+   },
+   {
+    "t": "2026-08-18",
+    "v": 102
+   },
+   {
+    "t": "2026-08-24",
+    "v": 101.6
+   },
+   {
+    "t": "2026-08-27",
+    "v": 102.7
+   },
+   {
+    "t": "2026-09-01",
+    "v": 99.8
+   },
+   {
+    "t": "2026-09-04",
+    "v": 100.5
+   },
+   {
+    "t": "2026-09-10",
+    "v": 97.9
+   },
+   {
+    "t": "2026-09-16",
+    "v": 97.1
+   },
+   {
+    "t": "2026-09-21",
+    "v": 100.4
+   },
+   {
+    "t": "2026-09-24",
+    "v": 100.5
+   },
+   {
+    "t": "2026-09-29",
+    "v": 100.3
+   },
+   {
+    "t": "2026-10-05",
+    "v": 101.9
+   },
+   {
+    "t": "2026-10-08",
+    "v": 100.9
+   },
+   {
+    "t": "2026-10-13",
+    "v": 100.4
+   },
+   {
+    "t": "2026-10-16",
+    "v": 97.6
+   },
+   {
+    "t": "2026-10-22",
+    "v": 98
+   },
+   {
+    "t": "2026-10-27",
+    "v": 99.4
+   },
+   {
+    "t": "2026-10-30",
+    "v": 96.9
+   },
+   {
+    "t": "2026-11-04",
+    "v": 97.8
+   },
+   {
+    "t": "2026-11-09",
+    "v": 96.3
+   },
+   {
+    "t": "2026-11-13",
+    "v": 96.5
+   },
+   {
+    "t": "2026-11-18",
+    "v": 93.4
+   },
+   {
+    "t": "2026-11-23",
+    "v": 92.2
+   },
+   {
+    "t": "2026-11-27",
+    "v": 93.8
+   },
+   {
+    "t": "2026-12-03",
+    "v": 96.2
+   },
+   {
+    "t": "2026-12-08",
+    "v": 94.3
+   },
+   {
+    "t": "2026-12-11",
+    "v": 92.5
+   },
+   {
+    "t": "2026-12-16",
+    "v": 92
+   },
+   {
+    "t": "2026-12-22",
+    "v": 95.2
+   },
+   {
+    "t": "2026-12-28",
     "v": 96.4
    },
    {
-    "t": "2026-11-17",
-    "v": 92.6
-   },
-   {
-    "t": "2026-11-20",
-    "v": 87.2
-   },
-   {
-    "t": "2026-11-25",
-    "v": 90.8
-   },
-   {
-    "t": "2026-12-02",
-    "v": 94.9
-   },
-   {
-    "t": "2026-12-07",
-    "v": 92.8
-   },
-   {
-    "t": "2026-12-10",
-    "v": 91.2
-   },
-   {
-    "t": "2026-12-15",
-    "v": 89.8
-   },
-   {
-    "t": "2026-12-21",
-    "v": 95.7
-   },
-   {
-    "t": "2026-12-24",
-    "v": 95.8
-   },
-   {
-    "t": "2026-12-30",
-    "v": 94.4
+    "t": "2026-12-31",
+    "v": 94.3
    }
   ]
  },
- "gap_pts": -2,
+ "gap_pts": -1,
  "drawdown": {
   "qqq": {
-   "now_pct": -11.8,
+   "now_pct": -12.6,
    "max_pct": -19.9,
-   "days_since_high": 85
+   "days_since_high": 86
   },
   "sox": {
-   "now_pct": -35.2,
+   "now_pct": -36.3,
    "max_pct": -42.5,
-   "days_since_high": 191
+   "days_since_high": 192
   }
  },
  "stats": {
-  "semis_weight_pct": 19.9,
-  "nvda_weight_pct": 5.14,
-  "top10_weight_pct": 44.1,
-  "top25_weight_pct": 71.2
+  "semis_weight_pct": 19.7,
+  "nvda_weight_pct": 5.11,
+  "top10_weight_pct": 43.9,
+  "top25_weight_pct": 71.1
  },
  "rates": {
-  "level": 5.06,
-  "change_bp_1m": 13
+  "level": 5.2,
+  "change_bp_1m": 28
  },
  "news": [
   {
-   "text": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
-   "outlet": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYUV1UVNwdndmTDdWQWpPZk1hSl92YmNPQVl0S2tiY19WTl9DZ3kxUnAzVTZIMVV1NzdfTzZaMGk3bmZad0ZLdXZUbmxBR2xZZDdUZVQ0eTA2Q1BtalRFNWZjbk13Yklkb1l6MTFobWJCV3Q1UDlVbExmTExDalF2UWVfSUNONWJ5VldEbDhLLWFGWDVMNjc5bXVfSEdJY2JfYU5xM3lSQnZmeXh4ZGRncThxbXpfa1AxSmgzMzNMRjV0aUNERkNGLUFVc20yQW16VGdINnNET0R2SHh2VEZKVnlLNHFGaTBxS3c?oc=5",
-   "date": "2026-12-30T20:00:02.000Z",
-   "cluster_size": 5,
-   "cluster_id": "prediction-$10-000-investment-nvidia-right",
-   "first": {
-    "outlet": "The Motley Fool",
-    "date": "2026-12-30T01:12:00.000Z"
-   },
-   "also": [
-    {
-     "outlet": "The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObU9Kb000NTZYRk5US2FPYkhsaG5ocWdzal9sNVRkdVNnamkxQm82dUpCRlVTWk9Pekh1ZkpDZXdtczR5NWJtbkZlR0xYT1MyT1lxTDJta0ZLUWF5QWFVSUVRLWtOX3hSMjdlbE5PN2xuTkVjdEhnUi1FMzlRdWtDQWRCeE8tUUlHWEdXVHN2NzlFT2k3RzF3eFNNN3pfM25BTkd4dGpoNlFOdDlGZUpKMWxhNFJQbUFkSFNURWxTLUZDWUZMWlVrMk1DbEpjbnU1UlRESW42bjBvd3NyQ2wwbE80eGtGVE85VThoVV9qejB3Zw?oc=5",
-     "date": "2026-12-30T01:12:00.000Z"
-    },
-    {
-     "outlet": "The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVExzcUVFMGV2OVEzLXI1QXpaeUU0ZXZNTEdteWR3SWxWVHdiYWZqS2U5ZXIzcW9zU0NRZXdJbGwwLXNGMnd2bDdIQ0xwWEQwS05fVE01QTBDUFhROEo2ZjkwMS1GZnpaVkd3VDdEeWRmR0pjbFhUNlJBUjZwTERLRlpGSGp0Z1FuMEJFZDdKOVlaZGk1QWRBX214bVgwYVVMLWtZSU15YTl5SXE5UWhNY1FrdEE2bFRTNWJwcnhqc1hVWkdHeEhMUS1Qaw?oc=5",
-     "date": "2026-12-30T06:00:02.000Z"
-    },
-    {
-     "outlet": "Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNclkxeGd3bWJuUWNqRDRnS090elF6TU53T01ENEotWXE5dF9YREw0ajhYMDYzdEpwSkE4Z1A5T01vdFBIbl9qcVY4Rm5VbDdOUFV3N1FxMUJETHgxVElfSmRYY1VUNnpodi1QOHJSTUtiT2gwb3FESGxQZzYyVG5nOXZTTmtWN2h0a3c?oc=5",
-     "date": "2026-12-30T13:03:00.000Z"
-    },
-    {
-     "outlet": "The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLTBmNnNkM0Fhd0hkalNYZmNfMkZSWi03X3l2RF81RHVIRlV2SW9HVG9DdFNENHJHbTdqbjZxdzNxZG11X0hSVk9obFBKcndIbHVYUTJPUnB3aHpIa0xMWk00a2dNMFRjZGhaNDhpNzVfQnJneHJVQm1uNkFETFBpX25zcFR4WWxtZWtMNVVYQzluMUJxUVhuUE55V2R0ZHZTU1F4djEzUTNDMllFMHJUd3hFUENXWTlDazBNdUZRNVQyTEpWZDdzaWp1Y3BmdjRaWGMwN2ppaExlZ1BEMUkwQ2s4Uno?oc=5",
-     "date": "2026-12-30T16:15:01.000Z"
-    }
-   ]
+   "text": "Former Eugene Hynix plant purchased by semiconductor company",
+   "outlet": "NPR for Oregonians",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUlJei1abTVFWlJnLTE2dl9pcU1idVBIcHVLaWpQS2lvTDhSM2sxTkg5LVE1alc3Yjd3Wk9vR0RkbjRCZlU3VVlBNjNOSXpRdUhWQUI0d1pfOFczdkpwRDlTejRWTVhFYVFNcnBZQTZyTkJ6UE1iZXpqUDdpczhRUG8zOTJ2RktpSS1sMWxoZ0VaWU9mU1RiLU1zYnhCT2ZVaFAyZmVwWHV1Q1BJd2c?oc=5",
+   "date": "2026-12-31T19:44:00.000Z"
   },
   {
-   "text": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
-   "outlet": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43ZU1GdTVNdExZTjVDbkEycndxTEtJamR2T3l5UnhSNWY2V1VoTFdOZkdSMUhUaE1WbXo2b25SZlo2TWZMUlJxaEpKZDBFQzRNdThHLUFhYlRURldaRDIzTEo4VUhGZk4xR1lOWHFIMTg5NXJmOENVTXVmaW5HUQ?oc=5",
-   "date": "2026-12-30T19:42:39.000Z"
-  },
-  {
-   "text": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
-   "outlet": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeHM1eHVKSjhpLWtFM1J4U1JYd2dSeXZZNGhOSUxoUDhXTHFMejFOTjkwbHlLTS1DYmlvZ2RrV0QxTTZ2NE5zN2UzdnAyNU5XMVJfZWZEdXY4N0p4MlFUTTkxaG11NFZRTjFWN3U2aEQ0SXFkZWV2YWVnSnZuNDVtVkcyV1lfdWZNSnpMUXVQMFNEVFYwUDFKdl9EYmNRU3BSNE15Sk5kbThOR2VkODBObFN6TEV1SnowNWJENE9XbkZqdXZEWWJz?oc=5",
-   "date": "2026-12-30T19:22:00.000Z"
-  },
-  {
-   "text": "Nvidia (NVDA) Rose $39.52 a Share When Jensen Huang Returned as CEO, Then Gave Back $30.12",
+   "text": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era",
    "outlet": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjQ0QXNIUzBpbnVLc0pwaEp3blowUGF0RmJCTEkwalJQb0RiOHk1cVNMSXNEZkxrWnhPVzBJVXRYZXp0UWM4UVA0UVNHMUc3NTM3N29INDc0NENERmlrWE1OdHp2ZE54dFJlTi01T2hCMWItalNrQl9FX2RLWTFWRTdtUDBoU09vdEV4T0JtU2U?oc=5",
-   "date": "2026-12-30T19:00:36.000Z"
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORUR6YW1GcGw1ZTEzOEZtNWxaZHU3cTRYT3kxOVN4WGhxY2F4dVJmZFVFNUFSdjh1WFFsNUY1MHlaRDI3ZDlTRjZPaW5SNWtaNHZnVTB0UmQ0dXNXOE9jSDRKQXRqNXdoS29RQ0V5Zk8tdEdPYklFT0dUYnR0ZF9Tek94eVkxSXZFMmkxZ195XzdaZ2NfWkJSdw?oc=5",
+   "date": "2026-12-31T17:30:02.000Z"
   },
   {
-   "text": "Stocks Turn Lower Amid Chipmaker Weakness",
+   "text": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
    "outlet": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10ektFdDRHQmRRZ0ZwUWZtU3JfZERmeFFOc0RkOXhOdEhWUHhzMmEzTFRUeUZFb09DbjR3MkM1V3hJRE44blhrN2d6SnJQRlRGdlJqVlY3bnBDRlJwZlRuSERVOEtmU1dlRmFzN1RvejFiUWFMY1A2VXdrNzAwZw?oc=5",
-   "date": "2026-12-30T18:08:00.000Z"
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXFHaFZQMEFqTVg2WDRnek9mdzhkOTVzVlI0cVludG9WNzh5S2hrTjFsMXFLeVBYcnBEd3lVeTFnUnhOUFlXSjEySzlOTi1qN1RQNWlUVmFSMzJjWW1WVV90cmlFNUNudEpPR0dxWTVNMEd6TXRwZkQ1SlRkd1pJLWU3RW5XbVBCNXRZY0c3SjdoT1FnbDIwUA?oc=5",
+   "date": "2026-12-31T17:05:00.000Z"
   },
   {
-   "text": "Nvidia’s Role as AI Banker Faces a Test in 2027",
-   "outlet": "Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfZlBQWWpBQ3JpZE81VEM5UEF6UHRPb2xZWV9VT3NSdEFBV05leFEteC0zUURaUmE0RUp1dWdrOWh6Rk1PNjMtYk1pMDBuNDEwZU5KNlh4cU5CZTdUdml5d1BzV2xEbDdSRGk2UmgzX05oQmVjNnYxc21RQzN4dw?oc=5",
-   "date": "2026-12-30T16:17:38.000Z"
+   "text": "Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands",
+   "outlet": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEdzVzZBcy12TzNpdzFCQVcyQ0pBakJFREJrUS1Yd0JpdVBSWHZYd3FyQXhLc3MzZFVBaVV5cTROdHRXRTN3NDd1WTVCUHQyOVl0RWJWcU5ubWQyWUNMSjNYS1Y2TlNldTFPTFJBQkducDBrRnA2TnhMQ3hTQk5SRW1wVER1Q3djNk4zeWlvYjVBQk1LMjhyajFGYmx2OXFr?oc=5",
+   "date": "2026-12-31T16:30:52.000Z"
+  },
+  {
+   "text": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
+   "outlet": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOEpKZkY2UmxTNzRpWGptdHpsOVlqcGxneWtTeHZWLVFSaTNsSXVMN3VjOEtzYXVTWG1UQl9aa2cwX2g2S0M4aVZNaGtrYVQxMFVuWTl4cDhpVFhQQld0M0c5OE40Rmk3YW9qaTNUaFdva0R3QXUyVl8yU2lrRHJzMTA1dURLVDhqM1hacXJWOEllbUxJa0R2N21BaEZFdlRYbzNfRXhZX2tpQzRKcXV0bE44VHc?oc=5",
+   "date": "2026-12-31T16:22:31.000Z"
+  },
+  {
+   "text": "Is Nvidia Stock a Buy Below $145?",
+   "outlet": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IV1Axa2FhajBCRnZWOHVlaTdOaGZnU1hObFpWYkZ3dlQzY2RmYXdBcDRjYmFBc3drSWVFWkdzS0gxZlpKbmJZeWpyN2RNVUZRYlJXazdoLUVhRmN2WFJuNGNza0dpaW5hVWk0N3U3VXZrWHlVMTNOWWNCUG1ZMzg?oc=5",
+   "date": "2026-12-31T15:30:02.000Z"
   }
  ]
 }
