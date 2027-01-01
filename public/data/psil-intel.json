@@ -1,42 +1,43 @@
 {
-  "updated": "2027-01-01T11:42:10.043Z",
+  "updated": "2027-01-01T19:05:30.225Z",
   "counts": {
     "total": 91,
-    "crit": 3,
-    "warn": 4,
+    "crit": 4,
+    "warn": 2,
     "bySource": {
+      "Gotrade": 1,
+      "Psychiatric Times": 1,
+      "Stocktwits": 3,
       "Stock Traders Daily": 1,
       "Smartkarma": 1,
+      "Yahoo Finance Australia": 1,
+      "Yahoo! Finance Canada": 1,
       "富途牛牛": 1,
       "Kalkine Media": 1,
       "The Clinical Trial Vanguard": 1,
       "Bioengineer.org": 1,
       "Business Insider": 1,
-      "AD HOC NEWS": 1,
-      "Simply Wall St": 6,
+      "Simply Wall St": 4,
       "Reason Magazine": 1,
-      "Yahoo Finance": 3,
+      "Yahoo Finance": 2,
       "HCP Live": 1,
       "Securities.io": 1,
       "The Post Millennial": 1,
       "Medical Daily": 3,
-      "StockInvest.us": 1,
+      "StockInvest.us": 2,
       "scanx.trade": 4,
       "Investing.com Nigeria": 3,
       "Investing.com": 5,
       "Investing.com South Africa": 1,
+      "Investing.com UK": 1,
       "kalkine.com": 5,
       "StockTitan": 9,
       "Dallas Express": 1,
       "kalkine.ca": 1,
       "Kalkine": 1,
       "TradingView": 3,
-      "Quantisnow": 1,
       "JD Supra": 1,
-      "Investing.com India": 1,
-      "Yahoo Finance UK": 1,
       "Nasdaq": 3,
-      "Stocktwits": 1,
       "www.debelegger.nl": 1,
       "TipRanks": 2,
       "WKEF": 1,
@@ -59,7 +60,6 @@
       "Moomoo": 1,
       "Fox News": 1,
       "POLITIS - To the point": 1,
-      "Franklin County Free Press": 1,
       "BioPharma Dive": 1
     },
     "byTier": {
@@ -68,6 +68,53 @@
     }
   },
   "items": [
+    {
+      "id": "cd84a3129651",
+      "time": "2027-01-01T17:15:39.000Z",
+      "source": "Gotrade",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Helus Pharma Inc. Common Stock (HELP) Real-Time Stock Price Today: $7.68",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKWHNiTEdZRHUwOXRVdnZITnVMQkN2QVZ3MXpNMGgtMWNSMnhjN3NTMTJKSEVDZEdSbi12ZDdQSXpMRURJLWJ0aVVuQjNKUExTQjZmVGowcw?oc=5",
+      "tickers": [
+        "HELP"
+      ]
+    },
+    {
+      "id": "28f4e99c4fd6",
+      "time": "2027-01-01T14:09:29.000Z",
+      "source": "Psychiatric Times",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "CRIT",
+      "direction": "BEAR",
+      "impact": "HIGH",
+      "title": "Psychedelics in 2026: FDA Action, Phase 3 Data, and What Comes Next",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRzNkMWx6cWN6VXRWbGViYjB0Y0txZk9fR0RyQUxrY1d1akxMVVNKT3dyVFpuNF9VcW5KTkY2eDBmVEs2NWxjRDZJWFNPLXZQSHZYc3dkUDVHbVRBanN1Nm9VRDk3MWxhWUZuakdxaV8tMlVrcjV0aWVEdnAxR1Q5VDg4UTNyQXh4Qk4wNkdmai1vNXJkR3RMeGVzS0owS0M1eGR6Qw?oc=5",
+      "tickers": []
+    },
+    {
+      "id": "b645ac3d36aa",
+      "time": "2027-01-01T10:20:19.000Z",
+      "source": "Stocktwits",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "BULL",
+      "impact": "LOW",
+      "title": "CMPS Stock Clocks Muted Gains But Analysts Back Psychedelic Drug’s Durability Ahead Of FDA Filing",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMjFhaEsxVWwtTjBVbGVhN3pQdjFoUjNzbEVmcVRraWUxb096N0R5YkpnSnlLcVFqMVRoaXQ1UWkxRHoyemd5RHgxS0RWQlN3MUduR25LSml3Ym4wamVRSkcxRnVxWlNOeGVDWHRrOG8tX2FrRldPckNNazR3MUhlc2NYbHhqdTA4dEdJUElRZ0xVVHExMjNCTV80TmlGVGNLSWwtR1kybUhXQlgtTzEzdll0U2ZpRHV1Uk1JN25fd0poNk1xZmo0Z2lqbnp3S1dIbVRQcVpNT0NCSTNiY241dlhPcldOTWNyTEhhZDFBLVh3QQ?oc=5",
+      "tickers": [
+        "CMPS",
+        "DRUG"
+      ]
+    },
     {
       "id": "150aab0415d0",
       "time": "2027-01-01T09:56:03.000Z",
@@ -97,6 +144,54 @@
       "title": "Compass Pathways plc: Is An Accelerated FDA Review About To Transform Psychedelic Medicine?",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeVFBdnNDMm5YUWY3RDM2SmN3bVcyUU9veEIyMUNPQ0pHdEFFQm5PQ3Q3bWdIMEdnSzFITk5NMnFsX1I3NEt0T1JkYUhFenZMcVlQVDV1VklIekRHLVZKTko1QVNRY0hMZFZ1ZHc5VlFJR3hwMWhqTHZSZm1tWXA1Wjhhblk3UTdSUUJWeC1ZeGtBdG5ZeVdMS3FsTEtmdll4b1J1VHVlaXV0MG14dFFrRWN5aF9XV3J0amJlbU1uMEZWZ3hvUl9iMXA2WlBiX3B0ODBId3c5bzFJcnNWY0tudnpWOUZ4MldpYmJwQg?oc=5",
       "tickers": []
+    },
+    {
+      "id": "3a2c9b4fa130",
+      "time": "2027-01-01T07:40:03.000Z",
+      "source": "Stocktwits",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "CMPS Stock Rallies On Launch-Prep Push Ahead Of FDA Psychedelics Hearing",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY09vTlV0UVRrbzU4VUkwUG9vOXZERkZVSVp4TVM5MXNnUVpoYUdQRlJiTnZkSmdFaEE5a1g2b0xlMFJYZXhCM2RuZ2tfZ2cyYmlRRnFtWWt3TGF2aGdWU2N3RTZ0MFhoMWNucE9RcjIxWk9jRDI3ZFY4dTFyRWpJREQtWllXQ0E0ZnRNTmFzNENESHYzcVZOclZ5YTVpQ3BKZHdWSVd1Mzl1OVFMUk4tQl9JejFNNHFya2lvckE5V2VmMFNyVUVuOEdKU2RzMldCN0E?oc=5",
+      "tickers": [
+        "CMPS"
+      ]
+    },
+    {
+      "id": "216a5e7c3530",
+      "time": "2026-12-31T19:44:47.000Z",
+      "source": "Yahoo Finance Australia",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MTVV0Ykd0RU5Gb0tNb2NaNHVkRXVjVjJ2UTE4Y1UtXzR1UHRJcW9JTTZyZmhnTHMtb0ZPZ0w1OGdIYUdvektpSmR1TXA4X1k0dmc?oc=5",
+      "tickers": [
+        "NBIX"
+      ]
+    },
+    {
+      "id": "281dd1c25ddd",
+      "time": "2026-12-31T18:35:39.000Z",
+      "source": "Yahoo! Finance Canada",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Alkermes plc (ALKS) Options Chain - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaTJCMHpZSHdWRE5tYUdHUmU3N2NsTi1HVGdLblhDYTk1Z2hEQXlNeTluanZwRFRmMnNFQXIxT3phQW1SNUhPUk9Tc0ZpM3BWLVViM0VvYmxKT1A1WktZbmtFRHR4djNwNEVqVjVaOHlDdE9QN0Rna0tnX01CSFM2VmNvODNGdFlGUTk4aW5USERWZw?oc=5",
+      "tickers": [
+        "ALKS"
+      ]
     },
     {
       "id": "fe38aef8b890",
@@ -171,22 +266,6 @@
       "title": "Psychedelic Therapies to Watch in 2027: Psilocybin, LSD and Esketamine Drive a Market Heading to USD 12.40 Billion by 2035",
       "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNSENwYWNwQmdqODltX3NFaEhiVTM0Y0hyc0F2dUR4dklpaWJZTVA0REFkamZSbjdjVzBYLU9UbWp5TmNIeWVlSGtHQ2JmVUowRjg0THBjNGMxOEwyVnBEcW45RlMxS3NYLUI2SEVNS0RMWHd6SC10UjlVLWxnN19PajhFTnQzbmZPbUFGQU5hdWlxMlpyTkc5Z05MbjdFZENPOHlVUVN1X0VrbXU1UFdnTFZjem9tVm1xanVHZU0xSjR5ZDdKRzgzSFlYajhYemFQeS15YWN6STZMSjdQREhSUWNtTklaM0V3MmNSMHdwVkxOTXA0bWhnNmtSLXIzYS1qTFVkbVl4bkNqaEQwMTJsN3JmMWpRczh0anVfUkZUMlVHRWJpRWtV?oc=5",
       "tickers": []
-    },
-    {
-      "id": "2abd857d5abd",
-      "time": "2026-12-31T03:15:02.000Z",
-      "source": "AD HOC NEWS",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "WARN",
-      "direction": "NEUTRAL",
-      "impact": "MED",
-      "title": "Neurocrine Biosciences stock: Phase 2 Alzheimer's trial begins",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbW13TU1GNVNzSXdGb01Gc2JNT0pCNWdtYXgyWENvaHRmMkJsZmQzeUdhOURRQUIwR3VZVGZxV2JOZDBGNXhuNWNNSGVIZEdybnFMUVJXVUFxMkYzWTV4cW1SemI4OFlXSjBYUkhXWF9HcVdOeVBtUFVhUEZZbGJsdm5jVGdKbTFFYlRPZ1FvWU9uNk11RFFyUm8zYXVwd18tOHB3bzJqS1p0UkVkN3dLYVlnYnNXbHdIakdvWWxueVVDUktYYU9j?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
     },
     {
       "id": "1e217fc260ac",
@@ -323,6 +402,22 @@
       ]
     },
     {
+      "id": "efe8f54ea086",
+      "time": "2026-12-30T08:00:00.000Z",
+      "source": "StockInvest.us",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Nrx Pharmaceuticals Stock Price Forecast. Should You Buy NRXP?",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0Si1NUGR2c0ZMVkRGMFFqSUp3QnRtUkdtTkxESVpyU3lIcWNyNkxNOWU1aHFLT2Nfb0VkcEZHLXVYQm14Z3JUNA?oc=5",
+      "tickers": [
+        "NRXP"
+      ]
+    },
+    {
       "id": "9869602b997b",
       "time": "2026-12-30T04:39:03.000Z",
       "source": "scanx.trade",
@@ -366,22 +461,6 @@
       "impact": "LOW",
       "title": "Definium Therapeutics CEO sells $1.1M in common stock",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdlJyRnZtVzM4WEhLUUdnZFBkM082a2draF9VWElTMHMtclR4dndmZXBoMGJwaTJ6dDZzYmFpVUpISlZOQXU0d29WUHlwcVExOGZCLS1fQW9YLXFXc0ltRWxBTDRDclhVa2lVR01yMk1FcUZqamxSZUQyUTZrZUZsTldUNTFuZTFQTW9rUkNoSjMxU3NhdW1hbHVtMk5CQW9kVHkxSENiS2o4MllnZWJURW9zVVBvdWM?oc=5",
-      "tickers": [
-        "DRUG"
-      ]
-    },
-    {
-      "id": "bb3e94d3afe6",
-      "time": "2026-12-29T23:13:31.000Z",
-      "source": "Investing.com",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Definium Therapeutics officer sells $493,032 in common stock",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMXp3MUJrSUh5bjJyZHFiX0JzLWVwZnR6bkM5NTV6eUZWTjJVNWRCQzJya3d5Zmg3VVZ1VWdFSllLYXdoR1dyUmdyaTRRYVU4bkhyQ0l6eXV0aTNmUHhJbFlYb1dmV215aVlSc0thTk9BNnhaU3g0R1hORWdpUW5nM19iNmZTZFJBWVhUYUtkM1dIdDJCbzZER2dkMHBBQ3VxbzZVY2MyZTRWVXRjREpzRjFETVhRR2YteFVBN2RiZTI?oc=5",
       "tickers": [
         "DRUG"
       ]
@@ -446,6 +525,22 @@
       "impact": "LOW",
       "title": "Form 4 Definium Therapeutics Inc: Matthew T. Wiley (Chief Commercial Officer) For: 28 December By Investing.com",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLWhMdnZjYlYzOWNmUzhIbzZNOXgwTHlGSnRoNHAyWTM3bEFxR19QTE1GZ0NSZjBJVjJzaTFFUUtrZkJCV0hXMTF0UzlFMkN2RFctVnh0RlVVa3JfTERKSGtMMnJWQVRUQk9lTERSV0JjWFBOQ0pNd2dsNHlFbTFPQXMtU3dzOWtzQXR1UWFhbnlsSDBfUzlibWwxMDREcFZVQXd2QnZvaGIxYVowdlFvV2lrdzkyX1gwY200NnlNUkxBRmZ6SjA0SnM3cWRWY2l1MzRYWUhhTzQ5MVA0ZzBTMHJfS1Q?oc=5",
+      "tickers": [
+        "DRUG"
+      ]
+    },
+    {
+      "id": "e3f38b0481dc",
+      "time": "2026-12-29T22:46:00.000Z",
+      "source": "Investing.com UK",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Definium Therapeutics officer sells $493,032 in common stock By Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQektLakFvM0pMbFItTENvaHNyb1JtajZ5Y2tJLXZpS3dHdDlOdGYzX2RGNEJRc0NUZzBpUFFCWWFyOEcyMGFxaDhITGpzZHZoU0pVLUgzVmZSamJzSlA0dnVnX0JkLXowUEVXZ3Z4X0xRUGlGYUQwT3V5V1F6X1FrbFdabG9nZkZ3SDdRQ29Rck54eF96dlN1T2JBOWdCakpTVndiNGZINkc3SEo0TnhjbzBqVE96YnV0RnNr?oc=5",
       "tickers": [
         "DRUG"
       ]
@@ -644,22 +739,6 @@
       ]
     },
     {
-      "id": "6779d23711bc",
-      "time": "2026-12-29T15:33:27.000Z",
-      "source": "Quantisnow",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Clearmind Completes Dosing of First Cohort of Alcohol Use Disorder...",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUXBnRHQ1WG01eHZTeXh5VUExZGcybzNBSHB6d3hWWXE3UHlVNjRYOW9zWGhORFBPbzJJVFVCUDZfNjVGZW9nbGcyckRLa3RIbUdVTnRzV0RKRVowQjItaWFKeGhZUmZiRlVnU3h5ZzZySjc0bnZVQklYdzBCYUJxeDVOTjJ1ckppWnUzV1pZd1ZxU09YUzE5Vk1qLUxSMlRzakI1YVM2Y1U4ai1YcWc?oc=5",
-      "tickers": [
-        "CMPS"
-      ]
-    },
-    {
       "id": "b5dfec141a57",
       "time": "2026-12-29T15:07:44.000Z",
       "source": "JD Supra",
@@ -690,9 +769,9 @@
       ]
     },
     {
-      "id": "ee758c5796cf",
-      "time": "2026-12-29T10:28:21.000Z",
-      "source": "Investing.com India",
+      "id": "70c74b083aa4",
+      "time": "2026-12-29T10:33:06.000Z",
+      "source": "Investing.com",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "regulatory",
@@ -700,7 +779,7 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "Oppenheimer reiterates Compass Pathways stock Outperform on FDA NDA acceptance",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZXByS1lxSkE1VTZDR21VV1czMENHZk9IMEFlS3ZIVDhSOUxpY2tYNjA0UERrUTlpMlAyeFhDbGhjblJIR3NOY1llUlpENGNwSVFVVDhVRXlJTWo4eFEwSVZYTWNYZHhBZTFkdHVfaFpoRFZxaG5nMURZR2hTVXJxYUVWZVY3eG9oaDF1TnVWeW14RGVWcGNFM29jT0tyZWhQWjZhNjF1Wi0wYlVmQ1JPS21QOVdadjQ4T25lZVBMSmZuaXllNTZ3TXdFTmZKLS1TemFabEhn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWDVBbTJ5cnpObTBieENrSkpjZlRxa1FVTWhaWGJHSXJOakgzYmJCYktkT3BPSkxJQm9OZjBHbHdDTXhQYmw4Qk9ZRWxOWTg1d3RKa2FfVGJEdDIwcURrTWVMWU9INTBWb3kyOG9takZFakRmSFZXaXd5c3A0Rkc5dy1Nb01pMXFGU0tTZTdPT1A2NmJ5YzRLS0hvX0JPRElSTUdUZ0JXYkIwRXNJVzZQTjhmQWtibnBwWUprR3JRaWVCX08tRTZ3dkhIUGNXR3RnbFRsRA?oc=5",
       "tickers": [
         "CMPS"
       ]
@@ -719,22 +798,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORV9GY2JUT1JtOE93Mzc1cTJ1Ui14MUJMR3lEWDczaDFUZHZSNVg4YkttWUZPUlpMdGxlNm1Fb2hkRFFLR0dKVHk1MkJIX1RwcWdjdnlzcGNDeXVuaTN4bWxPQWl6V2toWUZUZ1NkM3JvVExfQWlIamZxLWFKWFhlTHhPa2R0b1FpNVVhRUNlMXZIbTE0UHdIcWpRSzIwOXBjWjNQU051OEJQVHppdW0wd0M4eEwwbFIzd0lj?oc=5",
       "tickers": [
         "DRUG"
-      ]
-    },
-    {
-      "id": "b6b99bae2773",
-      "time": "2026-12-29T07:04:50.000Z",
-      "source": "Yahoo Finance UK",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pWnpwRjd5TWJIV01HVThNUmszQXZQU1B0aFBWdWZHcm1nNW9qSWx1VkRLT1o3SU1ld2JWUTBCSEdHbkxUZ2s1eUZjdkJPamZKY3c?oc=5",
-      "tickers": [
-        "NBIX"
       ]
     },
     {
@@ -1402,70 +1465,6 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON19MNGo3cWUyU2kzS05GTGJpVzVVcWZEOHE2R2xQb2RfU2cwcWdrVkNWbllXOHpqck5Ga0g4YUtfT2FwcHRRVElnRVpsb2tPaU9xaUFsdkp4Y0Y3S1hmeWJTYy1JM0RrSHp2dE1QWVprWFF6T0JGdk5aRFIwZGxtYm91SEltcjQyVldrNFR5QjZLWUdmS0lsMDVLYU9PTU1uYkVyRVRmbEZwTlJxU3F5b3JzQ0Y?oc=5",
       "tickers": [
         "DRUG"
-      ]
-    },
-    {
-      "id": "453ca464ff2f",
-      "time": "2026-12-26T10:09:47.000Z",
-      "source": "Simply Wall St",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "WARN",
-      "direction": "NEUTRAL",
-      "impact": "MED",
-      "title": "What Does Neurocrine Biosciences (NBIX) Phase 2 Alzheimer’s Trial Mean For Investors?",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNFpGb01HY0tkODdTNS1idU1IZmtBVXZkWklyVHZlZ1ZxMTBFYUktcUMxV05DbmZhNjRPTHFBUDh4RWtlNUs0alBRd2Nkc3NJazFsYkNzX0dWSnlwa2xIdzA3VkpUOXFlSFRwb2ZvaFdpYlJVa0xSWFhYYUVNcWlOSW1HS0xWd09nVGQ1MGxNLXlEWVFORTRMeGExUG90bTlxV2dPOTBNWWFKTnNHcldPUFNuWWlzcWhYdHdXTk54WFFvWXNESV9nZGppdzkyc2RYWnhKWkpJQ3Z3WXgzSWxJVDJVWTdBTWNhQ2FkXw?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
-    },
-    {
-      "id": "6519a34fddf0",
-      "time": "2026-12-25T21:10:06.000Z",
-      "source": "Simply Wall St",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "Should FDA Fast Track Review Require Action From Compass Pathways (CMPS) Investors?",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX1BOazA1Qmw4ZGZmaWJrSlRQQTBTR2JMQVRFbW5IQ1lXM0pMbmltRGh0WFVkcFRwY1ozYllZc0hmZXRxVlZuNnotemVkM1BVRXFQR19hVzZCdkZXV3dLSVFlWm5iQWJrTUdEUzBUWTZmYlZhZUpCSlNnWko3b05McWEyaUpMa0hhZ01mYlpoN25fMk5BYVBfSHNjcmsySHRsTHhDZ09md2NZRjJJQjVhVDJEUGFfXzdSblRoX19LemctZkVXRXR5eHZuUFBDcXNXQUVDOW9RYjJQbEtISXZWYkdxUDfSAeoBQVVfeXFMTzNHZ3lqX0Utd1VHU1pxd2s0dm1aT2tDaFNfMEtZbURPazZOV0s0Q1E3bmUwMnYyU2ZhSkRFUFljOXJIVHZ2WGNfUVpnWkVNdS1jTlZXdThNS3lpWkRnWF9qSnUzTUY4Nm5jZWI2OXpXdjJJcjdPbEtoS2pJSW1HeXpEaEJ1bmg3cjlpZm8xa29xZ2xPMTZ5a3lyMVR4YnZzT1J4ZG81UVpMbmwtVlE2ZXdHREZ4X204eXBHOXFPUms4VE00MnltYmlobER3UXE0a3NCTzFjRld2bkEyTGhQWHpqak5nUVhsaXNn?oc=5",
-      "tickers": [
-        "CMPS"
-      ]
-    },
-    {
-      "id": "bc5b9d40d647",
-      "time": "2026-12-25T16:07:16.000Z",
-      "source": "Yahoo Finance",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "What COMPASS Pathways Stock FDA Priority Review Means For Shareholders",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVg2eE1TQ0tjZlBSTlcwSmlfRE9kU1NBOUU3UTVGZHB3ODRrVjhSN0dJMG8wWl95SzRwdXhPTHl1Q0tHa2FuYnlERU02QzBTai1rRVlWMlVrbVl5TXlUcTBKdldsSXRTX1dHalFQbUFNR0R1Y25RUEhaeFVqa3N5UFlPbWJmWWk5VVRTcjlTTzh6MTctUkJUbXlOSnY?oc=5",
-      "tickers": [
-        "CMPS"
-      ]
-    },
-    {
-      "id": "fa8086e2c988",
-      "time": "2026-12-25T15:46:15.000Z",
-      "source": "Franklin County Free Press",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "OPINION: How does the brain organize information? | FDA Psychedelics, Compass Pathways, July 2027",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY0o5Y08xaVdBaEV6WGJJYnZpMmRHNGhZY1BDa2swVVlscUhOU0JaSVBkb1p2RFlPLWZra3hrSmNvZEhabUhhMXpUenczeDl3QlE1UUtFZzRad0sxVHJuU3FXRm9oWXhWYWd3YnhyRVRCamM0YTE0X3VRWlZMS2xEdnJ6a2VONHBvci1fV29maVJSa3ZielFEVlo3b0I0WGtlbWlQdFpzb21wdU01Z0RFY2tYT2xWcnRmQnc?oc=5",
-      "tickers": [
-        "CMPS"
       ]
     },
     {
