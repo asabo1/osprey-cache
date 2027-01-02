@@ -1,25 +1,22 @@
 {
-  "updated": "2027-01-02T00:40:13.161Z",
+  "updated": "2027-01-02T07:15:55.174Z",
   "counts": {
     "total": 91,
-    "crit": 7,
-    "warn": 4,
+    "crit": 8,
+    "warn": 2,
     "bySource": {
+      "Stocktwits": 2,
       "Gotrade": 1,
       "Psychiatric Times": 1,
-      "Stocktwits": 2,
       "Stock Traders Daily": 1,
       "Smartkarma": 1,
-      "Yahoo Finance Australia": 1,
       "Yahoo! Finance Canada": 1,
       "富途牛牛": 1,
-      "Kalkine Media": 1,
       "The Clinical Trial Vanguard": 1,
-      "Bioengineer.org": 1,
+      "GlobeNewswire": 1,
       "Business Insider": 1,
-      "Simply Wall St": 5,
+      "Simply Wall St": 3,
       "Reason Magazine": 1,
-      "Yahoo Finance": 2,
       "HCP Live": 1,
       "Securities.io": 1,
       "The Post Millennial": 1,
@@ -27,24 +24,24 @@
       "StockInvest.us": 2,
       "scanx.trade": 4,
       "Investing.com Nigeria": 3,
-      "Investing.com": 5,
+      "Investing.com": 6,
       "Investing.com South Africa": 1,
-      "StockTitan": 7,
+      "StockTitan": 6,
       "Dallas Express": 1,
       "kalkine.ca": 1,
       "Kalkine": 1,
       "kalkine.com": 1,
-      "TradingView": 3,
       "JD Supra": 1,
-      "Investing.com India": 1,
-      "Nasdaq": 3,
+      "Nasdaq": 2,
       "www.debelegger.nl": 1,
       "TipRanks": 2,
+      "Yahoo Finance": 1,
       "WKEF": 1,
       "Trefis": 1,
       "Forbes": 1,
       "Scienceline": 1,
       "GeneOnline": 1,
+      "TradingView": 2,
       "CBS News": 1,
       "New Scientist": 1,
       "JournalArta": 1,
@@ -61,8 +58,10 @@
       "Fox News": 1,
       "POLITIS - To the point": 1,
       "Louisville Public Media": 1,
-      "Psychedelic Alpha": 5,
-      "BioPharma Dive": 1
+      "Psychedelic Alpha": 6,
+      "BioPharma Dive": 1,
+      "Microdose": 3,
+      "Lucid News": 4
     },
     "byTier": {
       "T2": 90,
@@ -70,6 +69,22 @@
     }
   },
   "items": [
+    {
+      "id": "3a2c9b4fa130",
+      "time": "2027-01-01T17:42:16.000Z",
+      "source": "Stocktwits",
+      "sourceKind": "gnews",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "CMPS Stock Rallies On Launch-Prep Push Ahead Of FDA Psychedelics Hearing",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY09vTlV0UVRrbzU4VUkwUG9vOXZERkZVSVp4TVM5MXNnUVpoYUdQRlJiTnZkSmdFaEE5a1g2b0xlMFJYZXhCM2RuZ2tfZ2cyYmlRRnFtWWt3TGF2aGdWU2N3RTZ0MFhoMWNucE9RcjIxWk9jRDI3ZFY4dTFyRWpJREQtWllXQ0E0ZnRNTmFzNENESHYzcVZOclZ5YTVpQ3BKZHdWSVd1Mzl1OVFMUk4tQl9JejFNNHFya2lvckE5V2VmMFNyVUVuOEdKU2RzMldCN0E?oc=5",
+      "tickers": [
+        "CMPS"
+      ]
+    },
     {
       "id": "cd84a3129651",
       "time": "2027-01-01T17:15:39.000Z",
@@ -148,22 +163,6 @@
       "tickers": []
     },
     {
-      "id": "216a5e7c3530",
-      "time": "2026-12-31T19:44:47.000Z",
-      "source": "Yahoo Finance Australia",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MTVV0Ykd0RU5Gb0tNb2NaNHVkRXVjVjJ2UTE4Y1UtXzR1UHRJcW9JTTZyZmhnTHMtb0ZPZ0w1OGdIYUdvektpSmR1TXA4X1k0dmc?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
-    },
-    {
       "id": "281dd1c25ddd",
       "time": "2026-12-31T18:35:39.000Z",
       "source": "Yahoo! Finance Canada",
@@ -196,22 +195,6 @@
       ]
     },
     {
-      "id": "a0a6d5ac2e03",
-      "time": "2026-12-31T18:17:00.000Z",
-      "source": "Kalkine Media",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Neurocrine Biosciences (NASDAQ:NBIX) Drifts Lower As Biotech Stocks Retreat",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHJYcjJIMUVmMjlpYlNFeFZ5dWFiVWdlUjA4VjdGcGZyWXY1c2w5MHFndkdwdG56OS1XUW1qYUluVW9QMDJmN2JycDlLbGJjV1dxbHF4bm52a3pvenQ5ZkJzWkZoMzZVOVlfVzVsVzVyV2xjNnF4eWxFZFlScTh1UlZoUnVzOHM3NEVxNjRaNXdIbzduYmtjcWxfWUxMeEFRd3VMQ0thMG9SMzdka2prWjhYblRuUjVwNGc?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
-    },
-    {
       "id": "9923a0c2ff74",
       "time": "2026-12-31T08:44:06.000Z",
       "source": "The Clinical Trial Vanguard",
@@ -226,17 +209,17 @@
       "tickers": []
     },
     {
-      "id": "4d3a5e284b4a",
-      "time": "2026-12-31T08:23:30.000Z",
-      "source": "Bioengineer.org",
+      "id": "2b70130f7439",
+      "time": "2026-12-31T06:19:59.000Z",
+      "source": "GlobeNewswire",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "sector",
       "severity": "INFO",
       "direction": "NEUTRAL",
       "impact": "LOW",
-      "title": "Multisite Mouse Study Finds No Broad Persistent Psilocybin Effects",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTWlZWHE4OVh3Q0pqU1RJdXhheExtNHM4M3QwbGtQZi03anQ2V1JkdWRzSmRraDhLbmlMUmh5dmtRNnNXVGliYVBaYjhDeHdaZ0l5clBSb25vVFBKNHB2VEt3aG9ma2VDVDRUTzJTTlc1NFdRMHFiTEVWT1B3QkE5MjRncUxqTE5KSmZ4WUdaWXNlMGhaZnc?oc=5",
+      "title": "Psychedelic Therapies to Watch in 2027: Psilocybin, LSD and",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQT2tEcjhOa19WSmFUSU1LdzhybGlVQkNUclJXejJOcTU4dlNyRUZTNllqNXFfSGIxVTlkcmNUV2NKT0w2dVZFSUwzWEgzVHRDbnJpa2lOSGw2WVhaaWZDSUh5UE5kejVhU1dUd01HZ0Z6WW1DYU1odjBNMzFBYXp3Zk02bWNMTGtMU1lYcnRTc1I5VmVTZGpLY1F4RDdQR2xsQTJRanV0ZkxqWFAwTG9nbW92cWZRRVBjWHBxRVNIRVNCOWVsdU5udzF0WFB3NFpRMi12Vm5wdzRiRXREcmxKMm5NU3RFR3Rqbkk0Rlc5Y3RSOW1oNDZkRnNkbVNoZ1A5RW9lbFRkWUJXdS1BQlZTRzBuR244X2JxUXRZQg?oc=5",
       "tickers": []
     },
     {
@@ -282,22 +265,6 @@
       "title": "Psilocybin Therapy Could Get FDA Approval in 2027. But Will You Be Able To Get It?",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ1BFeVpxSHlwSnM4Q2llbURnd09PZG81S2RDWHdNOHJzN093WW04cTdEOEVSRUtKNWNjWTNCcHI4eXpoa0EzRFFhRlFnWGd6R0hwb25iVE9VaXdvZUNHZGppMHRueEUzODN2TW1iWEd5ZUZzcGUxVUMxVE1rNjZkYlVpSlJPcDZfZ21JM2VxcFo3NnFLb1VPemtCN2JNNTM1V1cyRFJjdnE4LVRuUGszSA?oc=5",
       "tickers": []
-    },
-    {
-      "id": "9f4368f772c8",
-      "time": "2026-12-30T20:31:50.000Z",
-      "source": "Yahoo Finance",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Neurocrine Biosciences, Inc. (NBIX) Stock Forecasts",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTXcxVzVISDZVMkg3UzdPVFVjdmtaUU5fSWE5a2h5dzRHSlJtZWRSei1iamVkRElCMkRnMEJ0MWRWZ3RjMFk2Q05hWVZjemM4Y0VlUERnZ3JvcTR3RE85UE45OWJpUEx2ZnpwV1AzS2liLWlQdHFsamI4OXd6QXY2Vm9aY19DdjFWbk5nUjRXRQ?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
     },
     {
       "id": "f01cb8b1d820",
@@ -661,22 +628,6 @@
       ]
     },
     {
-      "id": "0f8b1b6791c1",
-      "time": "2026-12-29T16:43:02.000Z",
-      "source": "TradingView",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Neurocrine Biosciences, Inc. (GEM) Statistics – EURONEXT:1NBIX",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1NNSTlmZThlYlZkeEdINGk0TzZrMmR0SFFkTHVYQUUxTXU2bDdERTdrN1hPVXRZU0ZnaGdUcFg3cXNTRmNVTW9ESlZDeWZWZ1VhSjZCckdxaUZHaURwY08yVFFWWWtMVl9wd2ZubUI4TGpIMkN2ZnBNZlFoSDV4a2dTc1lVX1hYSG5GQQ?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
-    },
-    {
       "id": "b5dfec141a57",
       "time": "2026-12-29T15:07:44.000Z",
       "source": "JD Supra",
@@ -691,25 +642,9 @@
       "tickers": []
     },
     {
-      "id": "cac9756e8ce9",
-      "time": "2026-12-29T11:43:34.000Z",
-      "source": "StockTitan",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "regulatory",
-      "severity": "WARN",
-      "direction": "NEUTRAL",
-      "impact": "MED",
-      "title": "Nantahala Reports 3.57% Deemed Stake in Compass Pathways | CMPS SEC Filing - Form SCHEDULE 13G/A",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOHR1N2NFTnJzbDNzYV85dktKczkyZnhqa19LLTk4VWdmbnRxeUtmWlcxcUs1M01QbUZJT1ZfanItS2JkUG9wZllNWE1wYUlldlBOYkR3amVPR1FJREQ3ODJrQXBYdkhDTzB3WGpVU1NIQ2FRRFBtZng1X2pzeVlJUDNXeWpLNnhxQkxyN202eFRvTXFfOFRsVmp3UGxJYW8wWkNTX3VzbmlsRFp2MHFZQkxrcWNTWV85UUhMd1Ixd3BZZEZKbTN4MHFnNA?oc=5",
-      "tickers": [
-        "CMPS"
-      ]
-    },
-    {
-      "id": "ee758c5796cf",
-      "time": "2026-12-29T10:28:21.000Z",
-      "source": "Investing.com India",
+      "id": "70c74b083aa4",
+      "time": "2026-12-29T10:33:06.000Z",
+      "source": "Investing.com",
       "sourceKind": "gnews",
       "sourceTier": 2,
       "category": "regulatory",
@@ -717,7 +652,7 @@
       "direction": "NEUTRAL",
       "impact": "LOW",
       "title": "Oppenheimer reiterates Compass Pathways stock Outperform on FDA NDA acceptance",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZXByS1lxSkE1VTZDR21VV1czMENHZk9IMEFlS3ZIVDhSOUxpY2tYNjA0UERrUTlpMlAyeFhDbGhjblJIR3NOY1llUlpENGNwSVFVVDhVRXlJTWo4eFEwSVZYTWNYZHhBZTFkdHVfaFpoRFZxaG5nMURZR2hTVXJxYUVWZVY3eG9oaDF1TnVWeW14RGVWcGNFM29jT0tyZWhQWjZhNjF1Wi0wYlVmQ1JPS21QOVdadjQ4T25lZVBMSmZuaXllNTZ3TXdFTmZKLS1TemFabEhn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWDVBbTJ5cnpObTBieENrSkpjZlRxa1FVTWhaWGJHSXJOakgzYmJCYktkT3BPSkxJQm9OZjBHbHdDTXhQYmw4Qk9ZRWxOWTg1d3RKa2FfVGJEdDIwcURrTWVMWU9INTBWb3kyOG9takZFakRmSFZXaXd5c3A0Rkc5dy1Nb01pMXFGU0tTZTdPT1A2NmJ5YzRLS0hvX0JPRElSTUdUZ0JXYkIwRXNJVzZQTjhmQWtibnBwWUprR3JRaWVCX08tRTZ3dkhIUGNXR3RnbFRsRA?oc=5",
       "tickers": [
         "CMPS"
       ]
@@ -766,22 +701,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdXc0WVZ6WWprVWt1cV9VNnZkTURSTFVqdXVJSHFqd29hcVFwMVpZeFMxendjUExocnVPYWV3aWtzME5PemxnWkFpRnJzaWxfajQzMkRiaVN1Tm9vaDhTX2xSQ2JMSXRzczUweHBvOC04RzMtR0llWGJMTXA5TG5CeGd0bTZGQVlfWjFvTkRzM0lNbUZzTGFESU9fb1d3ak9BejI3QXRNRzduQmMwTU5ROFlWajd0Nmx0UHp3TDhRdw?oc=5",
       "tickers": [
         "NRXP"
-      ]
-    },
-    {
-      "id": "a0bc112aabe1",
-      "time": "2026-12-29T00:44:14.000Z",
-      "source": "Stocktwits",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Neurocrine Biosciences, Inc. (NBIX) News, Articles, Events & Latest Updates",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45cTRhZ2dfc1RhQUIyVURTcGFSRFdNbkg1WTcydlVJRmdzcDNzX21hbFhTR1FabFhrV180SmZQcXdTd1pEZklMb2YyeGRGekRu?oc=5",
-      "tickers": [
-        "NBIX"
       ]
     },
     {
@@ -961,22 +880,6 @@
       ]
     },
     {
-      "id": "a3e2dcc0dbd0",
-      "time": "2026-12-28T17:10:26.000Z",
-      "source": "Simply Wall St",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "INFO",
-      "direction": "BULL",
-      "impact": "LOW",
-      "title": "How Alzheimer’s Trial Start At Neurocrine Biosciences (NBIX) Has Changed Its Investment Story",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT2l6ajg3X0M0eTBpejQ4cF9CckFpNkRNRk8tSXJoOVJsZlV2VGZ6OWdJZndWaDFKNElLUEpmcVZlemp5b0JfNjRCOTZNZG1RYWlkeEdfX3MxNVZmcFN0S09kMi12VWJuYTBsUWVOaXJaamxGcTJ0WENLLVUxY2pCTDNXWWRYUWljNE1MSW5nN2ZGTjZrcmNna3RDcEFqUnlCeS1SVm14S0E5MkxGTmxjV19nNE9PWXJrNkh0TWhvd3ZuVFUzTWtXd1RodEV6Ul92Nml5LUlCTjZVYVh5WHl0a0FxU1RYVDBsSTZrc9IB8gFBVV95cUxQUjFVTWZ4SEYzVVIwU1JacU1YS0F5RnBUSmZJX0QtSkVFdXdtSkhYSFlPb3ZhUmpRTTFOYzZQYnlveVd2UllPdVhWcTBEU3Qtallldm85amJ3LUtHaFNRVFI4eVVBMzZ3bjlTeG81YURmZGxMOEFyaEtXUFhtQ2dFb0RIVUdIcUFpZTlmUnB6ZDJFQXBCWnduOEEyWmV4ZGxnYW1TSThMelNqYWFpa3pVVWU1U3dfQ1g4U1Z3cllKUkI2NVlEVnVhVVU3NnNvaDlVV1JtZWJUSFZseXpldWtRSUVRNmZSVzMzOG85aFczQmJCQQ?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
-    },
-    {
       "id": "bc85d7a254d6",
       "time": "2026-12-28T16:17:11.000Z",
       "source": "Trefis",
@@ -1035,22 +938,6 @@
       "title": "New “tripless” LSD-like compounds appear to be working in mice. Human trials may be next.",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzVyRC15VXVfNUl6MVk5XzJVdC1FNmN5MHRaSUpaaElUNk8xOU9zckJYQ09HazNPaVk5OVhQdDMyeHNWQUpKQnJOd3M2U3pzc1hEOE94MWdXWFdZY3N1T1RYVDU3WnhBVXhCZldWRWlrODVRZFU0a1pWTzNTX0gxVVgwdnZhTTNmOG94ZzdZNEk1VEQwbVloS1ZVVklzSWQzelREOXh6a3c4ZFdsMjROaTVucmJ2RU9ob1E?oc=5",
       "tickers": []
-    },
-    {
-      "id": "b9c2e6465f3a",
-      "time": "2026-12-28T13:40:00.000Z",
-      "source": "Nasdaq",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "sector",
-      "severity": "INFO",
-      "direction": "NEUTRAL",
-      "impact": "LOW",
-      "title": "Here's Why Neurocrine Biosciences (NBIX) is a Strong Value Stock",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRm5kcnh6TGdCWFBOblZMUi1DdlFFWnBaMTYtOHFhMDNFM3hQSW14a1BNN054ZUNYS1NuUWEzVklPMlg2RXZINjNiUHFnYUtFRjRady1PMFh1NndqM3NhenRtazJObUxpT3htd3g3THpBRmhYVmlpa3hoNGl0NjhDU3hiUmppSS1URlFCTDlzekIwWjB3?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
     },
     {
       "id": "03be037684b8",
@@ -1372,22 +1259,6 @@
       "tickers": []
     },
     {
-      "id": "453ca464ff2f",
-      "time": "2026-12-26T10:09:47.000Z",
-      "source": "Simply Wall St",
-      "sourceKind": "gnews",
-      "sourceTier": 2,
-      "category": "trial",
-      "severity": "WARN",
-      "direction": "NEUTRAL",
-      "impact": "MED",
-      "title": "What Does Neurocrine Biosciences (NBIX) Phase 2 Alzheimer’s Trial Mean For Investors?",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNFpGb01HY0tkODdTNS1idU1IZmtBVXZkWklyVHZlZ1ZxMTBFYUktcUMxV05DbmZhNjRPTHFBUDh4RWtlNUs0alBRd2Nkc3NJazFsYkNzX0dWSnlwa2xIdzA3VkpUOXFlSFRwb2ZvaFdpYlJVa0xSWFhYYUVNcWlOSW1HS0xWd09nVGQ1MGxNLXlEWVFORTRMeGExUG90bTlxV2dPOTBNWWFKTnNHcldPUFNuWWlzcWhYdHdXTk54WFFvWXNESV9nZGppdzkyc2RYWnhKWkpJQ3Z3WXgzSWxJVDJVWTdBTWNhQ2FkXw?oc=5",
-      "tickers": [
-        "NBIX"
-      ]
-    },
-    {
       "id": "644dfc9c2497",
       "time": "2026-12-24T10:28:24.000Z",
       "source": "Psychedelic Alpha",
@@ -1472,6 +1343,131 @@
       "title": "Podcast: Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises Its Telemedicine Rule",
       "link": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
       "tickers": []
+    },
+    {
+      "id": "2fd902877bcb",
+      "time": "2026-12-07T19:15:02.000Z",
+      "source": "Psychedelic Alpha",
+      "sourceKind": "rss",
+      "sourceTier": 2,
+      "category": "trial",
+      "severity": "CRIT",
+      "direction": "BULL",
+      "impact": "HIGH",
+      "title": "DMT Delivers: Lilly’s VLS-01 Prints Positive Readout in Phase 2 TRD Trial, Heads to Phase 3 in MDD",
+      "link": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
+      "tickers": [
+        "DRUG"
+      ]
+    },
+    {
+      "id": "f0647c8d400c",
+      "time": "2026-11-04T09:00:09.000Z",
+      "source": "Microdose",
+      "sourceKind": "rss",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Reading the Brain’s Response: Enveric’s EB-003 Takes a Step Toward Human Testing",
+      "link": "https://microdose.buzz/news/reading-the-brains-response-enverics-eb-003-takes-a-step-toward-human-testing/",
+      "tickers": [
+        "HELP",
+        "DRUG"
+      ]
+    },
+    {
+      "id": "404013885239",
+      "time": "2026-10-28T17:06:43.000Z",
+      "source": "Lucid News",
+      "sourceKind": "rss",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "BULL",
+      "impact": "LOW",
+      "title": "Federal Health Officials Outline Pre-Approval Roadmap for Psychedelic Medicines",
+      "link": "https://www.lucid.news/federal-health-officials-pre-approval-psychedelic-medicines-horizons/",
+      "tickers": [
+        "DRUG"
+      ]
+    },
+    {
+      "id": "8b72531e120a",
+      "time": "2026-10-21T15:25:20.000Z",
+      "source": "Microdose",
+      "sourceKind": "rss",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Beyond the Psychedelic Experience: Enveric Biosciences Takes Another Step Toward a New Generation of Mental Health Treatments",
+      "link": "https://microdose.buzz/news/beyond-the-psychedelic-experience-enveric-biosciences-takes-another-step-toward-a-new-generation-of-mental-health-treatments/",
+      "tickers": []
+    },
+    {
+      "id": "d73745060848",
+      "time": "2026-09-22T23:46:51.000Z",
+      "source": "Lucid News",
+      "sourceKind": "rss",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "FDA Holds Historic Public Hearing on Psychedelic Therapies",
+      "link": "https://www.lucid.news/fda-holds-historic-public-hearing-on-psychedelic-therapies/",
+      "tickers": []
+    },
+    {
+      "id": "96baae16e9d7",
+      "time": "2026-08-21T22:20:43.000Z",
+      "source": "Lucid News",
+      "sourceKind": "rss",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "BEAR",
+      "impact": "LOW",
+      "title": "Psychedelic Policy Briefing 8.21.26",
+      "link": "https://www.lucid.news/psychedelic-policy-briefing-8-21-26/",
+      "tickers": [
+        "DRUG"
+      ]
+    },
+    {
+      "id": "86c6355d1e8e",
+      "time": "2026-08-14T19:41:55.000Z",
+      "source": "Lucid News",
+      "sourceKind": "rss",
+      "sourceTier": 2,
+      "category": "regulatory",
+      "severity": "INFO",
+      "direction": "BEAR",
+      "impact": "LOW",
+      "title": "Psychedelic Policy Briefing 8.14.26",
+      "link": "https://www.lucid.news/weekly-psychedelic-policy-briefing-august-14-2026/",
+      "tickers": [
+        "DRUG"
+      ]
+    },
+    {
+      "id": "4ecea421fef8",
+      "time": "2026-08-11T19:56:13.000Z",
+      "source": "Microdose",
+      "sourceKind": "rss",
+      "sourceTier": 2,
+      "category": "sector",
+      "severity": "INFO",
+      "direction": "NEUTRAL",
+      "impact": "LOW",
+      "title": "Enveric Biosciences Adds Another Data Point to Its Case That EB-003 Won’t Get You High",
+      "link": "https://microdose.buzz/news/enveric-biosciences-adds-another-data-point-to-its-case-that-eb-003-wont-get-you-high/",
+      "tickers": [
+        "DRUG"
+      ]
     }
   ]
 }
